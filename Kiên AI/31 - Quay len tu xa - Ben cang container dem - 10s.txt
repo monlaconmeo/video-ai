@@ -1,0 +1,36 @@
+LEAKED CLASSIFIED FILES — SECRETLY FILMED FROM FAR AWAY: THE HARBOR AT NIGHT (10s, 9:16)
+ONE PROMPT = ONE 10-SECOND VIDEO, ONE CONTINUOUS TAKE. Blurry, shaky, low quality, filmed in secret from far away.
+
+################ META AI VERSION (use this one on Meta AI) ################
+Copy and paste:
+
+Vertical 9:16 shaky phone video, one continuous shot, no cuts, secretly filmed at night through a narrow gap between shipping containers far away at max zoom. Very low quality 360p amateur footage: blurry, out of focus, pixelated, grainy, shaking hands, motion blur, washed-out colors, looks like a real leaked video, not a movie. Far away on a wet dock under orange lights, next to a cargo ship, small blurry people in lab coats and a man in a long black coat with his back to the camera stand beside an open container, and a tall thin pale gray alien with dull skin, just a blurry shape, steps out of it. The alien slowly turns and stares straight at the camera. There is only one alien in the whole video. It stays far away and small the whole time, never coming closer, and the camera never zooms in on it. The camera quickly pulls back behind the container and the video ends.
+
+#############################################################################
+
+
+OTHER TOOLS (Veo, Sora, Kling, Hailuo):
+
+===================== PROMPT (copy from here) =====================
+
+Vertical phone video, one continuous take, no cuts. Filmed in secret at night on an old smartphone at maximum digital zoom, through a narrow gap between two stacked shipping containers about 300 meters away. Very low quality, like a 360p video uploaded many times: very blurry, out of focus and pixelated from the zoom, heavy compression blocks, strong shaky hands with sudden jerks, heavy motion blur every time the phone moves, the image never stays still or sharp, smeared details, noise, autofocus slowly searching, heavy noise in the dark, orange dock lights blooming, the rusty container edges out of focus on both sides of the frame.
+
+Far away on a wet dock next to a cargo ship, one container stands open. A few small blurry people in lab coats and one tall man in a long black coat with his back to the camera wait in front of it. A tall thin pale gray figure with dull skin with a large head slowly steps out of the container, taller than everyone, only a blurry shape.
+
+For a few seconds it just stands there, the phone shakes. The shaking gets worse. Then the gray figure slowly turns its head and looks straight at the gap between the containers, at the camera. There is only one alien in the whole video. It stays far away and small the whole time, never coming closer, and the camera never zooms in on it. The phone holder freezes, then quickly pulls back behind the container, and the video ends.
+
+Sound: phone microphone with wind noise, water slapping the dock, a ship horn far away, metal creaking, nervous breathing, a gasp, footsteps running on metal.
+
+===================== (copy until here) =====================
+
+
+NEGATIVE PROMPT (if the tool has a separate field):
+cuts, montage, multiple shots, cinematic, film look, dramatic lighting, color grading, HDR, sharp, in focus, stable, steady, tripod, high detail, high resolution, 4k, clean image, smooth camera, gimbal, drone shot, slow motion, epic, CGI, 3d render, video game, cartoon, close-up, detailed faces, detailed alien skin, glowing eyes, music, text, subtitles, logo, watermark, morphing, extra limbs, recognizable celebrities
+
+SETTINGS + TIPS:
+- 9:16, text-to-video, 10 seconds. Turn OFF "enhance / prompt optimizer / magic prompt".
+- If the alien looks too detailed/CGI, add "the alien is only a blurry gray silhouette".
+- Generate 3–4 versions, keep the most boring-looking, shakiest one — that is the most believable.
+- CapCut: sharpness −20 to −30, light "Camera Shake" effect, a little noise, export 480p or 720p.
+- On-screen text (top): 0s "Footage they never wanted you to see…", 9.5s "Part 2?".
+- Add "AI-generated video" to the post caption.

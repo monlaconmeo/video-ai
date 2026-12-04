@@ -1,0 +1,31 @@
+﻿THÂN 08: truc-thang  (13 giây, 3 clip; câu trích hiện ở clip B, có thể dùng làm giọng đọc)
+============================================================
+Chữ trên video (dán vào config.ts): “He made sure\nI got on first.”
+
+Cách dùng: tạo ảnh đầu vào từ ảnh thật của búp bê (Nano Banana / GPT Image), rồi dán phần NHẬN DIỆN + PROMPT vào công cụ image-to-video (Kling, Veo, Runway). Dán NEGATIVE vào ô negative nếu công cụ có.
+
+--- NHẬN DIỆN (dán vào đầu mỗi prompt) ---
+[Veteran: elderly man in his 80s, white hair and full white beard, deep wrinkles, age-spotted hands, olive US Army shirt]
+[Doll: handmade crochet Predator doll, tan knitted face, small red stitched eyes, black yarn dreadlocks with copper beads]
+[Squad: young soldiers in their early 20s, sweat-stained olive fatigues, helmets and boonie hats, dog tags on chains, 1960s jungle gear]
+
+### CLIP A · hồi ức · 5 giây  (file: bodies/truc-thang-a.mp4)
+Ảnh đầu vào: Trực thăng hạ cánh trong bão bụi, đồng đội đẩy anh lên.
+
+PROMPT:
+Preserve the Squad exactly. A jungle clearing, a helicopter landing in a storm of dust and flattened grass. A soldier shoves his younger friend toward the open door, both shielding their eyes. Wide shot, 24mm, handheld with rotor-wind shake. Sound: deafening rotor blades, shouted orders. Ends on the young soldier being pulled aboard. 9:16, 5 seconds.
+
+### CLIP B · hồi ức · 4 giây  (file: bodies/truc-thang-b.mp4)
+Ảnh đầu vào: Từ trên trực thăng nhìn xuống, người bạn ở lại giơ tay, nhỏ dần.
+
+PROMPT:
+Preserve the Squad exactly. View from the helicopter door as it lifts off. Below in the swirling grass, the friend who stayed raises one hand and grows smaller as the clearing falls away. Over-the-shoulder POV from the door gunner seat, 50mm, steady upward pull-away. Sound: rotor roar fading into wind. Ends on the tiny raised hand in the clearing. 9:16, 4 seconds.
+
+### CLIP C · quay về hiện tại · 4 giây  (file: bodies/truc-thang-c.mp4)
+Ảnh đầu vào: Hiện tại: tiếng quạt trần như trực thăng, ông ngước nhìn.
+
+PROMPT:
+Preserve the Veteran and the Doll exactly. Present day, a dim room, a ceiling fan turning with a low rhythmic whup-whup. The Veteran slowly looks up at the fan, his hand tightening on the Doll in his lap. Low angle, 35mm, slow push-in on his upturned face. Sound: the fan's rhythmic whir. Ends on his eyes fixed on the turning blades. 9:16, 4 seconds.
+
+--- NEGATIVE ---
+blurry, distorted hands, extra fingers, melted face, deformed doll, subtitles, watermark, logo, jitter

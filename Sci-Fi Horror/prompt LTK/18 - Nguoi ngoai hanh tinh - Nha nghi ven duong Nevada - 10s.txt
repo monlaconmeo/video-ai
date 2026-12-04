@@ -1,0 +1,37 @@
+QUAY LÉN TỪ XA: NHÀ NGHỈ VEN ĐƯỜNG Ở NEVADA (10s, 9:16)
+Sinh vật: NGƯỜI NGOÀI HÀNH TINH | Đi cùng: LÍNH | Kết: lính và sinh vật quay ra nhìn về phía máy làm đá (không nhìn thẳng camera), đèn pin lướt sát chỗ nấp, người quay nín thở rồi hoảng hốt quay đi.
+Cốt truyện: nửa đêm, người quay nấp sau máy làm đá ở cuối hành lang tầng trệt của một nhà nghỉ rẻ tiền ven đường ở Nevada, biển "VACANCY" nhấp nháy. Ở đầu dãy phòng, cánh cửa một phòng mở ra, lính áp giải một sinh vật xám cao gầy bước ra, đi về phía chiếc xe van đen. Một người lính quay lại, lia đèn pin dọc hành lang, luồng sáng lướt sát máy làm đá. Lính và sinh vật quay ra nhìn nhưng không nhìn thẳng vào camera. Người quay nín thở, rồi hoảng hốt quay đi.
+
+################ BẢN META AI (dán cái này vào Meta AI) ################
+Copy và dán:
+
+Vertical 9:16 shaky phone video, one continuous shot, no cuts, secretly filmed at midnight from behind a humming ice machine at the end of the outdoor walkway of a cheap roadside motel in the Nevada desert, a red "VACANCY" neon sign flickering. Very low quality 360p amateur footage: blurry, grainy, pixelated, motion blur, washed-out colors, looks like a real leaked video, not a movie. Filmed from very far away through the phone's maximum digital zoom, the image heavily pixelated and smeared, every small shake of the hands magnified, everyone far away and blurry, no detail. At the far end of the row of doors, a motel room door opens and three soldiers escort a single tall thin gray creature out, ducking its head under the doorframe, walking toward a black van in the parking lot. The person filming is panicking: hands shaking, the phone drifting onto the dented ice machine, then the stained concrete, then searching back. One soldier turns and sweeps a flashlight down the walkway, the beam passing just beside the ice machine, never hitting the lens. The creature and the soldiers look this way, but not directly into the camera, searching a little to the side, all far away and blurry. The person holds their breath, terrified of being seen, then gasps, turns away and runs, the image smearing past room doors into the dark, then a shaky thumb fumbles on the screen, a soft click, the recording stops abruptly and cuts to black, and the video ends. Sound: the ice machine humming and dropping ice, the buzzing flickering neon sign, a distant truck on the highway, a van door sliding, heavy breathing close to the microphone, a trembling whisper: "It was in r-room nine… it was right next to my room…", then a terrified whisper "Did they see me?…", flip-flops slapping on concrete. Finally a soft click as the recording stops, then total silence.
+
+#############################################################################
+
+NẾU META AI RA LỖI:
+- Sinh vật / lính nhìn thẳng vào camera → thêm "they look toward the hiding place, but never into the lens, always a little to the side".
+- Biển neon có chữ sai, chữ lạ → bỏ "VACANCY", chỉ ghi "a flickering red neon sign".
+- Hành lang ngắn, sinh vật quá gần → thêm "a very long walkway, they are at the far end".
+- Ra 2 sinh vật → đổi "three soldiers" thành "two soldiers".
+
+
+CÔNG CỤ KHÁC (Veo, Sora, Kling, Hailuo):
+
+===================== PROMPT (copy từ đây) =====================
+
+Vertical phone video, one continuous take, no cuts. Filmed in secret on an old smartphone at midnight, crouching behind a dented ice machine at the end of the long outdoor walkway of a cheap one-story roadside motel in the Nevada desert. The blurry white side of the ice machine covers the left edge of the frame. A long row of numbered doors and yellow porch lights stretches away, a red neon sign flickering above the office. Very low quality, like a 360p video uploaded many times: blurry, grainy, pixelated, heavy compression blocks, noise, washed-out colors. Filmed from very far away through the phone's maximum digital zoom, the image heavily pixelated and smeared, every small shake of the hands magnified, everyone stays far away and blurry, no detail.
+
+At the far end of the walkway, a motel room door swings open. Three soldiers in dark uniforms escort a single tall thin gray creature out of the room. It ducks its large head under the doorframe, then walks stiffly between them toward an unmarked black van parked in the lot, its long arms hanging.
+
+The person filming is panicking. Their hands shake nonstop, the phone knocks against the ice machine, drops toward the stained concrete, then searches back, the autofocus flickering with the neon.
+
+One soldier stops, turns, and sweeps a flashlight back down the walkway. The beam glides over the doors and windows and passes just beside the ice machine, lighting the wall next to the camera, never hitting the lens. The creature and the other soldiers turn and look in this direction too, searching, but none of them looks directly into the camera, their gaze a little to the side, still far away and blurry. The person holds their breath, terrified of being seen, then gasps, turns away and runs, the image smearing past room doors into the dark, then a shaky thumb fumbles on the screen, a soft click, the recording stops abruptly and cuts to black, and the video ends.
+
+Sound: the ice machine humming and dropping ice cubes, a buzzing flickering neon sign, a distant truck passing on the highway, a van door sliding open, heavy panicked breathing close to the microphone, a trembling stuttering whisper: "It was in r-room nine… it was right next to my room…", then a breathless whisper "Did they see me?… did they see me?", flip-flops slapping on concrete. Finally a soft click as the recording stops, then total silence.
+
+===================== (copy đến đây) =====================
+
+
+NEGATIVE PROMPT:
+two creatures, multiple aliens, crowd, motel guests, close-up, wide angle shot, sharp zoom, detailed faces, face filling the frame, creature coming closer, glowing eyes, bright colors, readable text, cinematic, film look, dramatic lighting, HDR, sharp, in focus, stable, tripod, 4k, clean image, gimbal, slow motion, CGI, 3d render, cartoon, video game, calm voice, narrator, music, text, subtitles, logo, watermark, morphing, extra limbs, looking directly at the camera, eye contact with the camera, staring into the lens, light shining into the lens

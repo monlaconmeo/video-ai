@@ -1,0 +1,39 @@
+QUAY LÉN TỪ XA: BÓNG ĐEN KHỔNG LỒ GIỮA NHỮNG ỐNG KHÓI, THỊ TRẤN THÉP PENNSYLVANIA (10s, 9:16)
+Sinh vật: BÓNG ĐEN KHỔNG LỒ | Đi cùng: LÍNH | Kết: bóng đen đứng giữa các ống khói, cúi đầu nhìn xuống con phố, lính quay ra nhìn về phía bức tường gạch (không nhìn thẳng camera), đèn pin lướt sát bức tường, người quay nín thở rồi bỏ chạy.
+Cốt truyện: đêm sương khói trong một thị trấn thép cũ ở Pennsylvania. Người quay nấp sau một bức tường gạch đổ nát ở đầu con dốc. Dưới phố, lính đứng bên xe quân sự, ngước nhìn về phía nhà máy thép bỏ hoang: giữa những ống khói cao vút, một bóng đen hình người còn cao hơn cả ống khói đang chậm rãi len qua, khói trắng cuộn quanh thân nó. Nó dừng lại, cúi đầu nhìn xuống con phố, lính quay lại nhìn về phía bức tường, đèn pin lướt sát mép tường, nhưng không ai nhìn thẳng vào camera. Người quay nín thở, rồi hoảng hốt bỏ chạy.
+
+################ BẢN META AI (dán cái này vào Meta AI) ################
+Copy và dán:
+
+Vertical 9:16 shaky phone video, one continuous shot, no cuts, secretly filmed on a smoky night from behind a crumbling red brick wall at the top of a steep street in an old steel town in Pennsylvania, an abandoned steel mill with tall smokestacks below. Very low quality 360p amateur footage: blurry, grainy, pixelated, motion blur, washed-out colors, looks like a real leaked video, not a movie. Filmed from very far away through the phone's maximum digital zoom, the image heavily pixelated and smeared, every small shake of the hands magnified, the blurry broken bricks of the wall on the left side of the frame. Down the street, a few tiny soldiers stand beside a military truck under an orange sodium street light, looking up at the mill. Between the smokestacks, a single gigantic dark humanoid shadow, taller than the smokestacks, slowly moves through the haze, white smoke curling around its body, faceless, no details, just a smoky black outline. The person filming is panicking: hands shaking nonstop, the phone sliding down to the cracked sidewalk, then onto the bricks, then searching back. The giant shadow stops between two smokestacks and slowly bends its head down toward the street. The soldiers turn and look up the hill toward the brick wall, but not directly into the camera, searching a little to the side, a flashlight beam sliding along the street and passing just beside the wall, never hitting the lens. The person holds their breath, terrified of being seen, then gasps, turns away and runs down a back alley, the image smearing in the dark, then a shaky thumb fumbles on the screen, a soft click, the recording stops abruptly and cuts to black, and the video ends. Sound: a freight train rumbling slowly along the river, metal groaning in the old mill, a buzzing street light, a deep slow footstep echoing off the brick houses, a soldier calling out, heavy breathing close to the microphone, a trembling whisper: "It's taller than the stacks… it's just standing there…", then "Did they see me?…", running footsteps on wet brick. Finally a soft click as the recording stops, then total silence.
+
+#############################################################################
+
+NẾU META AI RA LỖI:
+- Sinh vật / lính nhìn thẳng vào camera → thêm "they look toward the hiding place, but never into the lens, always a little to the side".
+- Ra người máy bằng thép → thêm "it is not a robot or metal, it is a black faceless shadow like smoke".
+- Ống khói bị đổ → thêm "nothing falls or breaks, it moves carefully between the smokestacks".
+- Khói che hết bóng đen → thêm "its dark outline is clearly visible through the thin smoke".
+
+
+CÔNG CỤ KHÁC (Veo, Sora, Kling, Hailuo):
+
+===================== PROMPT (copy từ đây) =====================
+
+Vertical phone video, one continuous take, no cuts. Filmed in secret on an old smartphone on a smoky night, crouching behind a crumbling red brick wall at the top of a steep street in an old steel town in western Pennsylvania. Below lies an abandoned steel mill with tall smokestacks. The blurry broken bricks of the wall cover the left edge of the frame. Very low quality, like a 360p video uploaded many times: blurry, grainy, pixelated, heavy compression blocks, noise, washed-out colors. Filmed from very far away through the phone's maximum digital zoom, the image heavily pixelated and smeared, every small shake of the hands magnified, everything far away and blurry, no detail.
+
+Down the street, a few tiny soldiers stand beside a military truck under a flickering orange sodium street light, looking up toward the mill.
+
+Between the smokestacks, a single gigantic dark humanoid shadow, taller than the stacks themselves, moves slowly through the haze. Thin white smoke curls around its body. It has no face, no details, only a smoky black outline.
+
+The person filming is panicking. Their hands shake nonstop, the phone slides down to the cracked sidewalk, scrapes along the bricks, then searches back to the mill, the autofocus pumping in the haze.
+
+The giant shadow stops between two smokestacks and slowly bends its head down toward the street, as if searching. The soldiers turn and look up the hill toward the brick wall, but none of them looks directly into the camera, searching a little to the side. A flashlight beam slides up the street, passing just beside the wall, never hitting the lens. The person holds their breath, terrified of being seen, then gasps, turns away and runs down a narrow back alley, the image smearing into darkness. Then a shaky thumb fumbles on the screen, a soft click, the recording stops abruptly and cuts to black. The video ends.
+
+Sound: a freight train rumbling slowly along the river, old metal groaning inside the mill, a buzzing street light, a deep slow footstep echoing between the brick row houses, a soldier calling out down the street, heavy panicked breathing close to the microphone, a trembling whisper: "It's taller than the stacks… it's just standing there…", then "Did they see me?…", running footsteps on wet brick. Finally a soft click as the recording stops, then total silence.
+
+===================== (copy đến đây) =====================
+
+
+NEGATIVE PROMPT:
+detailed giant, face, eyes, metal robot, mech, kaiju, Godzilla, two giants, multiple creatures, crowd, close-up, wide angle shot, sharp zoom, detailed faces, face filling the frame, creature coming closer, destruction, collapsing smokestack, fire, explosions, bright colors, daylight, cinematic, film look, dramatic lighting, HDR, sharp, in focus, stable, tripod, 4k, clean image, gimbal, slow motion, CGI, 3d render, cartoon, video game, calm voice, narrator, music, text, subtitles, logo, watermark, morphing, looking directly at the camera, eye contact with the camera, staring into the lens, light shining into the lens

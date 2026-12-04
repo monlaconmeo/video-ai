@@ -1,0 +1,37 @@
+QUAY LÉN TỪ XA: CON ĐƯỜNG QUA ĐẦM LẦY Ở SOUTH CAROLINA (10s, 9:16)
+Sinh vật: QUÁI VẬT TRUYỀN THUYẾT (sinh vật dáng người da vảy xanh sẫm như thằn lằn, kiểu truyền thuyết đầm lầy South Carolina) | Đi cùng: LÍNH | Kết: lính và sinh vật quay ra nhìn về phía chiếc xe bỏ hoang (không nhìn thẳng camera), người quay sợ bị phát hiện, hoảng hốt bỏ chạy.
+Cốt truyện: đêm oi ẩm, người quay nấp sau một chiếc ô tô cũ bỏ hoang ven con đường nhựa chạy xuyên đầm lầy ở South Carolina, rêu treo lủng lẳng trên cây. Xa xa giữa đường, dưới ánh đèn xe quân sự, lính áp giải một sinh vật đi bằng hai chân, da vảy xanh sẫm, đầu giống thằn lằn. Một người lính lia đèn pin về phía chiếc xe bỏ hoang, luồng sáng lướt sát nắp capô. Sinh vật nghiêng đầu nhìn về hướng đó nhưng không nhìn thẳng vào camera. Người quay nín thở rồi hoảng hốt bỏ chạy.
+
+################ BẢN META AI (dán cái này vào Meta AI) ################
+Copy và dán:
+
+Vertical 9:16 shaky phone video, one continuous shot, no cuts, secretly filmed on a humid night from behind a rusted abandoned car on the shoulder of a narrow road through a swamp in South Carolina, Spanish moss hanging from cypress trees. Very low quality 360p amateur footage: blurry, grainy, pixelated, motion blur, washed-out colors, looks like a real leaked video, not a movie. Filmed from very far away through the phone's maximum digital zoom, the image heavily pixelated and smeared, every small shake of the hands magnified, everyone far away and blurry, no detail. Far down the road, in the headlights of a military truck, three soldiers walk a single creature that walks upright on two legs, with dark green scaly skin, a lizard-like head and long clawed hands, one soldier on each side. The person filming is panicking: hands shaking nonstop, the phone drifting onto the rusty hood, then the cracked road, then searching back. One soldier turns and sweeps his flashlight toward the abandoned car, the beam passing just beside the hood, never hitting the lens. The creature tilts its head and turns toward the car, the soldiers looking too, but not directly into the camera, searching a little to the side, all far away and blurry. The person holds their breath, terrified of being seen, then gasps, turns away and runs into the dark, the image smearing, then a shaky thumb fumbles on the screen, a soft click, the recording stops abruptly and cuts to black, and the video ends. Sound: loud frogs and cicadas, water dripping, a low hissing from far away, boots on wet asphalt, a radio crackling, heavy panicked breathing close to the microphone, a trembling whisper: "Look at its skin… it's scales… it's all scales…", then a breathless whisper "Did they see me?…". Finally a soft click as the recording stops, then total silence.
+
+#############################################################################
+
+NẾU META AI RA LỖI:
+- Sinh vật / lính nhìn thẳng vào camera → thêm "they look toward the hiding place, but never into the lens, always a little to the side".
+- Ra con cá sấu / thằn lằn thật bò bốn chân → thêm "it walks upright on two legs like a man".
+- Ra người mặc đồ hóa trang → thêm "a dark blurry scaly figure, not a costume".
+- Ra 2 sinh vật → thêm "only one creature".
+
+
+CÔNG CỤ KHÁC (Veo, Sora, Kling, Hailuo):
+
+===================== PROMPT (copy từ đây) =====================
+
+Vertical phone video, one continuous take, no cuts. Filmed in secret on an old smartphone on a hot humid night, crouching behind a rusted abandoned car on the shoulder of a narrow two-lane road through a swamp in South Carolina. Cypress trees with long gray Spanish moss line both sides, black water shining between them. The blurry rusty corner of the car's hood covers the left side of the frame. Very low quality, like a 360p video uploaded many times: blurry, grainy, pixelated, heavy compression blocks, noise, washed-out colors. Filmed from very far away through the phone's maximum digital zoom, the image heavily pixelated and smeared, every small shake of the hands magnified, everyone stays far away and blurry, no detail.
+
+Far down the road, a military truck is stopped with its headlights on, mist floating in the beams. Three soldiers walk a single creature down the middle of the road. It walks upright on two legs like a man, with dark green scaly skin, a flat lizard-like head and long clawed hands. One soldier walks on each side of it, the third behind.
+
+The person filming is panicking. Their hands shake nonstop, the phone drifts onto the rusty hood, then down to the cracked asphalt and weeds, then searches back, the autofocus pumping in and out.
+
+One soldier stops, turns, and slowly sweeps his flashlight along the roadside toward the abandoned car. The beam slides across the weeds and passes just beside the hood, never hitting the lens. The creature tilts its head and slowly turns toward the car, and the soldiers look this way too, searching, but none of them looks directly into the camera, all aimed a little to the side, still far away and blurry in the headlights. The person holds their breath, terrified of being seen, then gasps, turns away and runs into the dark, the image smearing across moss, black water and night sky. Then a shaky thumb fumbles on the screen, a soft click, the recording stops abruptly and cuts to black. The video ends.
+
+Sound: loud frogs and buzzing cicadas, water dripping from the trees, a low wet hissing from far away, boots on wet asphalt, a short radio crackle, heavy panicked breathing close to the microphone, a trembling stuttering whisper: "Look at its skin… it's s-scales… it's all scales…", then a breathless whisper "Did they see me?…", feet splashing through mud. Finally a soft click as the recording stops, then total silence.
+
+===================== (copy đến đây) =====================
+
+
+NEGATIVE PROMPT:
+alligator, crocodile, real lizard, animal on four legs, costume, two creatures, multiple creatures, crowd, close-up, wide angle shot, sharp zoom, detailed faces, face filling the frame, creature coming closer, glowing eyes, gore, blood, bright colors, cinematic, film look, dramatic lighting, HDR, sharp, in focus, stable, tripod, 4k, clean image, gimbal, slow motion, CGI, 3d render, cartoon, calm voice, narrator, music, text, subtitles, logo, watermark, morphing, extra limbs, looking directly at the camera, eye contact with the camera, staring into the lens, light shining into the lens

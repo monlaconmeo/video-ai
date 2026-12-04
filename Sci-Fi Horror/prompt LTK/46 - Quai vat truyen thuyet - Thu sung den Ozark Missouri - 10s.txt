@@ -1,0 +1,37 @@
+QUAY LÉN TỪ XA: THÚ SỪNG ĐEN TRONG RỪNG NÚI OZARK MISSOURI (10s, 9:16)
+Sinh vật: QUÁI VẬT TRUYỀN THUYẾT (con thú đen to như gấu, có sừng) | Đi cùng: LÍNH | Kết: con thú bị xích kéo sau xe tải quay đầu về phía tảng đá (không nhìn thẳng camera), đèn sau xe lướt sát chỗ nấp, người quay nín thở rồi bỏ chạy.
+Cốt truyện: người quay nấp sau một tảng đá phủ rêu bên con đường đất trong rừng núi Ozark, Missouri, giữa đêm sương. Một chiếc xe tải quân sự chạy chậm, kéo theo một con thú đen to như con gấu, có cặp sừng cong, bị trói bằng xích, lính đi hai bên cầm đèn pin. Con thú cưỡng lại, quay đầu về phía tảng đá nhưng không nhìn thẳng vào camera, đèn pin lướt sát chỗ nấp. Người quay nín thở vì sợ bị phát hiện rồi bỏ chạy.
+
+################ BẢN META AI (dán cái này vào Meta AI) ################
+Copy và dán:
+
+Vertical 9:16 shaky phone video, one continuous shot, no cuts, secretly filmed at night from behind a big mossy rock beside a dirt road in the foggy Ozark mountain forest of Missouri, tall oak trees on both sides. Very low quality 360p amateur footage: blurry, grainy, pixelated, motion blur, washed-out colors, looks like a real leaked video, not a movie. Filmed from very far away through the phone's maximum digital zoom, the image heavily pixelated and smeared, every small shake of the hands magnified, everything far away and blurry, no detail. A military truck crawls slowly along the road, its red tail lights glowing in the fog, dragging a single huge black horned beast on heavy chains, as big as a bear, two curved horns, shaggy dark body, digging its legs into the dirt. Three soldiers walk beside it with flashlights. The person filming is panicking: hands shaking nonstop, the phone scraping against the rock, falling to the ferns, then searching back. The beast stops pulling and turns its horned head toward the rock, but not directly into the camera, searching a little to the side. A soldier points a flashlight that way, the beam passing just beside the rock, never hitting the lens. The person holds their breath, terrified of being seen, then gasps, turns away and runs uphill through the trees, then a shaky thumb fumbles on the screen, a soft click, the recording stops abruptly and cuts to black, and the video ends. Sound: the truck engine idling low, chains scraping and clinking, a deep rumbling snort from the beast, whip-poor-wills, heavy breathing close to the microphone, a frightened whisper: "Those are horns… that's no bear…", a panicked whisper "Did they see me?…", dead leaves crunching. Finally a soft click as the recording stops, then total silence.
+
+#############################################################################
+
+NẾU META AI RA LỖI:
+- Sinh vật / lính nhìn thẳng vào camera → thêm "they look toward the hiding place, but never into the lens, always a little to the side".
+- Ra con bò, con bò rừng hoặc con hươu → thêm "a shaggy black beast shaped like a bear, with two curved horns".
+- Ra con quỷ có mắt rực lửa → thêm "no glowing eyes, no fire, just a dark blurry animal".
+- Xe tải và con thú quá gần → thêm "the road is far below, everything is small".
+
+
+CÔNG CỤ KHÁC (Veo, Sora, Kling, Hailuo):
+
+===================== PROMPT (copy từ đây) =====================
+
+Vertical phone video, one continuous take, no cuts. Filmed in secret on an old smartphone at night, crouching behind a big mossy rock on a slope above a dirt road in the Ozark mountain forest of southern Missouri, tall oak trees and thick fog all around. The blurry gray edge of the rock covers the left side of the frame. Very low quality, like a 360p video uploaded many times: blurry, grainy, pixelated, heavy compression blocks, noise, washed-out colors. Filmed from very far away through the phone's maximum digital zoom, the image heavily pixelated and smeared, every small shake of the hands magnified, everything stays far away and blurry, no detail.
+
+On the dirt road below, a military truck crawls forward in low gear, its red tail lights glowing in the fog. Behind it, heavy chains drag a single huge black horned beast, as big as a bear, with a shaggy dark body and two thick curved horns. It digs its legs into the dirt and pulls back against the chains. Three soldiers walk beside it with flashlights, keeping their distance.
+
+The person filming is panicking. Their hands shake nonstop, the phone scrapes against the rock, slips down into the ferns, then searches back, the autofocus lost in the fog and red light.
+
+The beast stops pulling. It slowly turns its horned head up the slope toward the rock, searching, but not directly into the camera, its head aimed a little to the side. One soldier follows its gaze and points his flashlight up the slope, the beam passing just beside the rock through the fog, never hitting the lens. The person holds their breath, terrified of being seen, then gasps, turns away and runs uphill through the trees, the image tumbling into darkness. Then a shaky thumb fumbles on the screen, a soft click, the recording stops abruptly and cuts to black. The video ends.
+
+Sound: the truck engine idling low, chains scraping and clinking on stones, a deep rumbling snort from the beast, whip-poor-wills calling, a soldier calling out on the road, heavy panicked breathing close to the microphone, a frightened whisper: "Those are horns… that's no bear…", a panicked whisper "Did they see me?…", dead leaves crunching under running feet. Finally a soft click as the recording stops, then total silence.
+
+===================== (copy đến đây) =====================
+
+
+NEGATIVE PROMPT:
+bear without horns, bull, cow, buffalo, deer, moose, demon, glowing eyes, fire, blood, two creatures, multiple creatures, crowd, close-up, wide angle shot, sharp zoom, detailed faces, face filling the frame, creature coming closer, bright colors, cinematic, film look, dramatic lighting, HDR, sharp, in focus, stable, tripod, 4k, clean image, gimbal, slow motion, CGI, 3d render, cartoon, calm voice, narrator, music, text, subtitles, logo, watermark, morphing, looking directly at the camera, eye contact with the camera, staring into the lens, light shining into the lens

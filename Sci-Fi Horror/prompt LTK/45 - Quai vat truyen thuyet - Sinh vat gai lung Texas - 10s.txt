@@ -1,0 +1,37 @@
+QUAY LÉN TỪ XA: SINH VẬT GAI LƯNG Ở TRẠI DÊ NAM TEXAS (10s, 9:16)
+Sinh vật: QUÁI VẬT TRUYỀN THUYẾT (bò sát đi hai chân, hàng gai dọc sống lưng) | Đi cùng: LÍNH | Kết: sinh vật đứng giữa chuồng dê quay đầu về phía mấy thùng thức ăn (không nhìn thẳng camera), đèn pin lướt sát chỗ nấp, người quay nín thở rồi bỏ chạy.
+Cốt truyện: người quay nấp sau mấy thùng nhựa đựng thức ăn gia súc trên một trại dê ở vùng bụi rậm Nam Texas, đêm nóng và có trăng. Giữa các chuồng dê rào lưới, một sinh vật bò sát đi bằng hai chân với hàng gai nhọn dọc sống lưng đứng bất động, lính cầm đèn pin vây quanh, đàn dê kêu hoảng loạn. Sinh vật quay đầu về phía các thùng thức ăn nhưng không nhìn thẳng vào camera, đèn pin lướt sát chỗ nấp. Người quay nín thở vì sợ bị phát hiện rồi bỏ chạy.
+
+################ BẢN META AI (dán cái này vào Meta AI) ################
+Copy và dán:
+
+Vertical 9:16 shaky phone video, one continuous shot, no cuts, secretly filmed on a hot moonlit night from behind blue plastic feed barrels on a goat ranch in the South Texas brush country, mesquite trees and wire goat pens. Very low quality 360p amateur footage: blurry, grainy, pixelated, motion blur, washed-out colors, looks like a real leaked video, not a movie. Filmed from very far away through the phone's maximum digital zoom, the image heavily pixelated and smeared, every small shake of the hands magnified, everything far away and blurry, no detail. Among the goat pens stands a single gray-green reptile creature on two thin legs, about the height of a small man, a row of long sharp spines down its back, a blurry hunched shape. Four soldiers surround it at a distance with flashlights and rifles held low, goats crowd against the far fence. The person filming is panicking: hands shaking nonstop, the phone dropping onto the dusty barrel lids, then the dirt, then searching back. The creature raises its head and turns toward the feed barrels, its spines lifting, but not directly into the camera, searching a little to the side. A soldier swings a flashlight, the beam passing just beside the feed barrels, never hitting the lens. The person holds their breath, terrified of being seen, then gasps, turns away and runs into the mesquite, then a shaky thumb fumbles on the screen, a soft click, the recording stops abruptly and cuts to black, and the video ends. Sound: goats bleating in panic, cicadas, a windmill creaking, a quick dry rattling sound from the creature, a military radio, heavy breathing close to the microphone, a shaky whisper: "Those spines… oh God, look at its back…", a panicked whisper "Did they see me?…", boots crunching on dry dirt. Finally a soft click as the recording stops, then total silence.
+
+#############################################################################
+
+NẾU META AI RA LỖI:
+- Sinh vật / lính nhìn thẳng vào camera → thêm "they look toward the hiding place, but never into the lens, always a little to the side".
+- Ra khủng long hoặc kangaroo → thêm "a thin gray reptile creature, small like a man, spines on its back".
+- Ra con thằn lằn bò bốn chân → thêm "it stands upright on two legs".
+- Đàn dê quá nhiều, AI nhân bản sinh vật → thêm "only goats in the far pen, only one strange creature".
+
+
+CÔNG CỤ KHÁC (Veo, Sora, Kling, Hailuo):
+
+===================== PROMPT (copy từ đây) =====================
+
+Vertical phone video, one continuous take, no cuts. Filmed in secret on an old smartphone on a hot moonlit night, crouching behind a row of blue plastic feed barrels on a goat ranch in the South Texas brush country, mesquite trees, wire goat pens and an old windmill. The blurry curved side of a blue barrel covers the right edge of the frame. Very low quality, like a 360p video uploaded many times: blurry, grainy, pixelated, heavy compression blocks, noise, washed-out colors. Filmed from very far away through the phone's maximum digital zoom, the image heavily pixelated and smeared, every small shake of the hands magnified, everything stays far away and blurry, no detail.
+
+In the open dirt between the goat pens stands a single gray-green reptile creature on two thin legs, about the height of a small man, hunched forward, with a row of long sharp spines running down its back. It is a blurry shape in the moonlight. Four soldiers surround it at a careful distance, flashlights on, rifles held low. The goats are packed together against the far fence of their pen.
+
+The person filming is panicking. Their hands shake nonstop, the phone drops onto the dusty barrel lids, then the dirt, then searches back, the autofocus pumping between the barrel and the pens.
+
+The creature raises its head, the spines on its back slowly lifting, and turns toward the feed barrels, searching, but not directly into the camera, its head aimed a little to the side. A soldier swings his flashlight that way, the beam passing just beside the feed barrels and across the dust, never hitting the lens. The person holds their breath, terrified of being seen, then gasps, turns away and runs into the mesquite brush, branches scraping the phone, the image dark and shaking. Then a shaky thumb fumbles on the screen, a soft click, the recording stops abruptly and cuts to black. The video ends.
+
+Sound: goats bleating in panic, cicadas, the old windmill creaking, a quick dry rattling sound from the creature, a soldier calling out far away, a crackling military radio, heavy panicked breathing close to the microphone, a shaky whisper: "Those spines… oh God, look at its back…", a panicked whisper "Did they see me?…", boots crunching on dry dirt. Finally a soft click as the recording stops, then total silence.
+
+===================== (copy đến đây) =====================
+
+
+NEGATIVE PROMPT:
+dinosaur, kangaroo, lizard on four legs, dog, coyote, dragon, two creatures, multiple creatures, crowd, close-up, wide angle shot, sharp zoom, detailed faces, face filling the frame, creature coming closer, bright colors, cinematic, film look, dramatic lighting, HDR, sharp, in focus, stable, tripod, 4k, clean image, gimbal, slow motion, CGI, 3d render, cartoon, calm voice, narrator, music, text, subtitles, logo, watermark, morphing, looking directly at the camera, eye contact with the camera, staring into the lens, light shining into the lens

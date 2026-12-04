@@ -1,0 +1,31 @@
+﻿THÂN 02: la-thu-nha  (13 giây, 3 clip; câu trích hiện ở clip B, có thể dùng làm giọng đọc)
+============================================================
+Chữ trên video (dán vào config.ts): “He said, keep it\ntill we get home.”
+
+Cách dùng: tạo ảnh đầu vào từ ảnh thật của búp bê (Nano Banana / GPT Image), rồi dán phần NHẬN DIỆN + PROMPT vào công cụ image-to-video (Kling, Veo, Runway). Dán NEGATIVE vào ô negative nếu công cụ có.
+
+--- NHẬN DIỆN (dán vào đầu mỗi prompt) ---
+[Veteran: elderly man in his 80s, white hair and full white beard, deep wrinkles, age-spotted hands, olive US Army shirt]
+[Doll: handmade crochet Predator doll, tan knitted face, small red stitched eyes, black yarn dreadlocks with copper beads]
+[Squad: young soldiers in their early 20s, sweat-stained olive fatigues, helmets and boonie hats, dog tags on chains, 1960s jungle gear]
+
+### CLIP A · hồi ức · 5 giây  (file: bodies/la-thu-nha-a.mp4)
+Ảnh đầu vào: Một lính đọc to lá thư nhà, cả nhóm cười trêu.
+
+PROMPT:
+Preserve the Squad exactly. Daytime at a muddy jungle camp, green light through the canopy. One soldier stands on an ammo crate reading a letter from home out loud, grinning; the others whistle and throw a helmet liner at him. Medium shot, 35mm, handheld with a slight sway. Sound: laughter, whistles, birds in the canopy. Ends on him clutching the letter to his chest, laughing. 9:16, 5 seconds.
+
+### CLIP B · hồi ức · 4 giây  (file: bodies/la-thu-nha-b.mp4)
+Ảnh đầu vào: Người lính nhét lá thư vào túi áo bạn mình trước khi đi tuần.
+
+PROMPT:
+Preserve the Squad exactly. Dusk, gear being strapped on before a patrol. The soldier folds the letter and tucks it into his friend's breast pocket, then pats the pocket twice and walks off into the trees without looking back. Close-up on the pocket and hands, 85mm, rack focus to the friend's face. Sound: buckles clicking, footsteps fading into leaves. Ends on the friend's hand pressed over the pocket. 9:16, 4 seconds.
+
+### CLIP C · quay về hiện tại · 4 giây  (file: bodies/la-thu-nha-c.mp4)
+Ảnh đầu vào: Hiện tại: ông mở lá thư ố vàng, búp bê trên bàn.
+
+PROMPT:
+Preserve the Veteran and the Doll exactly. Present day, warm lamplight. The Veteran unfolds the same yellowed letter along its worn creases, his fingers careful as if it might crumble. The Doll sits on the desk beside him. Close-up on the letter, 85mm, slow tilt up to his wet eyes. Sound: paper rustle, clock ticking. Ends on his eyes above the letter. 9:16, 4 seconds.
+
+--- NEGATIVE ---
+blurry, distorted hands, extra fingers, melted face, deformed doll, subtitles, watermark, logo, jitter

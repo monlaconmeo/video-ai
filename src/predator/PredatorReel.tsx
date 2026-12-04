@@ -3,7 +3,6 @@ import {
   AbsoluteFill,
   Audio,
   CalculateMetadataFunction,
-  Img,
   OffthreadVideo,
   Sequence,
   interpolate,
@@ -11,18 +10,20 @@ import {
   useCurrentFrame,
 } from "remotion";
 import { getVideoMetadata } from "@remotion/media-utils";
-import { AUDIO, FPS, SCENES, TEXT, TOTAL } from "./config";
+import { AUDIO, Caption, FPS, Placed, VIDEOS } from "./config";
 
-type Props = {
+export type PredatorProps = {
+  videoId: string;
   clipDurations: (number | null)[]; // null = thiếu file
   hasMusic: boolean;
-  hasVoice: boolean;
+  voices: boolean[]; // có file giọng đọc cho từng khối hay không
 };
 
 const SERIF = "Georgia, 'Times New Roman', serif";
 const SANS = "'Segoe UI', Arial, sans-serif";
 const f = (s: number) => Math.round(s * FPS);
 const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
+const getVideo = (id: string) => VIDEOS.find((v) => v.id === id) ?? VIDEOS[0];
 
 const exists = async (path: string) => {
   try {
@@ -33,23 +34,25 @@ const exists = async (path: string) => {
   }
 };
 
-export const calculatePredatorMetadata: CalculateMetadataFunction<Props> = async () => {
+export const calculatePredatorMetadata: CalculateMetadataFunction<PredatorProps> = async ({ props }) => {
+  const video = getVideo(props.videoId);
   const clipDurations = await Promise.all(
-    SCENES.map(async (s) => {
-      if (!(await exists(s.file))) return null;
-      
+    video.clips.map(async (c) => {
+      if (!(await exists(c.file))) return null;
       try {
-        return (await getVideoMetadata(staticFile(s.file))).durationInSeconds;
+        return (await getVideoMetadata(staticFile(c.file))).durationInSeconds;
       } catch {
         return null;
       }
     })
   );
   return {
+    durationInFrames: f(video.total),
     props: {
+      ...props,
       clipDurations,
       hasMusic: await exists(AUDIO.music),
-      hasVoice: await exists(AUDIO.voice),
+      voices: await Promise.all(video.parts.map((p) => (p.part.voice ? exists(p.part.voice.file) : false))),
     },
   };
 };
@@ -81,19 +84,21 @@ const Placeholder: React.FC<{ name: string }> = ({ name }) => (
   </AbsoluteFill>
 );
 
-const Scene: React.FC<{ i: number; clipDur: number | null }> = ({ i, clipDur }) => {
-  const s = SCENES[i];
+const Scene: React.FC<{ s: Placed; clipDur: number | null }> = ({ s, clipDur }) => {
   const frame = useCurrentFrame();
   const len = f(s.dur);
-  const opacity = s.fadeIn > 0 ? interpolate(frame, [0, f(s.fadeIn)], [0, 1], clamp) : 1;
+  const fadeIn = s.fadeIn ?? 0;
+  const opacity = fadeIn > 0 ? interpolate(frame, [0, f(fadeIn)], [0, 1], clamp) : 1;
   // Clip ngắn hơn thời lượng cần -> phát chậm lại (tối đa 0.5x) cho đủ
   const rate = clipDur ? Math.max(0.5, Math.min(1, clipDur / s.dur)) : 1;
   // Zoom rất nhẹ để cảnh luôn chuyển động
   const zoom = interpolate(frame, [0, len], [1.0, 1.06], clamp);
   const filter = s.flashback ? "sepia(0.45) saturate(0.75) contrast(1.08) brightness(0.92)" : "none";
+  const volume = (fr: number) =>
+    AUDIO.clipVolume * interpolate(fr, [0, Math.max(1, f(fadeIn || 0.3)), len - 12, len], [0, 1, 1, 0], clamp);
   return (
     <AbsoluteFill style={{ opacity }}>
-      {clipDur && (s as any).square ? (
+      {clipDur && s.square ? (
         <AbsoluteFill>
           {/* Nền mờ lấy từ chính clip (tắt tiếng) */}
           <OffthreadVideo
@@ -103,22 +108,12 @@ const Scene: React.FC<{ i: number; clipDur: number | null }> = ({ i, clipDur }) 
           />
           {/* Clip vuông giữ nguyên, không cắt, không zoom */}
           <div style={{ position: "absolute", left: 0, top: 220, width: 1080, height: 1080 }}>
-            <OffthreadVideo
-              src={staticFile(s.file)}
-              playbackRate={rate}
-              volume={(fr) => AUDIO.clipVolume * interpolate(fr, [0, 9, len - 12, len], [0, 1, 1, 0], clamp)}
-              style={{ width: "100%", height: "100%", objectFit: "contain" }}
-            />
+            <OffthreadVideo src={staticFile(s.file)} playbackRate={rate} volume={volume} style={{ width: "100%", height: "100%", objectFit: "contain" }} />
           </div>
         </AbsoluteFill>
       ) : clipDur ? (
         <AbsoluteFill style={{ transform: `scale(${zoom})`, filter }}>
-          <OffthreadVideo
-            src={staticFile(s.file)}
-            playbackRate={rate}
-            volume={(fr) => AUDIO.clipVolume * interpolate(fr, [0, Math.max(1, f(s.fadeIn || 0.3)), len - 12, len], [0, 1, 1, 0], clamp)}
-            style={{ width: "100%", height: "100%", objectFit: "cover" }}
-          />
+          <OffthreadVideo src={staticFile(s.file)} playbackRate={rate} volume={volume} style={{ width: "100%", height: "100%", objectFit: "cover" }} />
         </AbsoluteFill>
       ) : (
         <Placeholder name={s.file} />
@@ -128,91 +123,75 @@ const Scene: React.FC<{ i: number; clipDur: number | null }> = ({ i, clipDur }) 
   );
 };
 
-const FadeText: React.FC<{ start: number; end: number; children: React.ReactNode; top: number }> = ({
-  start,
-  end,
-  children,
-  top,
-}) => {
+const CAPTION_STYLE: Record<Caption["style"], { top: number; css: React.CSSProperties }> = {
+  opening: {
+    top: 1330,
+    css: { fontFamily: SERIF, fontStyle: "italic", fontSize: 68, color: "#fff", lineHeight: 1.3, textShadow: "0 4px 24px rgba(0,0,0,0.9)" },
+  },
+  quote: {
+    top: 1200,
+    css: { fontFamily: SERIF, fontSize: 54, color: "#fdf6e3", lineHeight: 1.35, background: "rgba(0,0,0,0.45)", padding: "18px 30px", borderRadius: 16 },
+  },
+  ending: {
+    top: 1460,
+    css: { fontFamily: SERIF, fontStyle: "italic", fontSize: 64, color: "#fdf6e3", lineHeight: 1.35, textShadow: "0 4px 24px rgba(0,0,0,0.9)" },
+  },
+};
+
+// Chữ mờ dần vào, trượt nhẹ lên (start/end tính theo giây tuyệt đối trong video)
+const FadeText: React.FC<{ c: Caption; offset: number }> = ({ c, offset }) => {
   const frame = useCurrentFrame();
-  const o = interpolate(frame, [f(start), f(start) + 15, f(end) - 15, f(end)], [0, 1, 1, 0], clamp);
-  const y = interpolate(frame, [f(start), f(start) + 20], [20, 0], clamp);
+  const s = f(offset + c.start);
+  const e = f(offset + c.end);
+  const o = interpolate(frame, [s, s + 15, e - 15, e], [0, 1, 1, 0], clamp);
+  const y = interpolate(frame, [s, s + 20], [20, 0], clamp);
+  const st = CAPTION_STYLE[c.style];
   return (
-    <AbsoluteFill style={{ top, height: "auto", alignItems: "center", opacity: o, transform: `translateY(${y}px)`, padding: "0 70px" }}>
-      {children}
+    <AbsoluteFill style={{ top: st.top, height: "auto", alignItems: "center", opacity: o, transform: `translateY(${y}px)`, padding: "0 70px" }}>
+      <div style={{ ...st.css, textAlign: "center", whiteSpace: "pre-line" }}>{c.text}</div>
     </AbsoluteFill>
   );
 };
 
-const EndCard: React.FC = () => {
+// Nền tối dần ở nửa dưới cho đoạn kết, để chữ dễ đọc
+const EndingShade: React.FC<{ start: number }> = ({ start }) => {
   const frame = useCurrentFrame();
-  const s = f(TEXT.endCard.start);
-  const o = (d: number) => interpolate(frame, [s + d, s + d + 15], [0, 1], clamp);
-  return (
-    <AbsoluteFill style={{ opacity: o(0) }}>
-      <AbsoluteFill style={{ background: "linear-gradient(to bottom, transparent 62%, rgba(0,0,0,0.55) 80%)" }} />
-      <div style={{ position: "absolute", top: 1335, width: "100%", textAlign: "center", padding: "0 60px" }}>
-        <div style={{ fontFamily: SERIF, fontSize: 62, fontWeight: 700, color: "#fff", opacity: o(0), textShadow: "0 4px 20px #000" }}>
-          {TEXT.endCard.title}
-        </div>
-        <div style={{ fontFamily: SANS, fontSize: 38, color: "#e7d8c2", marginTop: 8, opacity: o(8) }}>{TEXT.endCard.subtitle}</div>
-        <div
-          style={{
-            display: "inline-block",
-            marginTop: 22,
-            padding: "12px 48px",
-            borderRadius: 60,
-            border: "3px solid #d6a96a",
-            color: "#f5deb3",
-            fontFamily: SANS,
-            fontWeight: 700,
-            fontSize: 42,
-            letterSpacing: 2,
-            opacity: o(16),
-          }}
-        >
-          {TEXT.endCard.url}
-        </div>
-      </div>
-    </AbsoluteFill>
-  );
+  const o = interpolate(frame, [f(start), f(start) + 20], [0, 1], clamp);
+  return <AbsoluteFill style={{ opacity: o, pointerEvents: "none", background: "linear-gradient(to bottom, transparent 55%, rgba(0,0,0,0.6) 78%)" }} />;
 };
 
-export const PredatorReel: React.FC<Props> = ({ clipDurations, hasMusic, hasVoice }) => {
-  const total = f(TOTAL);
-  const musicVol = (fr: number) =>
-    AUDIO.musicVolume *
-    interpolate(fr, [0, 30, f(6), f(10), f(14), total - 60, total], [0, 1, 1, 1.4, 1.4, 1, 0], clamp);
+export const PredatorReel: React.FC<PredatorProps> = ({ videoId, clipDurations, hasMusic, voices }) => {
+  const video = getVideo(videoId);
+  const frame = useCurrentFrame();
+  const total = f(video.total);
+  const [, body, ending] = video.parts;
+  // Nhạc: vào nhẹ, lên ở cao trào (giữa phần thân), hạ ở đoạn kết, tắt dần cuối video
+  const k = [0, 30, f(body.start), f((body.start + body.end) / 2), f(ending.start), total - 60, total];
+  for (let i = 1; i < k.length; i++) k[i] = Math.max(k[i], k[i - 1] + 1);
+  const musicVol = (fr: number) => AUDIO.musicVolume * interpolate(fr, k, [0, 1, 1, 1.4, 1.4, 1, 0], clamp);
+
   return (
     <AbsoluteFill style={{ background: "#000" }}>
-      {SCENES.map((s, i) => (
-        <Sequence key={s.file} from={f(s.start)} durationInFrames={f(s.dur)}>
-          <Scene i={i} clipDur={clipDurations?.[i] ?? null} />
+      {video.clips.map((s, i) => (
+        <Sequence key={`${s.file}-${i}`} from={f(s.start)} durationInFrames={f(s.dur)}>
+          <Scene s={s} clipDur={clipDurations?.[i] ?? null} />
         </Sequence>
       ))}
 
-      <FadeText start={TEXT.opening.start} end={TEXT.opening.end} top={1330}>
-        <div style={{ fontFamily: SERIF, fontStyle: "italic", fontSize: 68, color: "#fff", textAlign: "center", lineHeight: 1.3, whiteSpace: "pre-line", textShadow: "0 4px 24px rgba(0,0,0,0.9)" }}>
-          {TEXT.opening.text}
-        </div>
-      </FadeText>
+      <EndingShade start={ending.start} />
 
-      <FadeText start={TEXT.quote.start} end={TEXT.quote.end} top={1200}>
-        <div style={{ fontFamily: SERIF, fontSize: 54, color: "#fdf6e3", textAlign: "center", lineHeight: 1.35, whiteSpace: "pre-line", background: "rgba(0,0,0,0.45)", padding: "18px 30px", borderRadius: 16 }}>
-          {TEXT.quote.text}
-        </div>
-      </FadeText>
+      {video.parts.map((p) => (p.part.captions ?? []).map((c, i) => <FadeText key={`${p.kind}-${i}`} c={c} offset={p.start} />))}
 
-      <EndCard />
-
-      {/* Chớp tối nhẹ ở khung cuối */}
-      <AbsoluteFill style={{ background: "#000", opacity: interpolate(useCurrentFrame(), [total - 8, total], [0, 0.6], clamp), pointerEvents: "none" }} />
+      {/* Tối dần về đen ở cuối video */}
+      <AbsoluteFill style={{ background: "#000", opacity: interpolate(frame, [total - 20, total], [0, 1], clamp), pointerEvents: "none" }} />
 
       {hasMusic && <Audio src={staticFile(AUDIO.music)} volume={musicVol} />}
-      {hasVoice && (
-        <Sequence from={f(AUDIO.voiceStart)}>
-          <Audio src={staticFile(AUDIO.voice)} />
-        </Sequence>
+      {video.parts.map((p, i) =>
+        p.part.voice && voices?.[i] ? (
+          <Sequence key={`voice-${p.kind}`} from={f(p.start + p.part.voice.start)}>
+            <Audio src={staticFile(p.part.voice.file)} />
+          </Sequence>
+        ) : null
       )}
     </AbsoluteFill>
   );

@@ -1,0 +1,36 @@
+LEAKED CLASSIFIED FILES — SECRETLY FILMED FROM FAR AWAY: THE CORNFIELD AT NIGHT (10s, 9:16)
+ONE PROMPT = ONE 10-SECOND VIDEO, ONE CONTINUOUS TAKE. Blurry, shaky, low quality, filmed in secret from far away.
+
+################ META AI VERSION (use this one on Meta AI) ################
+Copy and paste:
+
+Vertical 9:16 shaky phone video, one continuous shot, no cuts, secretly filmed at night from inside a cornfield far away at max zoom, corn leaves in front of the lens. Very low quality 360p amateur footage: blurry, out of focus, pixelated, grainy, shaking hands, motion blur, washed-out colors, looks like a real leaked video, not a movie. Far away at the edge of the field, under the headlights of black trucks, small blurry people in lab coats and a man in a long black coat with his back to the camera stand around a tall thin pale gray alien with dull skin, just a blurry shape. The alien slowly turns and stares straight at the camera. There is only one alien in the whole video. It stays far away and small the whole time, never coming closer, and the camera never zooms in on it. The camera quickly swings away into the corn and the video ends.
+
+#############################################################################
+
+
+OTHER TOOLS (Veo, Sora, Kling, Hailuo):
+
+===================== PROMPT (copy from here) =====================
+
+Vertical phone video, one continuous take, no cuts. Filmed in secret at night on an old smartphone at maximum digital zoom, crouching inside a cornfield about 300 meters away. Very low quality, like a 360p video uploaded many times: very blurry, out of focus and pixelated from the zoom, heavy compression blocks, strong shaky hands with sudden jerks, heavy motion blur every time the phone moves, the image never stays still or sharp, smeared details, noise, autofocus slowly searching, heavy noise in the dark, dry corn leaves out of focus swaying in front of the lens.
+
+Far away at the edge of the field, three black trucks with their headlights on are parked in a circle. In the light, a few small blurry people in lab coats stand together, one tall man in a long black coat with his back to the camera, and in the middle a tall thin pale gray figure with dull skin with a large head, taller than everyone, only a blurry shape.
+
+For a few seconds nothing much happens, the corn rustles, the phone shakes. The shaking gets worse. Then the gray figure slowly turns its head and looks straight at the camera. There is only one alien in the whole video. It stays far away and small the whole time, never coming closer, and the camera never zooms in on it. The phone holder freezes, then quickly swings the phone away into the corn, and the video ends.
+
+Sound: phone microphone with wind noise, corn leaves rustling close to the mic, crickets, truck engines idling, nervous breathing, the crickets stop, a gasp.
+
+===================== (copy until here) =====================
+
+
+NEGATIVE PROMPT (if the tool has a separate field):
+cuts, montage, multiple shots, cinematic, film look, dramatic lighting, color grading, HDR, sharp, in focus, stable, steady, tripod, high detail, high resolution, 4k, clean image, smooth camera, gimbal, drone shot, slow motion, epic, CGI, 3d render, video game, cartoon, close-up, detailed faces, detailed alien skin, glowing eyes, music, text, subtitles, logo, watermark, morphing, extra limbs, recognizable celebrities
+
+SETTINGS + TIPS:
+- 9:16, text-to-video, 10 seconds. Turn OFF "enhance / prompt optimizer / magic prompt".
+- If the alien looks too detailed/CGI, add "the alien is only a blurry gray silhouette".
+- Generate 3–4 versions, keep the most boring-looking, shakiest one — that is the most believable.
+- CapCut: sharpness −20 to −30, light "Camera Shake" effect, a little noise, export 480p or 720p.
+- On-screen text (top): 0s "Footage they never wanted you to see…", 9.5s "Part 2?".
+- Add "AI-generated video" to the post caption.

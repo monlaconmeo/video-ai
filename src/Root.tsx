@@ -1,21 +1,27 @@
 import React from "react";
-import { Composition } from "remotion";
+import { Composition, Folder } from "remotion";
 import { ReelAd } from "./ReelAd";
 import { PredatorReel, calculatePredatorMetadata } from "./predator/PredatorReel";
-import { FPS, TOTAL } from "./predator/config";
+import { FPS, VIDEOS } from "./predator/config";
 
 export const RemotionRoot: React.FC = () => (
   <>
     <Composition id="ReelAd" component={ReelAd} durationInFrames={450} fps={30} width={1080} height={1920} />
-    <Composition
-      id="PredatorReel"
-      component={PredatorReel}
-      durationInFrames={FPS * TOTAL}
-      fps={FPS}
-      width={1080}
-      height={1920}
-      defaultProps={{ clipDurations: [null, null, null, null, null], hasMusic: false, hasVoice: false }}
-      calculateMetadata={calculatePredatorMetadata}
-    />
+    {/* Mỗi tổ hợp HOOK--THÂN--KẾT là một video riêng */}
+    <Folder name="Predator">
+      {VIDEOS.map((v) => (
+        <Composition
+          key={v.id}
+          id={v.id}
+          component={PredatorReel}
+          durationInFrames={Math.round(v.total * FPS)}
+          fps={FPS}
+          width={1080}
+          height={1920}
+          defaultProps={{ videoId: v.id, clipDurations: v.clips.map(() => null), hasMusic: false, voices: v.parts.map(() => false) }}
+          calculateMetadata={calculatePredatorMetadata}
+        />
+      ))}
+    </Folder>
   </>
 );

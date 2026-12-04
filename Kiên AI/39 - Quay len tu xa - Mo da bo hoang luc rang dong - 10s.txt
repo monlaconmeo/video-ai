@@ -1,0 +1,62 @@
+LEAKED CLASSIFIED FILES — SECRETLY FILMED FROM FAR AWAY: THE ABANDONED QUARRY AT DAWN (10s, 9:16)
+ONE PROMPT = ONE 10-SECOND VIDEO, ONE CONTINUOUS TAKE. Blurry, shaky, low quality, filmed in secret from far away.
+Update: when the creature looks at the camera, the people with it turn and look too; the person filming shakes much more, voice trembling with fear.
+Deserted place, panicking person filming (phone drifts the wrong way), ending: the creature looks into the camera, the person turns away in fear, video ends. Realistic panicked voice.
+
+################ META AI VERSION (use this one on Meta AI) ################
+Copy and paste:
+
+Vertical 9:16 shaky phone video, one continuous shot, no cuts, secretly filmed lying flat at the edge of a cliff above an abandoned stone quarry at dawn, looking down into the pit: grey fog, a rusty excavator, pale blue morning light, a puddle of muddy water, nobody else around. Very low quality 360p amateur footage: blurry, grainy, pixelated, motion blur, washed-out colors, looks like a real leaked video, not a movie. The view stays wide, no zoom, everyone stays tiny and far away. Far away, at the bottom of the quarry next to the rusty excavator a tall man in a long black coat with his back to the camera stands with two soldiers, and in front of them stands a single tall thin creature with dull pale gray skin, only a little taller than the soldiers, as tiny and blurry as everyone else. The person filming is panicking: hands shaking violently and uncontrollably, the whole image trembling and jerking nonstop, the phone keeps drifting the wrong way, into the grass, then sideways to the grey sky, then searching back down to find them. The creature slowly turns its head and looks directly into the camera, while it stays tiny and far away. Right after, everyone with it also slowly turns around and stares straight at the camera too, their faces too dark and blurry to see, all of them still tiny and far away. The shaking becomes extreme. The person gasps, quickly rolls back away from the cliff edge, the phone turning to the sky, and the video ends. Sound: heavy panicked breathing close to the microphone, wind over the cliff, birds starting to sing, loose gravel trickling down, a trembling, stuttering, terrified whisper, the voice shaking and breaking, teeth chattering: "O-oh my G-God… what is that… what is that thing?", a sharp terrified gasp, fumbling noises.
+
+#############################################################################
+
+IF IT GOES WRONG ON META AI:
+- 2 creatures → delete "with two soldiers," (fewer people = less duplicating).
+- Close-up face appears → change "looks directly into the camera" to "looks toward the camera from far away", or cut that 1 second out in CapCut.
+- Voice sounds fake → mute the video and record your own voice (see PANIC VOICE below).
+- Generate 3–4 versions and keep the best; Meta AI changes a lot between tries.
+
+
+OTHER TOOLS (Veo, Sora, Kling, Hailuo):
+
+===================== PROMPT (copy from here) =====================
+
+Vertical phone video, one continuous take, no cuts. Filmed in secret on an old smartphone, lying flat at the edge of a cliff above an abandoned stone quarry at dawn, looking down into the pit: grey fog, a rusty excavator, pale blue morning light, a puddle of muddy water, nobody else around. Blurry dry grass blades sway across the bottom of the frame. Very low quality, like a 360p video uploaded many times: blurry, grainy, pixelated, heavy compression blocks, noise, washed-out colors. The view stays wide, no zoom, everyone stays tiny far away.
+
+Far away, at the bottom of the quarry next to the rusty excavator a tall man in a long black coat with his back to the camera stands with two soldiers, and in front of them stands a single tall thin creature with dull pale gray skin, only a little taller than the soldiers, as tiny and blurry as everyone else.
+
+The person filming is panicking. Their hands shake violently and uncontrollably, the whole image trembles and jerks nonstop, the phone keeps drifting the wrong way: into the grass, then sideways to the grey sky, then searching back down and finds them again, the autofocus pumping in and out.
+
+The creature slowly turns its head and looks directly into the camera, still tiny and far away, it does not move closer. Right after, everyone with it also slowly turns around and stares straight at the camera too, their faces too dark and blurry to see, all of them still tiny and far away. The shaking becomes extreme. One second of stillness. The person filming gasps and quickly rolls back away from the cliff edge, the phone turning to the sky, the image smears with motion blur, and the video ends.
+
+The person filming whispers in a trembling, stuttering, breathless voice, shaking so much the words break apart, teeth chattering, almost crying: "O-oh my G-God… what is that… what is that thing?" Then, when the creature looks at the camera: "N-no, no, no — oh God —" and a sharp gasp.
+
+Sound: heavy fast panicked breathing close to the microphone, wind over the cliff, birds starting to sing, loose gravel trickling down, then sudden silence, then the sharp gasp and fumbling as the phone turns away.
+
+===================== (copy until here) =====================
+
+
+NEGATIVE PROMPT (if the tool has a separate field):
+two creatures, multiple aliens, duplicate characters, crowd, bystanders, busy place, close-up, zoom in, face filling the frame, creature coming closer, bright colors, teal skin, blue skin, glowing eyes, detailed alien skin, calm voice, narrator voice, acting voice, music, cuts, montage, multiple shots, cinematic, film look, dramatic lighting, color grading, HDR, sharp, in focus, stable, tripod, high detail, 4k, clean image, smooth camera, gimbal, slow motion, CGI, 3d render, video game, cartoon, detailed faces, text, subtitles, logo, watermark, morphing, extra limbs, recognizable celebrities
+
+
+=====================================================================
+PANIC VOICE — HOW TO MAKE IT SOUND REAL (CapCut)
+=====================================================================
+AI voices sound like acting. Most realistic: mute the video and record your own voice on your phone.
+- Jog in place for 30 seconds first so the breathing is real, hold the phone close to your mouth, watch the video while recording and react to it.
+  0–3s:   fast breathing only
+  3–6s:   "O-oh my G-God… what is that… what is that thing?"
+  6–8s:   (breath held, silence)
+  8–9s:   "N-no, no, no — oh God —" + sharp gasp
+  9–10s:  rustling / thump as the phone turns away, silence
+- Mumble, stop mid-word, swallow, shaky voice. Imperfect = real. Record 5–6 takes, keep the best.
+- Make the voice tremble for real: tense your stomach, let your jaw and chin shake, stutter the first letters ("O-oh my G-God", "N-no, no"), let the voice crack and go higher on the last words, breathe in sharply between words.
+- No noise reduction. Voice 100%, a quiet room/wind sound underneath.
+- Or use real recorded sounds from CapCut / Pixabay / Freesound: "panic breathing", "scared whisper", "gasp".
+
+SETTINGS + TIPS:
+- 9:16, text-to-video, 10 seconds. Turn OFF "enhance / prompt optimizer / magic prompt".
+- CapCut: sharpness −20 to −30, light "Camera Shake" effect, a little noise, export 480p or 720p.
+- On-screen text (top): 0s "Footage they never wanted you to see…", 9.5s "Part 2?".
+- Add "AI-generated video" to the post caption.

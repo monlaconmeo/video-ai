@@ -1,0 +1,37 @@
+QUAY LÉN TỪ XA: NGHĨA TRANG MỘ NỔI Ở NEW ORLEANS (10s, 9:16)
+Sinh vật: NGƯỜI NGOÀI HÀNH TINH | Đi cùng: NHÀ KHOA HỌC + LÍNH | Kết: sinh vật dừng lại, nhìn qua khe giữa các ngôi mộ về phía chỗ nấp (không nhìn thẳng camera), đèn lồng lướt sát mép mộ đá, người quay nín thở rồi hoảng hốt quay đi.
+Cốt truyện: nửa đêm trong sương mỏng, người quay nấp sau một ngôi mộ đá cũ trong nghĩa trang mộ nổi ở New Orleans, Louisiana. Giữa các dãy mộ trắng, một đoàn đèn nhỏ chậm rãi đi qua: lính và nhà khoa học dẫn một sinh vật xám cao gầy. Sinh vật bỗng dừng lại, quay đầu nhìn vào khe giữa các ngôi mộ, một nhà khoa học giơ đèn lên, ánh sáng lướt sát mép mộ đá. Không ai nhìn thẳng vào camera. Người quay nín thở, rồi hoảng hốt quay đi.
+
+################ BẢN META AI (dán cái này vào Meta AI) ################
+Copy và dán:
+
+Vertical 9:16 shaky phone video, one continuous shot, no cuts, secretly filmed at midnight in light fog from behind a crumbling white stone tomb in an old above-ground cemetery in New Orleans, Louisiana, looking down a narrow row of tombs. Very low quality 360p amateur footage: blurry, grainy, pixelated, motion blur, washed-out colors, looks like a real leaked video, not a movie. Filmed from very far away through the phone's maximum digital zoom, the image heavily pixelated and smeared, every small shake of the hands magnified, everyone far away and blurry, no detail. A slow procession of small lights moves between the tombs: two soldiers and two scientists carrying lanterns lead a single tall thin gray creature through the fog. The person filming is panicking: hands trembling, the phone drifting onto the cracked tomb, then the weeds, then searching back. The creature suddenly stops and turns its head toward the gap between the tombs, a scientist lifts a lantern, the light passing just beside the stone tomb, never hitting the lens. They all look this way, but not directly into the camera, searching a little to the side, all far away and blurry. The person holds their breath, terrified of being seen, then gasps, turns away and runs, the image smearing across white tombs into darkness, then a shaky thumb fumbles on the screen, a soft click, the recording stops abruptly and cuts to black, and the video ends. Sound: cicadas and frogs, distant foghorn on the river, soft footsteps on gravel, a faint radio crackle, heavy breathing close to the microphone, a trembling whisper: "Oh Lord… oh Lord, it stopped… it's l-looking…", then a terrified whisper "Did they see me?…", running steps on gravel paths. Finally a soft click as the recording stops, then total silence.
+
+#############################################################################
+
+NẾU META AI RA LỖI:
+- Sinh vật / lính nhìn thẳng vào camera → thêm "they look toward the hiding place, but never into the lens, always a little to the side".
+- Ra hình ma, xác chết → thêm "no ghosts, no bodies, only the soldiers, scientists and one gray creature".
+- Quá nhiều đèn, cảnh sáng → thêm "only two small lanterns, deep fog and darkness".
+- Sinh vật đi về phía camera → thêm "the creature stays far away and does not move closer".
+
+
+CÔNG CỤ KHÁC (Veo, Sora, Kling, Hailuo):
+
+===================== PROMPT (copy từ đây) =====================
+
+Vertical phone video, one continuous take, no cuts. Filmed in secret on an old smartphone at midnight in light fog, crouching behind a crumbling whitewashed stone tomb in an old above-ground cemetery in New Orleans, Louisiana. The blurry cracked corner of the tomb covers the right side of the frame. Beyond it, a narrow gravel path runs between rows of pale tombs with iron crosses, fading into mist. Very low quality, like a 360p video uploaded many times: blurry, grainy, pixelated, heavy compression blocks, noise, washed-out colors. Filmed from very far away through the phone's maximum digital zoom, the image heavily pixelated and smeared, every small shake of the hands magnified, everyone stays far away and blurry, no detail.
+
+A slow procession of small swaying lights moves between the tombs far down the path. Two soldiers in dark uniforms and two scientists in pale coats carrying lanterns walk on both sides of a single tall thin gray creature. It moves slowly, its long arms hanging, its large head barely visible in the fog.
+
+The person filming is panicking. Their hands tremble nonstop, the phone drifts onto the cracked plaster of the tomb, down to the weeds and gravel, then searches back, the autofocus lost in the fog.
+
+The creature suddenly stops. It turns its head toward the gap between the tombs. One scientist lifts a lantern high and swings it toward the gap, the warm light passing just beside the stone tomb, glowing on the plaster next to the camera, never hitting the lens. The soldiers and scientists turn and look this way too, searching, but none of them, and not the creature, looks directly into the camera, their gaze a little to the side, still far away and blurry. The person holds their breath, terrified of being seen, then gasps, turns away and runs, the image smearing across white tombs into darkness, then a shaky thumb fumbles on the screen, a soft click, the recording stops abruptly and cuts to black, and the video ends.
+
+Sound: cicadas and frogs, a distant foghorn from the Mississippi River, slow footsteps on gravel, a faint military radio crackle, heavy panicked breathing close to the microphone, a trembling stuttering whisper: "Oh Lord… oh Lord, it stopped… it's l-looking…", then a breathless whisper "Did they see me?… did they see me?", running steps on gravel paths. Finally a soft click as the recording stops, then total silence.
+
+===================== (copy đến đây) =====================
+
+
+NEGATIVE PROMPT:
+two creatures, multiple aliens, crowd, ghosts, skeletons, zombies, close-up, wide angle shot, sharp zoom, detailed faces, face filling the frame, creature coming closer, glowing eyes, bright colors, cinematic, film look, dramatic lighting, HDR, sharp, in focus, stable, tripod, 4k, clean image, gimbal, slow motion, CGI, 3d render, cartoon, video game, calm voice, narrator, music, text, subtitles, logo, watermark, morphing, extra limbs, looking directly at the camera, eye contact with the camera, staring into the lens, light shining into the lens

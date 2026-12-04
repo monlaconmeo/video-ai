@@ -1,0 +1,39 @@
+QUAY LÉN TỪ XA: SINH VẬT BÒ TRONG CHUỒNG BÒ SỮA (10s, 9:16)
+Sinh vật: SINH VẬT BÒ BỐN CHÂN | Đi cùng: NHÀ KHOA HỌC | Kết: sinh vật dừng giữa đàn bò ngẩng đầu, nhà khoa học quay đèn về phía vách gỗ (không nhìn thẳng, không chiếu trúng camera), người quay sợ bị phát hiện, chạy vào cánh đồng.
+Cốt truyện: đêm đông ở một trang trại bò sữa tại Wisconsin, người quay nghe đàn bò kêu loạn nên ra xem, nhìn qua khe hở giữa hai tấm ván của vách chuồng. Bên trong, dưới ánh đèn vàng, hai nhà khoa học mặc đồ bảo hộ đứng quan sát một sinh vật da trắng bệch, không lông, bò bằng bốn chân len lỏi giữa đàn bò đang hoảng sợ. Nó dừng lại, ngẩng đầu, các nhà khoa học quay đèn về phía vách, nhưng không ai nhìn thẳng vào camera. Người quay nín thở rồi bỏ chạy.
+
+################ BẢN META AI (dán cái này vào Meta AI) ################
+Copy và dán:
+
+Vertical 9:16 shaky phone video, one continuous shot, no cuts, secretly filmed at night through a narrow gap between the wooden wall boards of an old red dairy barn in Wisconsin, looking inside. Very low quality 360p amateur footage: blurry, grainy, pixelated, motion blur, washed-out colors, looks like a real leaked video, not a movie. Filmed from very far away through the phone's maximum digital zoom, the image heavily pixelated and smeared, every small shake of the hands magnified, everything far away and blurry, no detail. The blurry dark edges of the wooden boards frame both sides of the image. Inside, dim yellow bulbs, hay on the floor, a row of black and white cows in stalls, nervous, pulling back and stamping. Two scientists in white protective suits with flashlights stand at the far end, watching. A single pale, hairless creature with a thin human-like body walking on all fours, not an animal, crawls slowly between the cows' legs. The person filming is panicking: hands shaking nonstop, the phone sliding onto the boards, then down into the snow, then searching back for the gap. The creature stops and lifts its head toward the barn wall, searching, but not directly into the camera, its head turned a little to the side. The scientists turn their flashlights toward the wall, but not directly into the camera, searching a little to the side, the beams passing just beside the gap, never hitting the lens. The person holds their breath, terrified of being seen, then gasps, turns away and runs into the snowy field, the image shaking white and black, then a shaky thumb fumbles on the screen, a soft click, the recording stops abruptly and cuts to black, and the video ends. Sound: cows mooing in panic, hooves stamping on wood, chains on the stalls rattling, cold wind outside, a soft dragging crawl through hay, heavy breathing close to the microphone, a trembling whisper: "The cows… they're scared of it…", a whisper "Did they see me?…". Finally a soft click as the recording stops, then total silence.
+
+#############################################################################
+
+NẾU META AI RA LỖI:
+- Sinh vật / nhà khoa học nhìn thẳng vào camera → thêm "they look toward the hiding place, but never into the lens, always a little to the side".
+- Sinh vật trông như con bê hoặc con chó → thêm "pale grey human-like body with long thin arms, no fur, clearly not an animal".
+- Khung hình không thấy khe ván → đưa "filmed through a narrow gap between dark wooden boards" lên đầu câu.
+- Bò bị tấn công → thêm "the creature does not touch the cows, it only crawls between them".
+
+
+CÔNG CỤ KHÁC (Veo, Sora, Kling, Hailuo):
+
+===================== PROMPT (copy từ đây) =====================
+
+Vertical phone video, one continuous take, no cuts. Filmed in secret on an old smartphone on a winter night, through a narrow gap between the wooden wall boards of an old red dairy barn in Wisconsin, looking inside. The blurry dark edges of the boards cover both sides of the frame. Very low quality, like a 360p video uploaded many times: blurry, grainy, pixelated, heavy compression blocks, noise, washed-out colors. Filmed from very far away through the phone's maximum digital zoom, the image heavily pixelated and smeared, every small shake of the hands magnified, everything stays far away and blurry, no detail.
+
+Inside, a few dim yellow bulbs hang from the beams. Hay covers the floor. A row of black and white dairy cows stand in their stalls, nervous, pulling back on their chains and stamping. At the far end, two scientists in white protective suits with flashlights stand still, watching.
+
+A single pale, hairless creature crawls slowly on all fours between the cows' legs, a thin human-like body with long bony limbs, not an animal, blurry and without details. It does not touch the cows.
+
+The person filming is panicking. Their hands shake nonstop, the phone slides onto the boards, then down into the snow, then searches back for the gap, the autofocus hunting between wood and the barn light.
+
+The creature stops and slowly lifts its head toward the barn wall, searching, but never directly into the camera, its head aimed a little to the side. The scientists turn and point their flashlights at the wall, searching a little to the side. The beams pass just beside the gap, light leaking between the boards, never hitting the lens. The person holds their breath, terrified of being seen, then gasps, turns away and runs into the snowy field, the image shaking white and black. Then a shaky thumb fumbles on the screen, a soft click, the recording stops abruptly and cuts to black. The video ends.
+
+Sound: cows mooing in panic, hooves stamping on wood, stall chains rattling, cold wind howling outside, a soft dragging crawl through hay, heavy breathing close to the microphone, a trembling whisper: "The cows… they're scared of it…", the sharp gasp, a whisper "Did they see me?…". Finally a soft click as the recording stops, then total silence.
+
+===================== (copy đến đây) =====================
+
+
+NEGATIVE PROMPT:
+real dog, wolf, fur, calf, animal attack, blood, shooting, gunfire, explosions, two creatures, multiple creatures, crowd, close-up, wide angle shot, sharp zoom, detailed faces, face filling the frame, creature coming closer, glowing eyes, bright colors, daylight, cinematic, film look, dramatic lighting, HDR, sharp, in focus, stable, tripod, 4k, clean image, gimbal, slow motion, CGI, 3d render, cartoon, video game, calm voice, narrator, music, text, subtitles, logo, watermark, morphing, extra limbs, looking directly at the camera, eye contact with the camera, staring into the lens, light shining into the lens

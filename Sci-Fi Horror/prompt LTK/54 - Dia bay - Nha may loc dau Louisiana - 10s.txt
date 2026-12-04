@@ -1,0 +1,37 @@
+QUAY LÉN TỪ XA: ĐĨA BAY GIỮA CÁC THÁP NHÀ MÁY LỌC DẦU LOUISIANA (10s, 9:16)
+Sinh vật: ĐĨA BAY | Đi cùng: LÍNH | Kết: đèn pin của lính lướt sát đống ống thép, lính quay ra nhìn về phía đó (không nhìn thẳng camera), người quay nín thở rồi bỏ chạy.
+Cốt truyện: người quay nấp sau một đống ống thép lớn ở rìa nhà máy lọc dầu ven sông Mississippi, Louisiana, trong đêm ẩm và mù khói. Giữa những tháp chưng cất và ngọn lửa đuốc khí, một đĩa bay kim loại xám lơ lửng im lặng, ngọn lửa đuốc bị hút nghiêng về phía nó, lính đứng gác dưới chân tháp. Một nhóm lính đi tuần rọi đèn pin dọc bãi ống, lướt sát chỗ nấp, họ quay ra nhìn về phía đó nhưng không nhìn thẳng vào camera. Người quay nín thở vì sợ bị phát hiện rồi bỏ chạy.
+
+################ BẢN META AI (dán cái này vào Meta AI) ################
+Copy và dán:
+
+Vertical 9:16 shaky phone video, one continuous shot, no cuts, secretly filmed on a humid hazy night from behind a big stack of steel pipes at the edge of an oil refinery in Louisiana, tall towers, tanks and tangled pipes lit by small yellow work lights and gas flares. Very low quality 360p amateur footage: blurry, grainy, pixelated, motion blur, washed-out colors, looks like a real leaked video, not a movie. Filmed from very far away through the phone's maximum digital zoom, the image heavily pixelated and smeared, every small shake of the hands magnified, everything far away and blurry, no detail. A single dull gray metal flying saucer hovers silently between two refinery towers, no bright lights, the orange flame of a gas flare bending toward it. Soldiers stand guard at the foot of the towers beside a military truck. The person filming is panicking: hands shaking nonstop, the phone scraping along the rusty pipe ends, dropping to the oily gravel, then searching back. Three soldiers walk along the pipe yard with flashlights, one beam passing just beside the stack of pipes, never hitting the lens. The soldiers turn and look toward the pipes, but not directly into the camera, searching a little to the side. The person holds their breath, terrified of being seen, then gasps, turns away and runs between the tanks, then a shaky thumb fumbles on the screen, a soft click, the recording stops abruptly and cuts to black, and the video ends. Sound: the roar of the gas flare, steam hissing, a constant industrial rumble, a deep wavering hum under it, a radio crackling, heavy breathing close to the microphone, a stuttering whisper: "The fire's bending… it's pulling the fire…", a panicked whisper "Did they see me?…", boots splashing through oily puddles. Finally a soft click as the recording stops, then total silence.
+
+#############################################################################
+
+NẾU META AI RA LỖI:
+- Sinh vật / lính nhìn thẳng vào camera → thêm "they look toward the hiding place, but never into the lens, always a little to the side".
+- Đĩa bay sáng rực, nhiều màu → thêm "old dull metal, no colorful lights".
+- Ra cảnh cháy nổ nhà máy → thêm "no explosion, no fire spreading, only the normal flare at the top of the tower".
+- Ống thép không thấy trong khung hình → thêm "the blurry round ends of steel pipes cover the right edge of the frame".
+
+
+CÔNG CỤ KHÁC (Veo, Sora, Kling, Hailuo):
+
+===================== PROMPT (copy từ đây) =====================
+
+Vertical phone video, one continuous take, no cuts. Filmed in secret on an old smartphone on a humid hazy night, crouching behind a big stack of steel pipes at the edge of an oil refinery along the Mississippi River in Louisiana. Tall distillation towers, round storage tanks and tangled pipes rise into the haze, lit by small yellow work lights and orange gas flares. The blurry round ends of the rusty pipes cover the right edge of the frame. Very low quality, like a 360p video uploaded many times: blurry, grainy, pixelated, heavy compression blocks, noise, washed-out colors. Filmed from very far away through the phone's maximum digital zoom, the image heavily pixelated and smeared, every small shake of the hands magnified, everything stays far away and blurry, no detail.
+
+A single dull gray metal flying saucer hovers silently between two refinery towers, no colorful lights, half hidden in the smoky haze. The orange flame of a nearby gas flare slowly bends sideways toward it. Soldiers stand guard at the foot of the towers next to a military truck.
+
+The person filming is panicking. Their hands shake nonstop, the phone scrapes along the rusty pipe ends, drops toward the oily gravel, then searches back, the autofocus failing in the haze.
+
+Three soldiers walk along the pipe yard with flashlights, checking between the stacks. One beam sweeps across the gravel, closer and closer, then passes just beside the stack of pipes, lighting the rusty metal next to the person, never hitting the lens. The soldiers turn and look toward the pipes, searching, but none of them looks directly into the camera, their gaze a little to the side. The person holds their breath, terrified of being seen, then gasps, turns away and runs between the storage tanks, the image streaking orange and black. Then a shaky thumb fumbles on the screen, a soft click, the recording stops abruptly and cuts to black. The video ends.
+
+Sound: the roar of the gas flare, steam hissing from valves, a constant industrial rumble, a deep wavering hum underneath it all, a soldier calling out in the pipe yard, a crackling radio, heavy panicked breathing close to the microphone, a stuttering whisper: "The fire's bending… it's pulling the fire…", a panicked whisper "Did they see me?…", boots splashing through oily puddles. Finally a soft click as the recording stops, then total silence.
+
+===================== (copy đến đây) =====================
+
+
+NEGATIVE PROMPT:
+colorful lights, neon, glowing rainbow UFO, two UFOs, multiple saucers, aliens visible, saucer coming closer, explosion, fire spreading, burning refinery, daylight, two creatures, multiple creatures, crowd, close-up, wide angle shot, sharp zoom, detailed faces, face filling the frame, creature coming closer, bright colors, cinematic, film look, dramatic lighting, HDR, sharp, in focus, stable, tripod, 4k, clean image, gimbal, slow motion, CGI, 3d render, cartoon, video game, calm voice, narrator, music, text, subtitles, logo, watermark, morphing, looking directly at the camera, eye contact with the camera, staring into the lens, light shining into the lens

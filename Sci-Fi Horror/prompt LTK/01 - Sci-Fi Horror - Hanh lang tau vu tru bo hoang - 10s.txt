@@ -1,0 +1,57 @@
+SCI-FI HORROR — HÀNH LANG TÀU VŨ TRỤ BỎ HOANG (10s, 9:16 dọc)
+1 PROMPT = 1 VIDEO 10 GIÂY. Điện ảnh, siêu thực, kinh dị người ngoài hành tinh.
+Cốt truyện: phi hành gia đi một mình trong con tàu bỏ hoang → nghe tiếng động → quay lại không thấy gì → sinh vật ngoài hành tinh từ từ hiện ra trên trần ngay phía sau cô → đèn tắt, hết video.
+
+################ BẢN META AI (dán cái này vào Meta AI) ################
+Copy và dán:
+
+Vertical 9:16 cinematic sci-fi horror video, one continuous shot, no cuts, 10 seconds. A lone female astronaut in a worn white spacesuit without a helmet walks slowly down a narrow abandoned spaceship corridor, holding a flashlight, breathing heavily. The corridor is dark and wet, with cables hanging from the ceiling, frost on the metal walls, and red emergency lights blinking slowly. The camera follows close behind her at shoulder height. A metallic scraping sound comes from somewhere ahead. She stops and points her flashlight forward, nothing is there. Behind her, on the ceiling, a tall thin alien creature slowly unfolds out of the shadows: pale translucent gray skin with faint glowing blue veins, no eyes, very long thin fingers, its head bending down toward her. She feels something and slowly turns her head, her face frozen in terror, the flashlight beam shaking. The creature's head opens vertically like a flower. The red lights flicker and everything cuts to black. Sound: heavy breathing inside a quiet ship, deep metal creaking, dripping water, a low distorted clicking from the creature, a sharp gasp, then total silence. Ultra realistic, dark, film grain, cold blue and red lighting, no text, no music.
+
+#############################################################################
+
+NẾU META AI RA LỖI:
+- Sinh vật hiện ra 2 con → thêm "only one creature" ngay sau "alien creature".
+- Sinh vật xuất hiện quá sớm → xoá câu "A metallic scraping sound…" và "She stops…", cho video ngắn gọn hơn.
+- Mặt cô ấy bị méo → đổi "her face frozen in terror" thành "we see only the side of her face".
+- Quá sáng, không đáng sợ → thêm "very dark, most of the frame in shadow" vào cuối.
+- Tạo 3–4 bản, giữ bản đẹp nhất; Meta AI thay đổi rất nhiều giữa các lần tạo.
+
+
+CÔNG CỤ KHÁC (Veo, Sora, Kling, Hailuo) — bản chi tiết có 3 cảnh:
+
+===================== PROMPT (copy từ đây) =====================
+
+Vertical 9:16 ultra-photorealistic sci-fi horror film, 10 seconds, three shots connected by hard cuts. Dark cinematic atmosphere, cold blue moonlight from small windows, slow blinking red emergency lights, frost, floating dust, subtle film grain, anamorphic lens, shallow depth of field.
+
+0–3s: Wide shot. A derelict research spaceship drifts silently in front of a dark planet. Its hull is cracked, one window flickers with red light. Slow push-in toward the window.
+
+3–7s: Inside, a lone female astronaut in a worn white spacesuit, no helmet, short dark hair, walks slowly down a narrow frozen corridor holding a flashlight. Cables hang from the ceiling, water drips. The camera follows behind her at shoulder height. A metallic scrape echoes ahead; she stops and aims the flashlight forward — nothing. Behind her, on the ceiling, deep in shadow, a tall thin alien slowly unfolds: pale translucent gray skin, faint glowing blue veins, no eyes, long thin fingers, joints bending the wrong way. She does not see it.
+
+7–10s: Close-up of her face from the front, sweat and frozen breath, eyes wide. She slowly turns her head to look behind her. Over her shoulder, out of focus, the creature's head splits open vertically like petals, revealing faint blue light inside. The red light flickers twice and the image cuts to black.
+
+Sound: heavy breathing, deep hull creaking, dripping water, distant metallic scraping, a low wet clicking sound getting closer, the flashlight buzzing, a sharp gasp, then sudden total silence.
+
+Maintain the same astronaut and the same creature throughout. Realistic human anatomy, realistic alien skin, natural movement.
+
+===================== (copy đến đây) =====================
+
+
+NEGATIVE PROMPT (nếu công cụ có ô riêng):
+two creatures, multiple aliens, crowd, bright lighting, daylight, cartoon, anime, 3d render, video game, plastic skin, cute alien, green alien, big black eyes, helmet covering face, distorted face, extra limbs, extra fingers on the human, morphing, blurry face, text, subtitles, logo, watermark, music, narrator, happy mood, recognizable celebrities, famous movie monsters
+
+
+=====================================================================
+ÂM THANH (CapCut)
+=====================================================================
+Nếu âm thanh AI không đủ rợn, tắt tiếng video và ghép âm thanh thật (CapCut / Pixabay / Freesound):
+  0–3s:   "spaceship ambience", "metal creaking", tiếng thở nặng
+  3–6s:   "dripping water", "metal scrape distant"
+  6–8s:   "creature clicking", tiếng tim đập chậm
+  8–9s:   "horror sting" / tiếng hít mạnh (gasp)
+  9–10s:  im lặng hoàn toàn trên màn hình đen
+
+CÀI ĐẶT + MẸO:
+- Tỉ lệ 9:16 (dọc), text-to-video, 10 giây. TẮT "enhance / prompt optimizer / magic prompt" nếu có.
+- CapCut: giảm sáng một chút, thêm hiệu ứng "Film grain", tăng tương phản nhẹ, xuất 1080p.
+- Chữ trên màn hình: 0s "Họ đã bỏ lại con tàu này 40 năm trước…", 9.5s "Phần 2?".
+- Ghi "Video tạo bằng AI" trong caption khi đăng.

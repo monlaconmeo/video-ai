@@ -1,0 +1,37 @@
+QUAY LÉN TỪ XA: QUÁI VẬT SÔNG Ở BẾN THẢ THUYỀN GEORGIA (10s, 9:16)
+Sinh vật: QUÁI VẬT TRUYỀN THUYẾT (sinh vật sông dài như lươn khổng lồ) | Đi cùng: NHÀ KHOA HỌC | Kết: sinh vật đang bị cẩu đung đưa thì quay đầu về phía rơ-moóc thuyền (không nhìn thẳng camera), đèn pin lướt sát chỗ nấp, người quay nín thở rồi bỏ chạy.
+Cốt truyện: người quay nấp sau một chiếc rơ-moóc chở thuyền ở bến thả thuyền trên một con sông vùng đầm lầy Georgia, trong đêm có sương mỏng. Một chiếc cần cẩu nhỏ đang kéo một sinh vật dài như con lươn khổng lồ lên khỏi mặt nước, nó đung đưa trong dây đai, nhà khoa học đứng dưới rọi đèn. Sinh vật xoay đầu về phía rơ-moóc nhưng không nhìn thẳng vào camera, đèn pin của nhà khoa học lướt sát chỗ nấp. Người quay nín thở vì sợ bị phát hiện rồi bỏ chạy.
+
+################ BẢN META AI (dán cái này vào Meta AI) ################
+Copy và dán:
+
+Vertical 9:16 shaky phone video, one continuous shot, no cuts, secretly filmed at night from behind an empty boat trailer at a concrete boat ramp on a dark Georgia river, cypress trees and thin mist over the water. Very low quality 360p amateur footage: blurry, grainy, pixelated, motion blur, washed-out colors, looks like a real leaked video, not a movie. Filmed from very far away through the phone's maximum digital zoom, the image heavily pixelated and smeared, every small shake of the hands magnified, everything far away and blurry, no detail. A small crane truck at the water's edge slowly lifts a single long eel-like river creature out of the water in wide straps, dark slick body hanging down and swinging, water pouring off it. Three scientists in rubber waders and headlamps stand below with flashlights and a clipboard. The person filming is panicking: hands shaking nonstop, the phone dipping onto the rusty trailer frame, then the wet concrete, then searching back. The swinging creature slowly turns its flat head toward the boat trailer, but not directly into the camera, searching a little to the side. A scientist's flashlight follows it, passing just beside the boat trailer, never hitting the lens. The person holds their breath, terrified of being seen, then gasps, turns away and runs up the ramp into the dark trees, then a shaky thumb fumbles on the screen, a soft click, the recording stops abruptly and cuts to black, and the video ends. Sound: cicadas, frogs, water dripping and splashing, the crane motor whining, chains clanking, heavy breathing close to the microphone, a shaky whisper: "That's not a gator… that's way too long…", a panicked whisper "Did they see me?…", sneakers slapping on wet concrete. Finally a soft click as the recording stops, then total silence.
+
+#############################################################################
+
+NẾU META AI RA LỖI:
+- Sinh vật / lính nhìn thẳng vào camera → thêm "they look toward the hiding place, but never into the lens, always a little to the side".
+- Ra con rắn hoặc con cá sấu → thêm "smooth slick skin like an eel, no scales, no legs".
+- Sinh vật quá rõ, có răng nanh hù dọa → thêm "it is just a long dark blurry shape".
+- Cần cẩu quá gần, sinh vật lấp khung hình → thêm "the crane is far away across the ramp, the creature is small in the frame".
+
+
+CÔNG CỤ KHÁC (Veo, Sora, Kling, Hailuo):
+
+===================== PROMPT (copy từ đây) =====================
+
+Vertical phone video, one continuous take, no cuts. Filmed in secret on an old smartphone at night, crouching behind an empty rusty boat trailer at a concrete boat ramp on a slow dark river in the Georgia lowlands, cypress trees with hanging moss along the banks and thin mist on the water. The blurry trailer frame and one flat tire cover the bottom-left corner of the frame. Very low quality, like a 360p video uploaded many times: blurry, grainy, pixelated, heavy compression blocks, noise, washed-out colors. Filmed from very far away through the phone's maximum digital zoom, the image heavily pixelated and smeared, every small shake of the hands magnified, everything stays far away and blurry, no detail.
+
+At the bottom of the ramp, a small crane truck with a work light slowly lifts a single long eel-like river creature out of the water in two wide canvas straps. Its dark slick body, many meters long, hangs down and swings heavily, water pouring off it and its tail still dragging in the river. Three scientists in rubber waders and headlamps stand below, pointing flashlights up at it and writing on a clipboard.
+
+The person filming is panicking. Their hands shake nonstop, the phone dips onto the rusty trailer frame, then the wet concrete, then searches back, the autofocus breathing in and out.
+
+Still swinging in the straps, the creature slowly turns its flat blunt head toward the boat trailer, searching, but not directly into the camera, its head aimed a little to the side. One scientist follows its gaze with a flashlight, the beam passing just beside the boat trailer and over the wet ramp, never hitting the lens. The person holds their breath, terrified of being seen, then gasps, turns away and runs up the ramp toward the dark trees, the image bouncing and blurring. Then a shaky thumb fumbles on the screen, a soft click, the recording stops abruptly and cuts to black. The video ends.
+
+Sound: loud cicadas, frogs, water dripping and splashing back into the river, the crane motor whining, chains clanking, a scientist calling out something unclear, heavy panicked breathing close to the microphone, a shaky whisper: "That's not a gator… that's way too long…", a panicked whisper "Did they see me?…", sneakers slapping on wet concrete. Finally a soft click as the recording stops, then total silence.
+
+===================== (copy đến đây) =====================
+
+
+NEGATIVE PROMPT:
+snake, alligator, crocodile, fish, scales, sharp teeth, dragon, two creatures, multiple creatures, crowd, close-up, wide angle shot, sharp zoom, detailed faces, face filling the frame, creature coming closer, bright colors, cinematic, film look, dramatic lighting, HDR, sharp, in focus, stable, tripod, 4k, clean image, gimbal, slow motion, CGI, 3d render, cartoon, calm voice, narrator, music, text, subtitles, logo, watermark, morphing, looking directly at the camera, eye contact with the camera, staring into the lens, light shining into the lens

@@ -4,7 +4,7 @@
   "scripts": {
     "studio": "remotion studio",
     "render": "remotion render ReelAd out/reel.mp4",
-    "render:predator": "remotion render src/index.ts PredatorReel out/predator-reel.mp4"
+    "render:predator": "node scripts/render-all.mjs"
   },
   "dependencies": {
     "@remotion/cli": "^4.0.548",

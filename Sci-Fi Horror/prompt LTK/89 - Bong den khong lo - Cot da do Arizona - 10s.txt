@@ -1,0 +1,39 @@
+QUAY LÉN TỪ XA: BÓNG ĐEN KHỔNG LỒ GIỮA NHỮNG CỘT ĐÁ ĐỎ, ARIZONA (10s, 9:16)
+Sinh vật: BÓNG ĐEN KHỔNG LỒ | Đi cùng: NHÀ KHOA HỌC | Kết: bóng đen đứng sau cột đá quay đầu nhìn về phía xe jeep, nhà khoa học quay ra nhìn (không nhìn thẳng camera), đèn pin lướt sát xe, người quay nín thở rồi bỏ chạy.
+Cốt truyện: đêm trăng trên sa mạc đá đỏ ở Arizona. Người quay nấp sau một chiếc xe jeep cũ đỗ trên con đường đất. Xa xa, vài nhà khoa học dựng trạm đo với đèn và ăng-ten dưới chân những cột đá đỏ khổng lồ. Phía sau dãy cột đá, một bóng đen hình người còn cao hơn cả những cột đá chậm rãi bước ra dưới ánh trăng. Nó dừng lại, quay đầu về phía con đường, các nhà khoa học quay lại nhìn, đèn pin lướt sát chiếc jeep, nhưng không ai nhìn thẳng vào camera. Người quay nín thở, rồi hoảng hốt bỏ chạy.
+
+################ BẢN META AI (dán cái này vào Meta AI) ################
+Copy và dán:
+
+Vertical 9:16 shaky phone video, one continuous shot, no cuts, secretly filmed on a moonlit night from behind an old dusty jeep parked on a dirt road in the red rock desert of Arizona, huge red sandstone buttes in the distance. Very low quality 360p amateur footage: blurry, grainy, pixelated, motion blur, washed-out colors, looks like a real leaked video, not a movie. Filmed from very far away through the phone's maximum digital zoom, the image heavily pixelated and smeared, every small shake of the hands magnified, the blurry spare tire of the jeep on the left edge of the frame. Far away at the foot of the buttes, three tiny scientists stand beside a small lit tent, a radio antenna and instruments on tripods. Behind the buttes, a single gigantic dark humanoid shadow, taller than the buttes themselves, slowly steps out into the moonlight, faceless, no details, just a smoky black outline against the starry sky. The person filming is panicking: hands shaking nonstop, the phone dropping onto the red dust, then onto the jeep, then searching back. The giant shadow stops beside the tallest butte and slowly turns its head toward the road. The scientists turn and look toward the jeep, but not directly into the camera, searching a little to the side, one flashlight beam sweeping over the sagebrush and passing just beside the jeep, never hitting the lens. The person holds their breath, terrified of being seen, then gasps, turns away and runs into the dark desert, the image smearing, then a shaky thumb fumbles on the screen, a soft click, the recording stops abruptly and cuts to black, and the video ends. Sound: dry desert wind, coyotes howling then suddenly stopping, a fast clicking from the instruments, a deep heavy thud echoing off the rocks, heavy breathing close to the microphone, a trembling whisper: "It's bigger than the rocks… that's not a shadow…", then "Did they see me?…", boots sliding on loose gravel. Finally a soft click as the recording stops, then total silence.
+
+#############################################################################
+
+NẾU META AI RA LỖI:
+- Sinh vật / lính nhìn thẳng vào camera → thêm "they look toward the hiding place, but never into the lens, always a little to the side".
+- Ra tượng đá hoặc người đá → thêm "it is not made of rock, just a black faceless shadow like smoke".
+- Bóng đen thấp hơn cột đá → thêm "its head is higher than the tops of the buttes".
+- Ra ban ngày, màu đỏ quá rực → thêm "night, only pale moonlight, faded dull colors".
+
+
+CÔNG CỤ KHÁC (Veo, Sora, Kling, Hailuo):
+
+===================== PROMPT (copy từ đây) =====================
+
+Vertical phone video, one continuous take, no cuts. Filmed in secret on an old smartphone on a moonlit night, crouching behind an old dusty jeep parked on a dirt road in the red rock desert of Northern Arizona. Huge red sandstone buttes rise in the distance. The blurry spare tire on the back of the jeep covers the left edge of the frame. Very low quality, like a 360p video uploaded many times: blurry, grainy, pixelated, heavy compression blocks, noise, washed-out colors. Filmed from very far away through the phone's maximum digital zoom, the image heavily pixelated and smeared, every small shake of the hands magnified, everything far away and blurry, no detail.
+
+Far away at the foot of the buttes, three tiny scientists stand beside a small glowing tent, a radio antenna and instruments on tripods, looking up at the rocks.
+
+Behind the buttes, a single gigantic dark humanoid shadow, taller than the buttes themselves, slowly steps out into the pale moonlight. It has no face, no details, just a soft smoky black outline blotting out the stars.
+
+The person filming is panicking. Their hands shake nonstop, the phone drops down to the red dust, scrapes against the jeep, then searches back up toward the rocks, the autofocus pulsing in the dark.
+
+The giant shadow stops beside the tallest butte and slowly turns its head toward the road, as if searching. The scientists turn and look toward the jeep, but none of them looks directly into the camera, searching a little to the side. A flashlight beam sweeps over the sagebrush, passing just beside the jeep, never hitting the lens. The person holds their breath, terrified of being seen, then gasps, turns away and runs into the dark desert, the image smearing and shaking. Then a shaky thumb fumbles on the screen, a soft click, the recording stops abruptly and cuts to black. The video ends.
+
+Sound: dry desert wind, coyotes howling then suddenly falling silent, a fast nervous clicking from the instruments, a deep heavy thud echoing off the canyon walls, heavy panicked breathing close to the microphone, a trembling whisper: "It's bigger than the rocks… that's not a shadow…", then "Did they see me?…", boots sliding on loose gravel. Finally a soft click as the recording stops, then total silence.
+
+===================== (copy đến đây) =====================
+
+
+NEGATIVE PROMPT:
+detailed giant, face, eyes, rock monster, stone golem, kaiju, Godzilla, robot, two giants, multiple creatures, crowd, close-up, wide angle shot, sharp zoom, detailed faces, face filling the frame, creature coming closer, destruction, rockslide, explosions, bright colors, daylight, saturated red, cinematic, film look, dramatic lighting, HDR, sharp, in focus, stable, tripod, 4k, clean image, gimbal, slow motion, CGI, 3d render, cartoon, video game, calm voice, narrator, music, text, subtitles, logo, watermark, morphing, looking directly at the camera, eye contact with the camera, staring into the lens, light shining into the lens

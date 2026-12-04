@@ -1,0 +1,37 @@
+QUAY LÉN TỪ XA: BÓNG ĐEN KHỔNG LỒ Ở BẾN PHÀ TRONG SƯƠNG (10s, 9:16)
+Sinh vật: BÓNG ĐEN KHỔNG LỒ | Đi cùng: HẢI QUÂN + LÍNH | Kết: bóng đen giữa vịnh quay đầu về phía bến, lính quay đèn pha về phía cọc neo (không nhìn thẳng, không chiếu trúng camera), người quay sợ bị phát hiện, chạy dọc cầu tàu.
+Cốt truyện: đêm sương mù dày đặc ở bến phà Seattle, bang Washington. Người quay nấp sau một cọc neo tàu bằng sắt trên cầu tàu. Ngoài vịnh, một bóng đen hình người cao hơn cả chiếc phà đang đứng lặng trong nước, xuồng hải quân và lính trên bến chĩa đèn pha về phía nó. Bóng đen chậm rãi quay đầu về phía bến, lính quay đèn về phía cầu tàu, nhưng không ai nhìn thẳng vào camera. Người quay nín thở rồi bỏ chạy.
+
+################ BẢN META AI (dán cái này vào Meta AI) ################
+Copy và dán:
+
+Vertical 9:16 shaky phone video, one continuous shot, no cuts, secretly filmed at night from behind an iron mooring bollard on the pier of a ferry terminal in Seattle, Washington, in thick fog, looking out over the dark bay. Very low quality 360p amateur footage: blurry, grainy, pixelated, motion blur, washed-out colors, looks like a real leaked video, not a movie. Filmed from very far away through the phone's maximum digital zoom, the image heavily pixelated and smeared, every small shake of the hands magnified. The blurry rusty top of the bollard and a thick rope cover the bottom of the frame. A big white ferry is docked with its lights dim. On the pier, a few tiny soldiers stand next to a truck, and two small navy boats float on the water, their searchlights pointed out at the bay. Standing in the water far away, a single gigantic dark humanoid shadow, taller than the ferry, almost invisible in the fog, its shape blurry and smoky. The person filming is panicking: hands shaking nonstop, the phone drifting onto the bollard, then the wet planks, then searching back. The giant shadow slowly turns its head toward the terminal, as if searching, but not directly toward the camera. The soldiers turn and look toward the pier, but not directly into the camera, searching a little to the side, a searchlight passing just beside the bollard, never hitting the lens. The person holds their breath, terrified of being seen, then gasps, turns away and runs along the pier, the image smearing in the fog, then a shaky thumb fumbles on the screen, a soft click, the recording stops abruptly and cuts to black, and the video ends. Sound: a deep foghorn, waves slapping against the pilings, seagulls going silent, a huge slow sloshing of water, the ferry hull creaking, navy radio chatter, heavy breathing close to the microphone, a trembling whisper: "It's standing in the water… it's bigger than the ferry…", then "Did it see me?…", fast running footsteps on wood. Finally a soft click as the recording stops, then total silence.
+
+#############################################################################
+
+NẾU META AI RA LỖI:
+- Sinh vật / lính nhìn thẳng vào camera → thêm "they look toward the hiding place, but never into the lens, always a little to the side".
+- Ra quái vật biển có chi tiết, xúc tu → thêm "it has no face, no tentacles, just a black humanoid shape like smoke".
+- Bóng đen quá nhỏ → thêm "the ferry looks like a toy next to it".
+- Sương quá dày, không thấy gì → thêm "the searchlights light up its dark outline in the fog".
+
+
+CÔNG CỤ KHÁC (Veo, Sora, Kling, Hailuo):
+
+===================== PROMPT (copy từ đây) =====================
+
+Vertical phone video, one continuous take, no cuts. Filmed in secret on an old smartphone at night, crouching behind an iron mooring bollard on the pier of a ferry terminal in Seattle, Washington, in thick fog, looking out over the dark bay. The blurry rusty top of the bollard and a thick wet rope cover the bottom of the frame. Very low quality, like a 360p video uploaded many times: blurry, grainy, pixelated, heavy compression blocks, noise, washed-out colors. Filmed from very far away through the phone's maximum digital zoom, the image heavily pixelated and smeared, every small shake of the hands magnified.
+
+A big white ferry is docked nearby, its lights dim. On the pier, a few tiny soldiers stand beside a military truck. Two small navy boats float in the bay, their searchlights cutting into the fog. Far out in the water, a single gigantic dark humanoid shadow stands still, taller than the ferry. It has no face, no details, just a black smoky outline half hidden in the fog.
+
+The person filming is panicking. Their hands shake nonstop, the phone drifts onto the bollard, then down to the wet planks, then searches back, the autofocus lost in the fog.
+
+The giant shadow slowly turns its head toward the terminal, as if searching, but not directly toward the camera. It does not move closer. The soldiers on the pier turn and look along the dock, searching a little to the side, none of them looking into the lens. A searchlight sweeps across the pier, passing just beside the bollard, never hitting the lens. The person holds their breath, terrified of being seen, then gasps, turns away and runs along the pier, the image smearing in the fog. Then a shaky thumb fumbles on the screen, a soft click, the recording stops abruptly and cuts to black. The video ends.
+
+Sound: a deep foghorn, waves slapping against the pilings, seagulls suddenly going silent, a huge slow sloshing of water, the ferry hull creaking, navy radio chatter, heavy breathing close to the microphone, a trembling whisper: "It's standing in the water… it's bigger than the ferry…", then "Did it see me?…", fast running footsteps on wood. Finally a soft click as the recording stops, then total silence.
+
+===================== (copy đến đây) =====================
+
+
+NEGATIVE PROMPT:
+detailed giant, face, eyes, monster details, tentacles, sea monster, kaiju, Godzilla, robot, two giants, passengers, crowd, close-up, wide angle shot, sharp zoom, detailed faces, destruction, explosions, shooting, bright colors, daylight, cinematic, film look, dramatic lighting, HDR, sharp, in focus, stable, tripod, 4k, clean image, gimbal, slow motion, CGI, 3d render, cartoon, video game, calm voice, narrator, music, text, subtitles, logo, watermark, morphing, looking directly at the camera, eye contact with the camera, staring into the lens, light shining into the lens

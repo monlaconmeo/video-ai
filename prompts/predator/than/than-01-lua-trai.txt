@@ -1,0 +1,31 @@
+﻿THÂN 01: lua-trai  (13 giây, 3 clip; câu trích hiện ở clip B, có thể dùng làm giọng đọc)
+============================================================
+Chữ trên video (dán vào config.ts): “They told me… you can feel scared,\nand still be brave.”
+
+Cách dùng: tạo ảnh đầu vào từ ảnh thật của búp bê (Nano Banana / GPT Image), rồi dán phần NHẬN DIỆN + PROMPT vào công cụ image-to-video (Kling, Veo, Runway). Dán NEGATIVE vào ô negative nếu công cụ có.
+
+--- NHẬN DIỆN (dán vào đầu mỗi prompt) ---
+[Veteran: elderly man in his 80s, white hair and full white beard, deep wrinkles, age-spotted hands, olive US Army shirt]
+[Doll: handmade crochet Predator doll, tan knitted face, small red stitched eyes, black yarn dreadlocks with copper beads]
+[Squad: young soldiers in their early 20s, sweat-stained olive fatigues, helmets and boonie hats, dog tags on chains, 1960s jungle gear]
+
+### CLIP A · hồi ức · 5 giây  (file: bodies/lua-trai-a.mp4)
+Ảnh đầu vào: Tiểu đội cười quanh lửa trại trong rừng đêm.
+
+PROMPT:
+Preserve the Squad exactly. Night in the jungle, a small campfire throwing orange sparks. The Squad sits shoulder to shoulder; one soldier raises a dented canteen in a toast and the others burst out laughing, slapping each other's backs. Medium wide, eye level, 35mm, locked static frame. Sound: crackling fire, laughter, insects. Ends on the raised canteen and laughing faces. 9:16, 5 seconds.
+
+### CLIP B · hồi ức · 4 giây  (file: bodies/lua-trai-b.mp4)
+Ảnh đầu vào: Một lính trẻ sợ hãi nép gốc cây dưới mưa, tay đồng đội đặt lên vai.
+
+PROMPT:
+Preserve the Squad exactly. Night, pouring jungle rain. A young soldier presses his back against a tree trunk, eyes wide, rifle shaking in his hands. An older squadmate crouches beside him and lays a firm hand on his shoulder; the young soldier's breathing slows. Close-up, 85mm, slow push-in that stops when he exhales. Sound: rain hammering leaves, distant thunder. Ends on the hand steady on his shoulder. 9:16, 4 seconds.
+
+### CLIP C · quay về hiện tại · 4 giây  (file: bodies/lua-trai-c.mp4)
+Ảnh đầu vào: Hiện tại: ông đặt tay lên khung ảnh tiểu đội, búp bê cạnh bên.
+
+PROMPT:
+Preserve the Veteran, the Doll and the squad photo exactly. Present day, warm lamplight. The Veteran reaches out and rests his hand flat on the glass of the squad photo, exactly the way the hand once rested on his shoulder. The Doll sits beside the frame. Medium close-up, 50mm, slow pull-back. Sound: clock ticking, a long exhale. Ends on his hand covering the photo. 9:16, 4 seconds.
+
+--- NEGATIVE ---
+blurry, distorted hands, extra fingers, melted face, deformed doll, subtitles, watermark, logo, jitter

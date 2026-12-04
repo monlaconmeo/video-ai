@@ -1,0 +1,37 @@
+QUAY LÉN TỪ XA: ĐĨA BAY TRÊN RUỘNG BÍ NGÔ NEW HAMPSHIRE (10s, 9:16)
+Sinh vật: ĐĨA BAY | Đi cùng: NHÀ KHOA HỌC | Kết: luồng sáng từ đáy đĩa bay quét qua ruộng bí, lướt sát quầy bán hàng gỗ, nhà khoa học quay ra nhìn về phía đó (không nhìn thẳng camera), người quay nín thở rồi bỏ chạy.
+Cốt truyện: người quay nấp sau một quầy bán hàng bằng gỗ ven đường của trang trại bí ngô vùng quê New Hampshire, đêm cuối thu có sương. Một đĩa bay kim loại xám lơ lửng rất thấp trên ruộng bí ngô, nhà khoa học mặc đồ bảo hộ đi giữa các luống bí với đèn pin và máy đo. Một luồng sáng từ đáy đĩa bay chậm rãi quét qua ruộng, lướt sát quầy hàng, nhà khoa học quay ra nhìn về phía đó nhưng không nhìn thẳng vào camera. Người quay nín thở vì sợ bị phát hiện rồi bỏ chạy.
+
+################ BẢN META AI (dán cái này vào Meta AI) ################
+Copy và dán:
+
+Vertical 9:16 shaky phone video, one continuous shot, no cuts, secretly filmed on a misty autumn night from behind a small wooden roadside farm stand at a pumpkin patch in rural New Hampshire, a stone wall and bare maple trees in the background. Very low quality 360p amateur footage: blurry, grainy, pixelated, motion blur, washed-out colors, looks like a real leaked video, not a movie. Filmed from very far away through the phone's maximum digital zoom, the image heavily pixelated and smeared, every small shake of the hands magnified, everything far away and blurry, no detail. A single dull gray metal flying saucer hovers silently very low over the field of orange pumpkins, slightly tilted, no bright lights, the fog swirling under it. Three scientists in white hazmat suits walk slowly between the pumpkin rows with flashlights and a handheld scanner, a white van parked by the field. The person filming is panicking: hands shaking nonstop, the phone sliding onto the blurry wooden counter of the stand and a crate of small pumpkins, then searching back. A soft white beam comes out of the bottom of the saucer and moves across the field, passing just beside the farm stand, never hitting the lens. The scientists turn and look toward the farm stand, but not directly into the camera, searching a little to the side. The person holds their breath, terrified of being seen, then gasps, turns away and runs down the dark country road, then a shaky thumb fumbles on the screen, a soft click, the recording stops abruptly and cuts to black, and the video ends. Sound: dry corn stalks rustling, crickets slowing down, a low soft humming, a creaking sign on the stand, a radio murmur from the van, heavy breathing close to the microphone, a shivering whisper: "It's right over the field… it's just floating there…", a panicked whisper "Did they see me?…", feet thudding on the dirt road. Finally a soft click as the recording stops, then total silence.
+
+#############################################################################
+
+NẾU META AI RA LỖI:
+- Sinh vật / lính nhìn thẳng vào camera → thêm "they look toward the hiding place, but never into the lens, always a little to the side".
+- Đĩa bay sáng rực, nhiều màu → thêm "old dull metal, no colorful lights".
+- Ra cảnh Halloween với bí ngô khắc mặt phát sáng → thêm "plain pumpkins, no carved faces, no candles".
+- Đĩa bay quá to, quá gần → thêm "it is far away over the middle of the field, small in the frame".
+
+
+CÔNG CỤ KHÁC (Veo, Sora, Kling, Hailuo):
+
+===================== PROMPT (copy từ đây) =====================
+
+Vertical phone video, one continuous take, no cuts. Filmed in secret on an old smartphone on a misty late-autumn night, crouching behind a small wooden roadside farm stand at a pumpkin patch in rural New Hampshire, an old stone wall and bare maple trees at the far edge of the field. The blurry wooden corner of the stand and a crate of small pumpkins cover the left edge of the frame. Very low quality, like a 360p video uploaded many times: blurry, grainy, pixelated, heavy compression blocks, noise, washed-out colors. Filmed from very far away through the phone's maximum digital zoom, the image heavily pixelated and smeared, every small shake of the hands magnified, everything stays far away and blurry, no detail.
+
+A single dull gray metal flying saucer hovers silently very low over the middle of the pumpkin field, slightly tilted, no colorful lights, fog swirling slowly underneath it. Three scientists in white hazmat suits walk carefully between the rows of orange pumpkins with flashlights and a handheld scanner. A white van with its doors open is parked at the edge of the field.
+
+The person filming is panicking. Their hands shake nonstop, the phone slides onto the wooden counter of the stand, then down to the crate of pumpkins, then searches back, the autofocus pumping in the fog.
+
+A soft white beam slowly comes out of the bottom of the saucer and moves across the field, over the pumpkins, closer and closer, then passes just beside the farm stand, lighting the wooden boards and the fog next to the person, never hitting the lens. The scientists turn and look toward the farm stand, searching, but none of them looks directly into the camera, their gaze a little to the side. The person holds their breath, terrified of being seen, then gasps, turns away and runs down the dark country road, the image shaking and blurring. Then a shaky thumb fumbles on the screen, a soft click, the recording stops abruptly and cuts to black. The video ends.
+
+Sound: dry corn stalks rustling, crickets slowly going quiet, a low soft humming, the wooden sign of the stand creaking in the wind, a scientist calling out across the field, a radio murmur from the van, heavy panicked breathing close to the microphone, a shivering whisper: "It's right over the field… it's just floating there…", a panicked whisper "Did they see me?…", feet thudding on the dirt road. Finally a soft click as the recording stops, then total silence.
+
+===================== (copy đến đây) =====================
+
+
+NEGATIVE PROMPT:
+colorful lights, neon, glowing rainbow UFO, two UFOs, multiple saucers, aliens visible, saucer coming closer, carved jack-o-lanterns, Halloween decorations, daylight, two creatures, multiple creatures, crowd, close-up, wide angle shot, sharp zoom, detailed faces, face filling the frame, creature coming closer, bright colors, cinematic, film look, dramatic lighting, HDR, sharp, in focus, stable, tripod, 4k, clean image, gimbal, slow motion, CGI, 3d render, cartoon, video game, calm voice, narrator, music, text, subtitles, logo, watermark, morphing, looking directly at the camera, eye contact with the camera, staring into the lens, light shining into the lens

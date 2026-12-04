@@ -1,0 +1,39 @@
+QUAY LÉN TỪ XA: BÓNG ĐEN KHỔNG LỒ DƯỚI CỰC QUANG, THỊ TRẤN ĐÊM CỰC ALASKA (10s, 9:16)
+Sinh vật: BÓNG ĐEN KHỔNG LỒ | Đi cùng: LÍNH | Kết: bóng đen đứng che cực quang, cúi đầu nhìn xuống thị trấn, lính quay ra nhìn về phía bồn nhiên liệu (không nhìn thẳng camera), đèn pin lướt sát bồn, người quay nín thở rồi bỏ chạy.
+Cốt truyện: đêm cực ở một thị trấn nhỏ phủ tuyết tại Alaska, mặt trời không mọc suốt nhiều tuần. Người quay nấp sau một bồn nhiên liệu lớn ở rìa thị trấn. Lính đứng giữa con đường tuyết bên xe bánh xích, ngước nhìn bầu trời: cực quang xanh lục đang uốn lượn, và một bóng đen hình người khổng lồ đứng sừng sững che khuất một mảng cực quang. Nó cúi đầu nhìn xuống thị trấn, lính quay lại nhìn về phía bồn nhiên liệu, đèn pin lướt sát bồn, nhưng không ai nhìn thẳng vào camera. Người quay nín thở, rồi hoảng hốt bỏ chạy.
+
+################ BẢN META AI (dán cái này vào Meta AI) ################
+Copy và dán:
+
+Vertical 9:16 shaky phone video, one continuous shot, no cuts, secretly filmed during the polar night from behind a large rusty fuel tank at the edge of a small snowy town in Alaska, green aurora moving across the sky. Very low quality 360p amateur footage: blurry, grainy, pixelated, motion blur, washed-out colors, looks like a real leaked video, not a movie. Filmed from very far away through the phone's maximum digital zoom, the image heavily pixelated and smeared, every small shake of the hands magnified, the blurry curved metal of the fuel tank on the left side of the frame. On the snowy road, a few tiny soldiers in white winter gear stand beside a tracked military vehicle, looking up at the sky. Beyond the last houses, a single gigantic dark humanoid shadow stands still on the frozen hills, so tall it blocks out part of the glowing aurora, faceless, no details, just a smoky black outline. The person filming is panicking: hands shaking nonstop in the cold, the phone dipping into the snow, then onto the frosty tank, then searching back up. The giant shadow slowly bends its head down toward the town. The soldiers turn and look toward the fuel tank, but not directly into the camera, searching a little to the side, a flashlight beam sweeping across the snow and passing just beside the tank, never hitting the lens. The person holds their breath, terrified of being seen, then gasps, turns away and runs between the houses, the image smearing in the dark, then a shaky thumb fumbles on the screen, a soft click, the recording stops abruptly and cuts to black, and the video ends. Sound: freezing wind, sled dogs howling all together then going quiet, a deep low creak like ice cracking far away, a radio crackling, heavy breathing close to the microphone, a trembling whisper with chattering teeth: "It's standing in front of the lights…", then "Did they see me?…", boots crunching fast on snow. Finally a soft click as the recording stops, then total silence.
+
+#############################################################################
+
+NẾU META AI RA LỖI:
+- Sinh vật / lính nhìn thẳng vào camera → thêm "they look toward the hiding place, but never into the lens, always a little to the side".
+- Ra người tuyết / quái vật lông trắng → thêm "it is not a yeti, it is completely black with no fur, just a shadow".
+- Cực quang quá rực rỡ như ảnh chụp → thêm "faint, washed-out aurora, blurry and noisy like a cheap phone".
+- Không thấy bóng đen che cực quang → thêm "its black outline cuts a hole in the green aurora".
+
+
+CÔNG CỤ KHÁC (Veo, Sora, Kling, Hailuo):
+
+===================== PROMPT (copy từ đây) =====================
+
+Vertical phone video, one continuous take, no cuts. Filmed in secret on an old smartphone during the polar night, crouching behind a large rusty fuel tank at the edge of a small snowy town in Alaska. A faint green aurora moves slowly across the sky. The blurry, frost-covered curve of the fuel tank covers the left edge of the frame. Very low quality, like a 360p video uploaded many times: blurry, grainy, pixelated, heavy compression blocks, noise, washed-out colors. Filmed from very far away through the phone's maximum digital zoom, the image heavily pixelated and smeared, every small shake of the hands magnified, everything far away and blurry, no detail.
+
+On the snowy main road, a few tiny soldiers in white winter gear stand beside a tracked military vehicle with its headlights on, frozen, looking up at the sky.
+
+Beyond the last houses, on the frozen hills, a single gigantic dark humanoid shadow stands still, so tall that it blocks out part of the glowing aurora. It has no face, no details, only a smoky black outline cutting a dark hole in the green light.
+
+The person filming is panicking. Their hands shake nonstop from fear and cold, the phone dips into the snow, slides against the frosty tank, then searches back up to the sky, the autofocus struggling.
+
+The giant shadow slowly bends its head down toward the town, as if searching. The soldiers turn and look toward the fuel tank, but none of them looks directly into the camera, searching a little to the side. A flashlight beam sweeps across the snow, passing just beside the tank, never hitting the lens. The person holds their breath, terrified of being seen, then gasps, turns away and runs between the dark houses, the image smearing into blackness. Then a shaky thumb fumbles on the screen, a soft click, the recording stops abruptly and cuts to black. The video ends.
+
+Sound: freezing wind, sled dogs howling all together and then suddenly going quiet, a deep low creak like ice cracking far away, a radio crackling, heavy panicked breathing close to the microphone, a trembling whisper with chattering teeth: "It's standing in front of the lights…", then "Did they see me?…", boots crunching fast on hard snow. Finally a soft click as the recording stops, then total silence.
+
+===================== (copy đến đây) =====================
+
+
+NEGATIVE PROMPT:
+detailed giant, face, eyes, yeti, white fur, ice monster, kaiju, Godzilla, robot, two giants, multiple creatures, crowd, close-up, wide angle shot, sharp zoom, detailed faces, face filling the frame, creature coming closer, destruction, explosions, bright colors, vivid aurora, daylight, cinematic, film look, dramatic lighting, HDR, sharp, in focus, stable, tripod, 4k, clean image, gimbal, slow motion, CGI, 3d render, cartoon, video game, calm voice, narrator, music, text, subtitles, logo, watermark, morphing, looking directly at the camera, eye contact with the camera, staring into the lens, light shining into the lens

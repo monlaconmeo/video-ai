@@ -1,0 +1,37 @@
+QUAY LÉN TỪ XA: SINH VẬT BÒ TRÊN ĐƯỜNG MÒN NÚI (10s, 9:16)
+Sinh vật: SINH VẬT BÒ BỐN CHÂN | Đi cùng: LÍNH | Kết: sinh vật dừng trên đường mòn quay đầu lại, lính lia đèn pin về phía tấm biển gỗ (không nhìn thẳng, không chiếu trúng camera), người quay sợ bị phát hiện, chạy ngược xuống núi.
+Cốt truyện: lúc chạng vạng trên một đường mòn ở dãy Smoky Mountains, Tennessee. Người quay đi bộ đường dài, nghe tiếng động nên nấp sau tấm biển chỉ đường bằng gỗ. Phía trước trên đường mòn, năm người lính đi thành hàng, ở giữa là một sinh vật màu tối, gầy trơ xương, bò bằng bốn chân, cổ đeo vòng xích. Nó dừng lại, quay đầu nhìn ngược xuống đường mòn, lính cũng quay lại nhìn, nhưng không ai nhìn thẳng vào camera. Người quay nín thở rồi chạy xuống núi.
+
+################ BẢN META AI (dán cái này vào Meta AI) ################
+Copy và dán:
+
+Vertical 9:16 shaky phone video, one continuous shot, no cuts, secretly filmed at dusk from behind a wooden trail sign on a hiking trail in the Smoky Mountains, Tennessee, looking up the trail into the forest. Very low quality 360p amateur footage: blurry, grainy, pixelated, motion blur, washed-out colors, looks like a real leaked video, not a movie. Filmed from very far away through the phone's maximum digital zoom, the image heavily pixelated and smeared, every small shake of the hands magnified, everything far away and blurry, no detail. The blurry wooden post and carved sign cover the left side of the frame. Blue-grey mist between tall trees, last light fading. Far up the trail, five soldiers with flashlights walk in a line, and in the middle a single dark, thin, hairless creature with a human-like body walks on all fours, not an animal, a chain around its neck held by one soldier. The person filming is panicking: hands shaking nonstop, the phone drifting onto the trail sign, then the dirt path, then searching back. The creature stops and turns its head back down the trail, searching, but not directly into the camera, its head turned a little to the side. The soldiers stop and look back the same way, but not directly into the camera, searching a little to the side, a flashlight beam passing just beside the trail sign, never hitting the lens. The person holds their breath, terrified of being seen, then gasps, turns away and runs back down the trail, the image bouncing through the dark trees, then a shaky thumb fumbles on the screen, a soft click, the recording stops abruptly and cuts to black, and the video ends. Sound: a creek far below, birds going quiet, dry leaves crunching, a chain clinking, a low rasping breath from the creature, heavy breathing close to the microphone, a trembling whisper: "That's… that's not a bear…", a soldier calling out softly, a whisper "Did they see me?…". Finally a soft click as the recording stops, then total silence.
+
+#############################################################################
+
+NẾU META AI RA LỖI:
+- Sinh vật / lính nhìn thẳng vào camera → thêm "they look toward the hiding place, but never into the lens, always a little to the side".
+- Ra gấu hoặc chó săn → thêm "human-like body with long bony arms, no fur, not a bear, not a dog".
+- Quá tối không thấy gì → thêm "the soldiers' flashlights light the creature faintly".
+- Không thấy tấm biển gỗ → đưa "a blurry wooden trail sign in the left side of the frame" lên đầu.
+
+
+CÔNG CỤ KHÁC (Veo, Sora, Kling, Hailuo):
+
+===================== PROMPT (copy từ đây) =====================
+
+Vertical phone video, one continuous take, no cuts. Filmed in secret on an old smartphone at dusk, crouching behind a wooden trail sign on a hiking trail in the Smoky Mountains, Tennessee, looking up the trail into the forest. The blurry wooden post and carved sign cover the left side of the frame. Very low quality, like a 360p video uploaded many times: blurry, grainy, pixelated, heavy compression blocks, noise, washed-out colors. Filmed from very far away through the phone's maximum digital zoom, the image heavily pixelated and smeared, every small shake of the hands magnified, everything stays far away and blurry, no detail.
+
+Blue-grey mist hangs between tall trees, the last daylight fading. Far up the trail, five soldiers with flashlights walk slowly in a line. In the middle of them, a single dark, thin, hairless creature walks on all fours, a human-like body with long bony limbs, not an animal, a chain around its neck held by one soldier. It is blurry, with no clear details.
+
+The person filming is panicking. Their hands shake nonstop, the phone drifts onto the trail sign, then down to the dirt path and roots, then searches back, the autofocus hunting in the mist.
+
+The creature stops and slowly turns its head back down the trail, searching, but never directly into the camera, its head aimed a little to the side. The soldiers stop and look back the same way, searching a little to the side. One flashlight beam sweeps down the trail, passing just beside the sign, never hitting the lens. The person holds their breath, terrified of being seen, then gasps, turns away and runs back down the trail, the image bouncing through dark trees. Then a shaky thumb fumbles on the screen, a soft click, the recording stops abruptly and cuts to black. The video ends.
+
+Sound: a creek far below, the birds suddenly going quiet, dry leaves crunching, a chain clinking, a low rasping breath from the creature, heavy breathing close to the microphone, a trembling whisper: "That's… that's not a bear…", a soldier calling out softly, the sharp gasp, a whisper "Did they see me?…". Finally a soft click as the recording stops, then total silence.
+
+===================== (copy đến đây) =====================
+
+
+NEGATIVE PROMPT:
+real dog, wolf, fur, bear, hikers, shooting, gunfire, explosions, two creatures, multiple creatures, crowd, close-up, wide angle shot, sharp zoom, detailed faces, face filling the frame, creature coming closer, glowing eyes, bright colors, daylight, cinematic, film look, dramatic lighting, HDR, sharp, in focus, stable, tripod, 4k, clean image, gimbal, slow motion, CGI, 3d render, cartoon, video game, calm voice, narrator, music, text, subtitles, logo, watermark, morphing, extra limbs, looking directly at the camera, eye contact with the camera, staring into the lens, light shining into the lens

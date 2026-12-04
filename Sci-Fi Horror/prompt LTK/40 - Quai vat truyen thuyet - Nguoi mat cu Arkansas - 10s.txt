@@ -1,0 +1,37 @@
+QUAY LÉN TỪ XA: CON ĐƯỜNG QUÊ CÓ CỘT ĐIỆN Ở ARKANSAS (10s, 9:16)
+Sinh vật: QUÁI VẬT TRUYỀN THUYẾT (sinh vật dáng người cao lớn, mặt tròn dẹt như mặt cú, lông xám, kiểu truyền thuyết vùng nông thôn Arkansas) | Đi cùng: LÍNH | Kết: sinh vật trên cột điện xoay đầu về phía cột hộp thư, lính cũng nhìn theo (không nhìn thẳng camera), người quay sợ bị phát hiện, hoảng hốt bỏ chạy.
+Cốt truyện: đêm, người quay nấp sau cột hộp thư bằng gỗ bên một con đường quê ở Arkansas, hai bên là hàng cột điện thoại cũ chạy dài. Xa xa, một sinh vật cao lớn mặt như mặt cú đang đậu thu mình trên đỉnh một cột điện; bên dưới, lính đứng quanh xe quân sự, đèn rọi trên xe chĩa lên nó. Sinh vật từ từ xoay đầu gần như ngược ra sau, về phía hộp thư; đèn rọi lia theo, lướt sát cột hộp thư. Không ai nhìn thẳng vào camera. Người quay nín thở rồi hoảng hốt bỏ chạy.
+
+################ BẢN META AI (dán cái này vào Meta AI) ################
+Copy và dán:
+
+Vertical 9:16 shaky phone video, one continuous shot, no cuts, secretly filmed at night from behind a wooden mailbox post at the side of a lonely rural road in Arkansas, a long line of old telephone poles and sagging wires disappearing into the dark. Very low quality 360p amateur footage: blurry, grainy, pixelated, motion blur, washed-out colors, looks like a real leaked video, not a movie. Filmed from very far away through the phone's maximum digital zoom, the image heavily pixelated and smeared, every small shake of the hands magnified, everything far away and blurry, no detail. Far down the road, a single tall humanoid creature with gray feathers and a flat round owl-like face crouches on top of a telephone pole, gripping it with its feet. Below, three soldiers stand beside a military truck, its roof spotlight pointed up at the creature. The person filming is panicking: hands shaking nonstop, the phone drifting onto the dented mailbox, then the gravel, then searching back. The creature slowly turns its head almost all the way around toward the mailbox, and the spotlight swings down the road after it, the beam passing just beside the mailbox post, never hitting the lens. The creature and the soldiers look in this direction, but not directly into the camera, searching a little to the side, all far away and blurry. The person holds their breath, terrified of being seen, then gasps, turns away and runs into the field, the image smearing, then a shaky thumb fumbles on the screen, a soft click, the recording stops abruptly and cuts to black, and the video ends. Sound: wind humming in the telephone wires, a long deep hoot, a whippoorwill calling, an engine idling, a radio crackling, heavy panicked breathing close to the microphone, a trembling whisper: "That's not an owl… that's as big as a man…", then a breathless whisper "Did they see me?…". Finally a soft click as the recording stops, then total silence.
+
+#############################################################################
+
+NẾU META AI RA LỖI:
+- Sinh vật / lính nhìn thẳng vào camera → thêm "they look toward the hiding place, but never into the lens, always a little to the side".
+- Ra con cú thật bé → thêm "as big as a man, with a human-like body and long legs".
+- Sinh vật bay xuống, bay lại gần → thêm "it stays crouched on top of the pole the whole time".
+- Mắt phát sáng to, quá rõ → thêm "no glowing eyes, its face is a pale blurry circle".
+
+
+CÔNG CỤ KHÁC (Veo, Sora, Kling, Hailuo):
+
+===================== PROMPT (copy từ đây) =====================
+
+Vertical phone video, one continuous take, no cuts. Filmed in secret on an old smartphone at night, crouching behind a wooden mailbox post at the side of a lonely gravel road in rural Arkansas. A long line of old wooden telephone poles with sagging wires runs along the road into the dark, fields on both sides. The blurry post and the dented metal mailbox cover the right side of the frame. Very low quality, like a 360p video uploaded many times: blurry, grainy, pixelated, heavy compression blocks, noise, washed-out colors. Filmed from very far away through the phone's maximum digital zoom, the image heavily pixelated and smeared, every small shake of the hands magnified, everything stays far away and blurry, no detail.
+
+Far down the road, a single tall humanoid creature crouches on top of a telephone pole, gripping the wood with its feet. It is as big as a man, covered in gray feathers, with long legs and a flat round pale owl-like face. Below it, three soldiers stand beside a military truck, its roof spotlight pointed up at the creature.
+
+The person filming is panicking. Their hands shake nonstop, the phone drifts onto the dented mailbox, then down to the gravel, then searches back along the wires, the autofocus pumping in and out.
+
+The creature slowly turns its head almost all the way around, toward the mailbox down the road. The spotlight swings down after its gaze. The beam slides along the road and passes just beside the mailbox post, never hitting the lens. The creature and the soldiers look in this direction, searching, but none of them looks directly into the camera, all aimed a little to the side, still far away and blurry. The creature stays on top of the pole. The person holds their breath, terrified of being seen, then gasps, turns away and runs into the dark field, the image smearing across tall grass and black sky. Then a shaky thumb fumbles on the screen, a soft click, the recording stops abruptly and cuts to black. The video ends.
+
+Sound: wind humming in the telephone wires, one long deep hoot, a whippoorwill calling, a truck engine idling, a radio crackling, heavy panicked breathing close to the microphone, a trembling stuttering whisper: "That's not an owl… th-that's as big as a man…", then a breathless whisper "Did they see me?…", grass swishing as they run. Finally a soft click as the recording stops, then total silence.
+
+===================== (copy đến đây) =====================
+
+
+NEGATIVE PROMPT:
+real owl, small bird, flying toward the camera, wings spread at the camera, two creatures, multiple creatures, flock, crowd, close-up, wide angle shot, sharp zoom, detailed faces, face filling the frame, creature coming closer, glowing eyes, gore, blood, bright colors, cinematic, film look, dramatic lighting, HDR, sharp, in focus, stable, tripod, 4k, clean image, gimbal, slow motion, CGI, 3d render, cartoon, calm voice, narrator, music, text, subtitles, logo, watermark, morphing, extra limbs, looking directly at the camera, eye contact with the camera, staring into the lens, light shining into the lens

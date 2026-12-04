@@ -1,0 +1,37 @@
+QUAY LÉN TỪ XA: ĐĨA BAY TRỒI LÊN TỪ LÒNG VỰC GRAND CANYON, ARIZONA (10s, 9:16)
+Sinh vật: ĐĨA BAY | Đi cùng: LÍNH | Kết: đĩa bay trồi lên ngang mép vực, luồng sáng từ đáy đĩa quét qua sát lan can đá, lính quay ra nhìn về phía lan can (không nhìn thẳng camera), người quay nín thở rồi bỏ chạy.
+Cốt truyện: người quay nấp sau lan can đá của một điểm ngắm cảnh trên mép vực Grand Canyon trong đêm trăng. Từ lòng vực tối đen bên dưới, một đĩa bay kim loại xám từ từ trồi lên không một tiếng động, lính đứng dọc mép vực chĩa đèn pha xuống. Một luồng sáng trắng từ đáy đĩa quét dọc vách đá, lướt sát lan can, lính quay ra nhìn về phía đó nhưng không nhìn thẳng vào camera. Người quay nín thở vì sợ bị phát hiện rồi bỏ chạy.
+
+################ BẢN META AI (dán cái này vào Meta AI) ################
+Copy và dán:
+
+Vertical 9:16 shaky phone video, one continuous shot, no cuts, secretly filmed at night from behind the low stone railing of a viewpoint on the rim of the Grand Canyon in Arizona, the huge dark canyon below in pale moonlight. Very low quality 360p amateur footage: blurry, grainy, pixelated, motion blur, washed-out colors, looks like a real leaked video, not a movie. Filmed from very far away through the phone's maximum digital zoom, the image heavily pixelated and smeared, every small shake of the hands magnified, everything far away and blurry, no detail. Further along the rim, a few soldiers stand by two military jeeps, pointing spotlights down into the canyon. A single dull gray metal flying saucer slowly rises out of the darkness below, silent, slightly tilted, no bright lights, until it hovers level with the rim. The person filming is panicking: hands shaking nonstop, the phone tipping down onto the rough stones of the railing, then the black drop below, then searching back. A pale white beam slides out of the bottom of the saucer and sweeps along the cliff edge, passing just beside the stone railing, never hitting the lens. The soldiers turn and look toward the railing, but not directly into the camera, searching a little to the side. The person holds their breath, terrified of being seen, then gasps, turns away and runs along the dark path, then a shaky thumb fumbles on the screen, a soft click, the recording stops abruptly and cuts to black, and the video ends. Sound: strong wind whistling up from the canyon, a deep pulsing hum rising from below, a military radio crackling, heavy breathing close to the microphone, a trembling whisper: "It came out of the canyon… it came up out of the canyon…", a panicked whisper "Did they see me?…", gravel sliding under running shoes. Finally a soft click as the recording stops, then total silence.
+
+#############################################################################
+
+NẾU META AI RA LỖI:
+- Sinh vật / lính nhìn thẳng vào camera → thêm "they look toward the hiding place, but never into the lens, always a little to the side".
+- Đĩa bay sáng rực, nhiều màu → thêm "old dull metal, no colorful lights".
+- Đĩa bay quá to, lấp hết khung hình → thêm "it is far away across the canyon, small in the frame".
+- Ra cảnh ban ngày đẹp như bưu thiếp → thêm "dark night, only moonlight and spotlights".
+
+
+CÔNG CỤ KHÁC (Veo, Sora, Kling, Hailuo):
+
+===================== PROMPT (copy từ đây) =====================
+
+Vertical phone video, one continuous take, no cuts. Filmed in secret on an old smartphone at night, crouching behind the low stone railing of a scenic viewpoint on the rim of the Grand Canyon in Arizona. The enormous dark canyon opens below, its layered cliffs faintly gray in the moonlight. The blurry rough stones of the railing cover the bottom edge of the frame. Very low quality, like a 360p video uploaded many times: blurry, grainy, pixelated, heavy compression blocks, noise, washed-out colors. Filmed from very far away through the phone's maximum digital zoom, the image heavily pixelated and smeared, every small shake of the hands magnified, everything stays far away and blurry, no detail.
+
+Further along the rim, four soldiers stand beside two military jeeps, pointing portable spotlights down into the canyon. Out of the darkness far below, a single dull gray metal flying saucer slowly rises, completely silent, slightly tilted, with no colorful lights, until it hovers level with the rim, small against the far canyon wall.
+
+The person filming is panicking. Their hands shake nonstop, the phone tips down onto the railing stones, then the black drop below, then searches back, the autofocus lost in the dark.
+
+A pale white beam slowly slides out of the bottom of the saucer and sweeps along the cliff edge toward the viewpoint, closer and closer, then passes just beside the stone railing, lighting the dust and rocks next to the person, never hitting the lens. The tiny soldiers turn and look toward the railing, searching, but none of them looks directly into the camera, their gaze a little to the side. The person holds their breath, terrified of being seen, then gasps, turns away and runs along the dark rim path, the image black and shaking. Then a shaky thumb fumbles on the screen, a soft click, the recording stops abruptly and cuts to black. The video ends.
+
+Sound: strong wind whistling up from the canyon, a deep pulsing hum rising from below, a crackling military radio, a soldier calling out far along the rim, heavy panicked breathing close to the microphone, a trembling whisper: "It came out of the canyon… it came up out of the canyon…", a panicked whisper "Did they see me?…", gravel sliding under running shoes. Finally a soft click as the recording stops, then total silence.
+
+===================== (copy đến đây) =====================
+
+
+NEGATIVE PROMPT:
+colorful lights, neon, glowing rainbow UFO, two UFOs, multiple saucers, aliens visible, daylight, sunset postcard, two creatures, multiple creatures, crowd, close-up, wide angle shot, sharp zoom, detailed faces, face filling the frame, creature coming closer, bright colors, cinematic, film look, dramatic lighting, HDR, sharp, in focus, stable, tripod, 4k, clean image, gimbal, slow motion, CGI, 3d render, cartoon, video game, calm voice, narrator, music, text, subtitles, logo, watermark, morphing, looking directly at the camera, eye contact with the camera, staring into the lens, light shining into the lens

@@ -1,0 +1,37 @@
+QUAY LÉN TỪ XA: NGÔI NHÀ TRANG TRẠI CŨ Ở KENTUCKY (10s, 9:16)
+Sinh vật: QUÁI VẬT TRUYỀN THUYẾT (sinh vật nhỏ thó, tai to vểnh, tay dài lòng thòng, kiểu truyền thuyết vùng nông thôn Kentucky) | Đi cùng: LÍNH | Kết: sinh vật trên mái hiên và lính bên dưới quay ra nhìn về phía đống củi (không nhìn thẳng camera), người quay sợ bị phát hiện, hoảng hốt bỏ chạy.
+Cốt truyện: khuya, người quay nấp sau đống củi chất bên hông kho, nhìn sang một ngôi nhà trang trại cũ bằng gỗ ở Kentucky. Trên mái hiên trước nhà, một sinh vật nhỏ thó, tai to vểnh hai bên, tay dài gần chạm mái, đang ngồi thu mình. Bên dưới sân, lính đứng vây quanh, chĩa đèn pin lên và giương một tấm lưới. Một người lính quay ra lia đèn về phía kho, luồng sáng lướt sát đống củi. Sinh vật trên mái và lính đều quay về hướng đó nhưng không nhìn thẳng vào camera. Người quay nín thở rồi hoảng hốt bỏ chạy.
+
+################ BẢN META AI (dán cái này vào Meta AI) ################
+Copy và dán:
+
+Vertical 9:16 shaky phone video, one continuous shot, no cuts, secretly filmed late at night from behind a stacked woodpile next to a shed, looking across a dirt yard at an old wooden farmhouse in rural Kentucky, one dim yellow porch light on. Very low quality 360p amateur footage: blurry, grainy, pixelated, motion blur, washed-out colors, looks like a real leaked video, not a movie. Filmed from very far away through the phone's maximum digital zoom, the image heavily pixelated and smeared, every small shake of the hands magnified, everything far away and blurry, no detail. On the slanted roof over the front porch crouches a single small gray-silver creature with huge pointed ears sticking out to the sides and very long thin arms hanging down to the edge of the roof. Below in the yard, four soldiers stand in a half circle, pointing flashlights up at it, two of them holding a net. The person filming is panicking: hands shaking nonstop, the phone sliding onto the rough split logs, then the dirt, then searching back. One soldier turns and sweeps his flashlight toward the shed, the beam passing just beside the woodpile, never hitting the lens. The creature on the roof and the soldiers turn and look in this direction, but not directly into the camera, searching a little to the side, all far away and blurry. The person holds their breath, terrified of being seen, then gasps, turns away and runs behind the shed, the image smearing, then a shaky thumb fumbles on the screen, a soft click, the recording stops abruptly and cuts to black, and the video ends. Sound: crickets and katydids, the porch screen door creaking in the wind, a thin scratching on the tin roof, a dog barking on a chain, heavy panicked breathing close to the microphone, a trembling whisper: "Look at its ears… it's like a little man… on the roof…", then a breathless whisper "Did they see me?…". Finally a soft click as the recording stops, then total silence.
+
+#############################################################################
+
+NẾU META AI RA LỖI:
+- Sinh vật / lính nhìn thẳng vào camera → thêm "they look toward the hiding place, but never into the lens, always a little to the side".
+- Ra yêu tinh hoạt hình dễ thương → thêm "a dark blurry creepy shape, not cute, not a cartoon".
+- Mắt sinh vật phát sáng → thêm "no glowing eyes, its face is just a blur".
+- Ra nhiều sinh vật trên mái → thêm "only one creature on the roof".
+
+
+CÔNG CỤ KHÁC (Veo, Sora, Kling, Hailuo):
+
+===================== PROMPT (copy từ đây) =====================
+
+Vertical phone video, one continuous take, no cuts. Filmed in secret on an old smartphone late at night, crouching behind a stacked woodpile next to a small shed, looking across a dirt yard at an old wooden farmhouse in rural Kentucky. One dim yellow bulb glows over the front porch. The blurry ends of split logs cover the left side of the frame. Very low quality, like a 360p video uploaded many times: blurry, grainy, pixelated, heavy compression blocks, noise, washed-out colors. Filmed from very far away through the phone's maximum digital zoom, the image heavily pixelated and smeared, every small shake of the hands magnified, everything stays far away and blurry, no detail.
+
+On the slanted tin roof over the front porch crouches a single small gray-silver creature, about the size of a child. It has huge pointed ears sticking out to the sides of its head and very long thin arms hanging down almost to the edge of the roof. Below in the yard, four soldiers stand in a half circle, pointing flashlights up at it, two of them holding a folded net between them.
+
+The person filming is panicking. Their hands shake nonstop, the phone slides onto the rough split logs, then down to the dirt and wood chips, then searches back, the autofocus pumping in and out.
+
+One soldier turns away from the house and slowly sweeps his flashlight across the yard toward the shed. The beam slides over the dirt and passes just beside the woodpile, never hitting the lens. The creature on the roof slowly turns its head this way, and the soldiers below look too, searching, but none of them looks directly into the camera, all aimed a little to the side, still far away and blurry. The creature stays on the roof. The person holds their breath, terrified of being seen, then gasps, turns away and runs behind the shed, the image smearing across boards, weeds and black sky. Then a shaky thumb fumbles on the screen, a soft click, the recording stops abruptly and cuts to black. The video ends.
+
+Sound: crickets and katydids, a screen door creaking in the wind, a thin scratching on the tin roof, a dog barking and pulling on a chain, heavy panicked breathing close to the microphone, a trembling stuttering whisper: "Look at its ears… it's like a l-little man… on the roof…", then a breathless whisper "Did they see me?…", footsteps running on dry grass. Finally a soft click as the recording stops, then total silence.
+
+===================== (copy đến đây) =====================
+
+
+NEGATIVE PROMPT:
+cute, cartoon goblin, elf, fairy tale, child, two creatures, multiple creatures, crowd, close-up, wide angle shot, sharp zoom, detailed faces, face filling the frame, creature coming closer, creature jumping off the roof, glowing eyes, gore, blood, bright colors, cinematic, film look, dramatic lighting, HDR, sharp, in focus, stable, tripod, 4k, clean image, gimbal, slow motion, CGI, 3d render, cartoon, calm voice, narrator, music, text, subtitles, logo, watermark, morphing, extra limbs, looking directly at the camera, eye contact with the camera, staring into the lens, light shining into the lens

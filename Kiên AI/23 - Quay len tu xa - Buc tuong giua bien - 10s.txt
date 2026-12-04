@@ -1,0 +1,36 @@
+LEAKED CLASSIFIED FILES — SECRETLY FILMED FROM FAR AWAY: THE WALL IN THE OCEAN (10s, 9:16)
+ONE PROMPT = ONE 10-SECOND VIDEO, ONE CONTINUOUS TAKE (no cuts — cuts make it look like an AI montage).
+Copy the whole block below, paste, generate (text-to-video). Tools: Veo 3.1, Sora 2, Kling 3.x, Hailuo.
+
+################ META AI VERSION (use this one on Meta AI) ################
+Meta AI has no negative field and likes short prompts, so everything is in one short block. Copy and paste:
+
+Vertical 9:16 shaky phone video, one continuous shot, no cuts, secretly filmed by a fisherman from a rocking boat far away at max zoom. Very low quality 360p amateur footage: blurry, out of focus, pixelated, grainy, shaking hands, motion blur, water drops on the lens, gray washed-out colors, looks like a real leaked video, not a movie. Far away a huge stone wall rises out of the sea with a navy ship at its base. On the deck, small blurry people in lab coats, a man in a long black coat with his back to the camera, and a tall thin pale gray alien with dull skin, just a blurry shape. The alien slowly turns and stares straight at the camera. There is only one alien in the whole video. It stays far away and small the whole time, never coming closer, and the camera never zooms in on it. The camera quickly swings down to the boat deck and the video ends.
+
+#############################################################################
+
+
+OTHER TOOLS (Veo, Sora, Kling, Hailuo):
+
+===================== PROMPT (copy from here) =====================
+
+Vertical phone video, one continuous take, no cuts. Filmed in secret by a fisherman on an old smartphone at maximum digital zoom, from a small rocking fishing boat about 2 kilometers away. Very low quality, like a 360p video uploaded many times: very blurry, out of focus and pixelated from the zoom, heavy compression blocks, strong shaky hands with sudden jerks, heavy motion blur every time the phone moves, the image never stays still or sharp, smeared details, noise, the frame swaying up and down with the waves, water drops on the lens, gray overcast day, washed-out colors, a wet boat railing out of focus at the bottom of the frame.
+
+Far away, a huge stone wall rises out of the sea, water pouring down it, half hidden in mist. At its base sits a gray navy ship. On the deck, a few tiny blurry people stand at the railing: some in white lab coats, one tall man in a long black coat with his back to the camera, and next to him a tall thin pale gray figure with dull skin with a large head, only a blurry shape.
+
+For a few seconds the phone just sways with the boat. The shaking gets worse. Then the gray figure slowly turns and looks straight toward the camera across the water. There is only one alien in the whole video. It stays far away and small the whole time, never coming closer, and the camera never zooms in on it. The fisherman freezes, then quickly swings the phone down toward the deck, and the video ends.
+
+Sound: phone microphone with strong wind noise, waves slapping the boat, engine, a man muttering under his breath, a gasp, a thump.
+
+===================== (copy until here) =====================
+
+
+NEGATIVE PROMPT (if the tool has a separate field):
+cuts, montage, multiple shots, cinematic, film look, dramatic lighting, color grading, HDR, sharp, in focus, stable, steady, tripod, high detail, high resolution, 4k, clean image, smooth camera, gimbal, drone shot, aerial view, slow motion, epic, CGI, 3d render, video game, cartoon, close-up, detailed faces, detailed alien skin, glowing eyes, music, text, subtitles, logo, watermark, morphing, extra limbs, recognizable celebrities
+
+SETTINGS + TIPS:
+- 9:16, text-to-video, 10 seconds. Turn OFF "enhance / prompt optimizer / magic prompt".
+- Generate 3–4 versions, keep the most boring-looking, shakiest one — that is the most believable.
+- CapCut: no styled filters. Only: sharpness −20, add a little noise, export 720p (or even 480p).
+- On-screen text (top): 0s "Footage they never wanted you to see…", 9.5s "Part 2?".
+- Add "AI-generated video" to the post caption.

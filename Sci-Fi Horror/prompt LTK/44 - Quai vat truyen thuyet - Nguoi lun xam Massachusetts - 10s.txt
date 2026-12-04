@@ -1,0 +1,37 @@
+QUAY LÉN TỪ XA: NGƯỜI LÙN XÁM GIỮA NHỮNG BỨC TƯỜNG ĐÁ TRONG RỪNG MASSACHUSETTS (10s, 9:16)
+Sinh vật: QUÁI VẬT TRUYỀN THUYẾT (hình người nhỏ, da xám, tai to, tay chân mảnh) | Đi cùng: NHÀ KHOA HỌC | Kết: sinh vật bé nhỏ quay đầu về phía bức tường đá (không nhìn thẳng camera), đèn lồng lướt sát chỗ nấp, người quay nín thở rồi bỏ chạy.
+Cốt truyện: người quay nấp sau một bức tường đá cũ phủ rêu trong khu rừng vùng nông thôn Massachusetts, giữa đêm sương. Ở khoảng đất trống phía trước, vài nhà khoa học quỳ quanh một sinh vật hình người rất nhỏ, da xám, đôi tai to, tay chân mảnh khảnh, soi đèn lồng và ghi chép. Sinh vật quay đầu về phía bức tường đá nhưng không nhìn thẳng vào camera, một nhà khoa học nâng đèn lồng lên, ánh sáng lướt sát chỗ nấp. Người quay nín thở vì sợ bị phát hiện rồi bỏ chạy.
+
+################ BẢN META AI (dán cái này vào Meta AI) ################
+Copy và dán:
+
+Vertical 9:16 shaky phone video, one continuous shot, no cuts, secretly filmed at night from behind an old mossy stone wall in a foggy Massachusetts forest, bare trees and dead leaves everywhere. Very low quality 360p amateur footage: blurry, grainy, pixelated, motion blur, washed-out colors, looks like a real leaked video, not a movie. Filmed from very far away through the phone's maximum digital zoom, the image heavily pixelated and smeared, every small shake of the hands magnified, everything far away and blurry, no detail. In a small clearing, three scientists in dark coats kneel in a circle around a single very small gray humanoid creature, knee-high, thin arms and legs, a round head with two big wide ears, standing still. They hold old lanterns and a small notebook. The person filming is panicking: hands shaking nonstop, the phone sliding down onto the wet stones of the wall, then the leaves, then searching back. The little creature slowly turns its head toward the stone wall, but not directly into the camera, searching a little to the side. One scientist raises a lantern, the light passing just beside the stone wall, never hitting the lens. The person holds their breath, terrified of being seen, then gasps, turns away and runs between the dark trees, then a shaky thumb fumbles on the screen, a soft click, the recording stops abruptly and cuts to black, and the video ends. Sound: dripping fog, an owl, dry leaves rustling, scientists murmuring, heavy breathing close to the microphone, a trembling whisper: "It's so small… it's not a kid… it's not a kid…", a panicked whisper "Did they see me?…", twigs cracking underfoot. Finally a soft click as the recording stops, then total silence.
+
+#############################################################################
+
+NẾU META AI RA LỖI:
+- Sinh vật / lính nhìn thẳng vào camera → thêm "they look toward the hiding place, but never into the lens, always a little to the side".
+- Ra người ngoài hành tinh mắt đen to → thêm "small dull eyes, big wide ears, not an alien".
+- Ra đứa trẻ hoặc chú lùn dễ thương → thêm "a thin strange gray creature, not a child, not cute".
+- Sinh vật quá rõ, quá chi tiết → thêm "it is just a small blurry gray shape in the lantern light".
+
+
+CÔNG CỤ KHÁC (Veo, Sora, Kling, Hailuo):
+
+===================== PROMPT (copy từ đây) =====================
+
+Vertical phone video, one continuous take, no cuts. Filmed in secret on an old smartphone at night, crouching behind an old low stone wall covered in moss in a foggy New England forest in rural Massachusetts, bare trees and a carpet of dead leaves all around. The blurry gray stones of the wall cover the bottom edge of the frame. Very low quality, like a 360p video uploaded many times: blurry, grainy, pixelated, heavy compression blocks, noise, washed-out colors. Filmed from very far away through the phone's maximum digital zoom, the image heavily pixelated and smeared, every small shake of the hands magnified, everything stays far away and blurry, no detail.
+
+In a small clearing beyond the wall, three scientists in dark coats kneel in a loose circle around a single very small gray humanoid creature, about knee-high, with thin arms and legs and a round head with two big wide ears. It stands perfectly still. The scientists hold old lanterns close to it, one writes in a small notebook, another holds a handheld instrument near its head.
+
+The person filming is panicking. Their hands shake nonstop, the phone slides down onto the wet stones of the wall, then into the leaves, then searches back over the top, the autofocus jumping between the stones and the fog.
+
+The little creature slowly turns its head away from the scientists toward the stone wall, searching, but not directly into the camera, its face aimed a little to the side. One scientist stands and raises a lantern in the same direction, the warm light passing just beside the stone wall, never hitting the lens. The person holds their breath, terrified of being seen, then gasps, turns away and runs between the dark trees, the image swinging wildly over the leaves. Then a shaky thumb fumbles on the screen, a soft click, the recording stops abruptly and cuts to black. The video ends.
+
+Sound: dripping fog, a distant owl, dry leaves rustling, quiet murmuring voices of the scientists, a scientist calling out softly, heavy panicked breathing close to the microphone, a trembling whisper: "It's so small… it's not a kid… it's not a kid…", a panicked whisper "Did they see me?…", twigs cracking underfoot. Finally a soft click as the recording stops, then total silence.
+
+===================== (copy đến đây) =====================
+
+
+NEGATIVE PROMPT:
+alien, big black eyes, child, baby, elf, goblin, gnome hat, doll, cute, two creatures, multiple creatures, crowd, close-up, wide angle shot, sharp zoom, detailed faces, face filling the frame, creature coming closer, bright colors, cinematic, film look, dramatic lighting, HDR, sharp, in focus, stable, tripod, 4k, clean image, gimbal, slow motion, CGI, 3d render, cartoon, calm voice, narrator, music, text, subtitles, logo, watermark, morphing, looking directly at the camera, eye contact with the camera, staring into the lens, light shining into the lens

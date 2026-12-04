@@ -1,0 +1,39 @@
+QUAY LÉN TỪ XA: BÓNG ĐEN KHỔNG LỒ TRÊN CÁNH ĐỒNG DUNG NHAM, HAWAII (10s, 9:16)
+Sinh vật: BÓNG ĐEN KHỔNG LỒ | Đi cùng: NHÀ KHOA HỌC | Kết: bóng đen in hình trên nền ánh đỏ dung nham, quay đầu về phía tảng đá, nhà khoa học quay ra nhìn (không nhìn thẳng camera), đèn đội đầu lướt sát tảng đá, người quay nín thở rồi bỏ chạy.
+Cốt truyện: đêm trên cánh đồng dung nham đen ở Big Island, Hawaii. Người quay nấp sau một tảng đá dung nham nguội. Xa xa, vài nhà khoa học núi lửa đội đèn đầu, đứng quanh thiết bị đo bên dòng dung nham đang âm ỉ đỏ rực. Phía sau làn khói, một bóng đen hình người khổng lồ in hình trên nền ánh đỏ, chậm rãi bước qua dòng dung nham. Nó dừng lại, quay đầu về phía tảng đá, các nhà khoa học quay lại nhìn, đèn đội đầu lướt sát tảng đá, nhưng không ai nhìn thẳng vào camera. Người quay nín thở, rồi hoảng hốt bỏ chạy.
+
+################ BẢN META AI (dán cái này vào Meta AI) ################
+Copy và dán:
+
+Vertical 9:16 shaky phone video, one continuous shot, no cuts, secretly filmed at night from behind a black lava rock on a wide lava field on the Big Island of Hawaii, a slow river of glowing lava far away casting a dim red light on the smoke. Very low quality 360p amateur footage: blurry, grainy, pixelated, motion blur, washed-out colors, looks like a real leaked video, not a movie. Filmed from very far away through the phone's maximum digital zoom, the image heavily pixelated and smeared, every small shake of the hands magnified, the blurry rough edge of the lava rock at the bottom of the frame. Near the glowing lava, three tiny scientists in helmets with headlamps stand around instruments on tripods. Behind the drifting smoke, a single gigantic dark humanoid shadow, silhouetted against the red glow, slowly steps across the lava flow, faceless, no details, just a smoky black outline taller than the volcano's slope. The person filming is panicking: hands shaking nonstop, the phone dipping onto the sharp black rock, then the sky, then searching back. The giant shadow stops in the red haze and slowly turns its head toward the rocks. The scientists turn and look toward the lava rock, but not directly into the camera, searching a little to the side, a headlamp beam sweeping across the black ground and passing just beside the rock, never hitting the lens. The person holds their breath, terrified of being seen, then gasps, turns away and runs across the lava field, the image smearing in the dark, then a shaky thumb fumbles on the screen, a soft click, the recording stops abruptly and cuts to black, and the video ends. Sound: lava crackling and hissing, steam venting, a warm wind, a deep slow crunch of cooling rock under a giant step, beeping from an instrument, heavy breathing close to the microphone, a trembling whisper: "It's walking through the lava… it doesn't even burn…", then "Did they see me?…", fast footsteps crunching on brittle lava rock. Finally a soft click as the recording stops, then total silence.
+
+#############################################################################
+
+NẾU META AI RA LỖI:
+- Sinh vật / lính nhìn thẳng vào camera → thêm "they look toward the hiding place, but never into the lens, always a little to the side".
+- Ra người lửa / quái vật dung nham → thêm "it is not made of fire or lava, it is a black shadow seen in front of the red glow".
+- Ra núi lửa phun trào dữ dội → thêm "no eruption, only a slow quiet lava flow glowing far away".
+- Màu đỏ quá rực như phim → thêm "dim, muddy red light, faded colors, noisy image".
+
+
+CÔNG CỤ KHÁC (Veo, Sora, Kling, Hailuo):
+
+===================== PROMPT (copy từ đây) =====================
+
+Vertical phone video, one continuous take, no cuts. Filmed in secret on an old smartphone at night, crouching behind a large black lava rock on a wide lava field on the Big Island of Hawaii. Far away, a slow river of lava glows and casts a dim red light onto drifting smoke. The blurry, rough edge of the lava rock covers the bottom of the frame. Very low quality, like a 360p video uploaded many times: blurry, grainy, pixelated, heavy compression blocks, noise, washed-out colors. Filmed from very far away through the phone's maximum digital zoom, the image heavily pixelated and smeared, every small shake of the hands magnified, everything far away and blurry, no detail.
+
+Near the glowing lava, three tiny scientists in helmets with headlamps stand around instruments on tripods, taking readings.
+
+Behind the drifting smoke, a single gigantic dark humanoid shadow, silhouetted against the red glow, slowly steps across the lava flow, taller than the slope of the volcano behind it. It has no face, no details, only a smoky black outline edged with faint red light.
+
+The person filming is panicking. Their hands shake nonstop, the phone dips onto the sharp black rock, swings up to the smoky sky, then searches back, the autofocus pumping on the glow.
+
+The giant shadow stops inside the red haze and slowly turns its head toward the rocks, as if searching. The scientists turn and look toward the lava rock, but none of them looks directly into the camera, searching a little to the side. A headlamp beam sweeps over the black ground, passing just beside the rock, never hitting the lens. The person holds their breath, terrified of being seen, then gasps, turns away and runs across the lava field, the image smearing into darkness. Then a shaky thumb fumbles on the screen, a soft click, the recording stops abruptly and cuts to black. The video ends.
+
+Sound: lava crackling and hissing, steam venting from cracks, a warm gusting wind, a deep slow crunch of cooling rock under a giant step, an instrument beeping faster and faster, heavy panicked breathing close to the microphone, a trembling whisper: "It's walking through the lava… it doesn't even burn…", then "Did they see me?…", fast footsteps crunching on brittle lava rock. Finally a soft click as the recording stops, then total silence.
+
+===================== (copy đến đây) =====================
+
+
+NEGATIVE PROMPT:
+detailed giant, face, eyes, fire monster, lava creature, glowing body, kaiju, Godzilla, robot, two giants, multiple creatures, crowd, close-up, wide angle shot, sharp zoom, detailed faces, face filling the frame, creature coming closer, destruction, volcanic eruption, lava fountains, explosions, bright colors, saturated orange, daylight, cinematic, film look, dramatic lighting, HDR, sharp, in focus, stable, tripod, 4k, clean image, gimbal, slow motion, CGI, 3d render, cartoon, video game, calm voice, narrator, music, text, subtitles, logo, watermark, morphing, looking directly at the camera, eye contact with the camera, staring into the lens, light shining into the lens

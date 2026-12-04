@@ -1,0 +1,37 @@
+QUAY LÉN TỪ XA: SINH VẬT BÒ BỐN CHÂN TRÊN MÁI NHÀ CHICAGO (10s, 9:16)
+Sinh vật: SINH VẬT BÒ BỐN CHÂN (DA SẪM) | Đi cùng: LÍNH | Kết: sinh vật dừng trên mép mái nhà, quay đầu về phía cầu thang thoát hiểm, đèn rọi của lính lướt sát lan can, mọi người nhìn theo (không nhìn thẳng camera), người quay sợ bị phát hiện, quay đi.
+Cốt truyện: người quay nấp sau lan can sắt của cầu thang thoát hiểm trên một tòa nhà gạch cũ ở Chicago. Phía xa bên kia con hẻm, một sinh vật da xám sẫm, dáng người nhưng chạy bằng bốn chân, phóng từ mái nhà này sang mái nhà khác, lính cầm đèn đuổi theo. Sinh vật dừng lại trên mép một mái nhà xa, quay đầu về phía cầu thang thoát hiểm, đèn của lính rọi theo, lướt sát lan can, nhưng không ai nhìn thẳng vào camera. Người quay nín thở, sợ bị phát hiện, rồi bò vào trong qua cửa sổ.
+
+################ BẢN META AI (dán cái này vào Meta AI) ################
+Copy và dán:
+
+Vertical 9:16 shaky phone video, one continuous shot, no cuts, secretly filmed at night from a fire escape on an old brick apartment building in Chicago, crouching behind its black iron railing, looking across an alley at flat rooftops with water towers, the city skyline glowing faintly behind. Very low quality 360p amateur footage: blurry, grainy, pixelated, motion blur, washed-out colors, looks like a real leaked video, not a movie. Filmed from very far away through the phone's maximum digital zoom, the image heavily pixelated and smeared, every small shake of the hands magnified, everything far away and blurry, no detail. On the rooftops across the alley, a single thin dark gray hairless creature with a human-like body runs on all fours and leaps from one roof to the next, and four soldiers with flashlights chase it across the roofs. The person filming is panicking: hands shaking nonstop, the phone drifting onto the rusty railing bars, then the alley far below, then searching back. The creature stops on the edge of a far roof and turns its head toward the fire escape, but not looking directly into the camera, still far away and blurry. A soldier's flashlight swings after it, the beam passing just beside the railing, never hitting the lens. The soldiers turn and look toward the fire escape, searching a little to the side of the camera. The person holds their breath, terrified of being seen, then gasps, turns away and climbs back in through the window, the image shaking wildly into the dark room, then a shaky thumb fumbles on the screen, a soft click, the recording stops abruptly and cuts to black, and the video ends. Sound: city traffic and a distant siren, wind between buildings, the creature's claws scraping on roof gravel, a helicopter far away, a radio crackling, heavy breathing close to the microphone, a trembling whisper: "It jumped the whole alley… nothing jumps like that…", then "Did they see me?…", the window slamming shut. Finally a soft click as the recording stops, then total silence.
+
+#############################################################################
+
+NẾU META AI RA LỖI:
+- Sinh vật / lính nhìn thẳng vào camera → thêm "they look toward the hiding place, but never into the lens, always a little to the side".
+- Ra con chó, con sói hoặc con báo thật → thêm "it is dark gray and hairless, with long human arms and legs".
+- Sinh vật nhảy sang phía người quay → thêm "it stays on the far rooftops across the alley, it never comes closer".
+- Ra nhiều sinh vật → thêm "only one creature".
+
+
+CÔNG CỤ KHÁC (Veo, Sora, Kling, Hailuo):
+
+===================== PROMPT (copy từ đây) =====================
+
+Vertical phone video, one continuous take, no cuts. Filmed in secret on an old smartphone at night, crouching on the fire escape of an old brick apartment building in Chicago, behind its black iron railing, looking across a dark alley at a row of flat rooftops with wooden water towers and air vents, the city skyline glowing faintly orange behind them. The blurry iron bars of the railing cross the front of the frame on the left. Very low quality, like a 360p video uploaded many times: blurry, grainy, pixelated, heavy compression blocks, noise, washed-out colors. Filmed from very far away through the phone's maximum digital zoom, the image heavily pixelated and smeared, every small shake of the hands magnified, everything stays far away and blurry, no detail.
+
+On the rooftops across the alley, a single thin dark gray hairless creature runs fast on all fours. It has a human-like body with long arms and legs, but it moves like an animal, leaping the gap from one roof to the next. Four soldiers with flashlights chase it across the roofs, far behind it, their beams bouncing.
+
+The person filming is panicking. Their hands shake nonstop, the phone drifts onto the rusty railing, then down to the alley and the dumpsters far below, then searches back, the focus pumping between the bars and the rooftops.
+
+The creature suddenly stops on the edge of a far roof, crouched low, and turns its head toward the fire escape, but it never looks directly into the camera, its head aimed a little to the side, still far away and blurry, and it does not come any closer. A soldier's flashlight swings across the alley after it, sliding over the brick wall and right past the railing, lighting the iron bars beside the person, the edge of the image flaring white, but it never hits the camera directly. The soldiers turn and look toward the fire escape, searching. The person holds their breath, terrified of being seen, then gasps, turns away and climbs back in through the window, the image black and wildly shaking. Then a shaky thumb fumbles on the screen, a soft click, the recording stops abruptly and cuts to black. The video ends.
+
+Sound: city traffic and a distant police siren, wind between the buildings, claws scraping on roof gravel, a helicopter far away, a radio crackling, heavy panicked breathing close to the microphone, a trembling whisper: "It jumped the whole alley… nothing jumps like that…", then "Did they see me?…", the window slamming shut. Finally a soft click as the recording stops, then total silence.
+
+===================== (copy đến đây) =====================
+
+
+NEGATIVE PROMPT:
+real dog, wolf, panther, big cat, fur, animal, two creatures, multiple creatures, crowd, close-up, wide angle shot, sharp zoom, detailed faces, face filling the frame, creature coming closer, creature jumping toward the camera, creature reaching the camera, gore, blood, glowing eyes, gunfire, bright colors, daylight, cinematic, film look, dramatic lighting, HDR, sharp, in focus, stable, tripod, 4k, clean image, gimbal, slow motion, CGI, 3d render, cartoon, superhero, calm voice, narrator, music, text, subtitles, logo, watermark, morphing, extra limbs, looking directly at the camera, eye contact with the camera, staring into the lens, light shining into the lens

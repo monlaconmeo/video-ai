@@ -1,0 +1,36 @@
+LEAKED CLASSIFIED FILES — SECRETLY FILMED FROM FAR AWAY: THE GIANT ON THE BEACH (10s, 9:16)
+ONE PROMPT = ONE 10-SECOND VIDEO, ONE CONTINUOUS TAKE (no cuts — cuts make it look like an AI montage).
+Copy the whole block below, paste, generate (text-to-video). Tools: Veo 3.1, Sora 2, Kling 3.x, Hailuo.
+
+################ META AI VERSION (use this one on Meta AI) ################
+Meta AI has no negative field and likes short prompts, so everything is in one short block. Copy and paste:
+
+Vertical 9:16 shaky phone video, one continuous shot, no cuts, secretly filmed from tall grass on a cliff high above a beach at max zoom. Very low quality 360p amateur footage: blurry, out of focus, pixelated, grainy, shaking hands, motion blur, gray washed-out colors, grass moving in front of the lens, looks like a real leaked video, not a movie. Far below, next to a rusted shipwreck, one dull gray alien giant three times taller than a man stands in the waves, just a blurry shape, with small soldiers hiding behind rocks and a man in a long black coat walking toward it, back to camera. The giant slowly raises its head and stares straight at the camera. There is only one alien in the whole video. It stays far away and small the whole time, never coming closer, and the camera never zooms in on it. The camera quickly swings away into the grass and the video ends.
+
+#############################################################################
+
+
+OTHER TOOLS (Veo, Sora, Kling, Hailuo):
+
+===================== PROMPT (copy from here) =====================
+
+Vertical phone video, one continuous take, no cuts. Filmed in secret on an old smartphone at maximum digital zoom, lying in tall grass on a cliff about 500 meters above a beach. Very low quality, like a 360p video uploaded many times: very blurry, out of focus and pixelated from the zoom, heavy compression blocks, strong shaky hands with sudden jerks, heavy motion blur every time the phone moves, the image never stays still or sharp, smeared details, noise, constant small hand shake, autofocus slowly searching, gray morning light, sea haze, washed-out colors, grass blades out of focus moving in front of the lens.
+
+Far below, an old rusted shipwreck lies on the rocks with thin smoke rising. Next to it, standing in the waves, is one dull gray giant figure about three times taller than a man, only a blurry shape. Small blurry soldiers crouch behind rocks around it. A tall man in a long black coat walks slowly toward the giant with his back to the camera, while a few people in lab coats watch from behind.
+
+For a few seconds nothing much happens, waves roll in, the phone shakes slightly. The shaking gets worse. Then the giant slowly raises its head and looks straight up at the camera on the cliff. There is only one alien in the whole video. It stays far away and small the whole time, never coming closer, and the camera never zooms in on it. The phone holder freezes, then quickly swings the phone away into the grass, and the video ends.
+
+Sound: phone microphone with strong wind noise, grass rustling, waves far below, seagulls, nervous breathing, everything goes quiet, a gasp.
+
+===================== (copy until here) =====================
+
+
+NEGATIVE PROMPT (if the tool has a separate field):
+cuts, montage, multiple shots, cinematic, film look, dramatic lighting, color grading, HDR, sharp, in focus, stable, steady, tripod, high detail, high resolution, 4k, clean image, smooth camera, gimbal, drone shot, aerial view, slow motion, epic, CGI, 3d render, video game, cartoon, close-up, detailed faces, detailed giant skin, glowing eyes, music, text, subtitles, logo, watermark, morphing, extra limbs, recognizable celebrities
+
+SETTINGS + TIPS:
+- 9:16, text-to-video, 10 seconds. Turn OFF "enhance / prompt optimizer / magic prompt".
+- Generate 3–4 versions, keep the most boring-looking, shakiest one — that is the most believable.
+- CapCut: no styled filters. Only: sharpness −20, add a little noise, export 720p (or even 480p).
+- On-screen text (top): 0s "Footage they never wanted you to see…", 9.5s "Part 2?".
+- Add "AI-generated video" to the post caption.

@@ -1,0 +1,36 @@
+LEAKED CLASSIFIED FILES — SECRETLY FILMED FROM FAR AWAY: THE DESERT RADAR STATION (10s, 9:16)
+ONE PROMPT = ONE 10-SECOND VIDEO, ONE CONTINUOUS TAKE. Blurry, shaky, low quality, filmed in secret from far away.
+
+################ META AI VERSION (use this one on Meta AI) ################
+Copy and paste:
+
+Vertical 9:16 shaky phone video, one continuous shot, no cuts, secretly filmed through a dusty car windshield parked far away in the desert at max zoom. Very low quality 360p amateur footage: blurry, out of focus, pixelated, grainy, shaking hands, motion blur, washed-out colors, looks like a real leaked video, not a movie. Hot hazy air. Far away next to a fenced radar station, small blurry people in lab coats and a man in a long black coat with his back to the camera stand beside a tall thin pale gray alien with dull skin, just a blurry shape. The alien slowly turns and stares straight at the camera. There is only one alien in the whole video. It stays far away and small the whole time, never coming closer, and the camera never zooms in on it. The camera quickly drops below the dashboard and the video ends.
+
+#############################################################################
+
+
+OTHER TOOLS (Veo, Sora, Kling, Hailuo):
+
+===================== PROMPT (copy from here) =====================
+
+Vertical phone video, one continuous take, no cuts. Filmed in secret on an old smartphone at maximum digital zoom, from inside a car parked on a desert road about 1 kilometer away, through a dusty cracked windshield. Very low quality, like a 360p video uploaded many times: very blurry, out of focus and pixelated from the zoom, heavy compression blocks, strong shaky hands with sudden jerks, heavy motion blur every time the phone moves, the image never stays still or sharp, smeared details, noise, autofocus slowly searching, strong heat haze making everything wobble, harsh midday sun, washed-out colors, the dashboard out of focus at the bottom of the frame.
+
+Far away, a fenced radar station with a large white dish in the empty desert. Near the gate, a few small blurry people in lab coats stand by a white truck, one tall man in a long black coat with his back to the camera, and next to him a tall thin pale gray figure with dull skin with a large head, taller than everyone, only a blurry shape.
+
+For a few seconds nothing much happens, the heat haze wobbles, the phone shakes. The shaking gets worse. Then the gray figure slowly turns and looks straight at the car, at the camera. There is only one alien in the whole video. It stays far away and small the whole time, never coming closer, and the camera never zooms in on it. The phone holder freezes, then quickly drops the phone below the dashboard, and the video ends.
+
+Sound: car engine idling, air conditioning fan, wind against the car, nervous breathing, a whispered "go, go", the engine revving.
+
+===================== (copy until here) =====================
+
+
+NEGATIVE PROMPT (if the tool has a separate field):
+cuts, montage, multiple shots, cinematic, film look, dramatic lighting, color grading, HDR, sharp, in focus, stable, steady, tripod, high detail, high resolution, 4k, clean image, smooth camera, gimbal, drone shot, slow motion, epic, CGI, 3d render, video game, cartoon, close-up, detailed faces, detailed alien skin, glowing eyes, music, text, subtitles, logo, watermark, morphing, extra limbs, recognizable celebrities
+
+SETTINGS + TIPS:
+- 9:16, text-to-video, 10 seconds. Turn OFF "enhance / prompt optimizer / magic prompt".
+- If the alien looks too detailed/CGI, add "the alien is only a blurry gray silhouette".
+- Generate 3–4 versions, keep the most boring-looking, shakiest one — that is the most believable.
+- CapCut: sharpness −20 to −30, light "Camera Shake" effect, a little noise, export 480p or 720p.
+- On-screen text (top): 0s "Footage they never wanted you to see…", 9.5s "Part 2?".
+- Add "AI-generated video" to the post caption.

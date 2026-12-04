@@ -1,0 +1,35 @@
+QUAY LÉN TỪ XA: ÁNH SÁNG TRONG HANG NÚI ĐÁ VÔI (10s, 9:16)
+1 PROMPT = 1 VIDEO 10 GIÂY, 1 CẢNH LIỀN. Mờ, rung, chất lượng kém, quay lén từ xa.
+Cốt truyện: người quay nằm sau tảng đá trên sườn núi đá vôi. Bên dưới, cửa hang phát ra ánh sáng xanh lạnh. Ba bóng người cao gầy đang khiêng một vật dài bọc vải trắng (trông như một người) vào hang. Bóng đi cuối dừng lại. Toàn bộ ánh sáng trong hang tắt phụt, chỉ còn bóng tối. Trong bóng tối có tiếng sỏi lăn đang đến gần.
+
+################ BẢN META AI (dán cái này vào Meta AI) ################
+Copy và dán:
+
+Vertical 9:16 shaky phone video, one continuous shot, no cuts, secretly filmed at night lying behind a rock high on a steep limestone mountain slope, looking down at the entrance of a cave far below. Very low quality 360p amateur footage: blurry, grainy, pixelated, motion blur, washed-out colors, looks like a real leaked video, not a movie. Wide view, no zoom, everything tiny and far away. A cold pale blue light glows from inside the cave. Three very tall thin dark figures slowly carry a long object wrapped in white cloth into the cave, the shape looks like a human body. The person filming is terrified: hands shaking nonstop, the phone drifting onto the rock, then searching back. The last figure stops at the cave entrance and stands still. Suddenly all the blue light goes out and everything is completely black. Sound: wind, insects, heavy scared breathing very close to the microphone, a trembling whisper: "Họ mang ai vào đó vậy…", then in the darkness, small stones rolling down the slope, coming closer, and the video ends.
+
+#############################################################################
+
+NẾU META AI RA LỖI:
+- Mấy bóng người trông như người thường → thêm "their arms reach down to their knees, they move slowly and stiffly".
+- Ánh sáng không tắt → cắt từ lúc bóng thứ ba dừng lại, rồi chèn 1,5 giây màn hình đen trong CapCut, để tiếng sỏi lăn trên nền đen (cách này còn rợn hơn).
+
+
+CÔNG CỤ KHÁC (Veo, Sora, Kling, Hailuo):
+
+===================== PROMPT (copy từ đây) =====================
+
+Vertical phone video, one continuous take, no cuts. Filmed in secret on an old smartphone at night, lying flat behind a sharp rock high on a steep limestone mountain covered in dark jungle, looking down at a cave entrance far below. The blurry edge of the rock covers the bottom of the frame. Very low quality, like a 360p video uploaded many times: blurry, grainy, pixelated, heavy compression blocks, noise, washed-out colors. Wide view, no zoom.
+
+A cold pale blue light glows from deep inside the cave. Three very tall, thin, dark figures, arms reaching down to their knees, move slowly and stiffly, carrying a long object wrapped in white cloth into the cave. Its shape looks like a human body. Everything is tiny and blurry.
+
+The person filming is terrified. Their hands shake nonstop, the phone drifts onto the rock, then up to the black sky, then searches back down, the autofocus pumping.
+
+The last figure stops at the cave entrance and stands completely still, facing out. Two seconds of stillness. Suddenly all the blue light goes out. The image is completely black.
+
+Sound: wind, insects, heavy breathing very close to the microphone, a trembling whisper in Vietnamese: "Họ mang ai vào đó vậy…", then in the total darkness, the insects stop, and small stones start rolling down the slope, getting closer and closer. The person holds their breath. The video ends.
+
+===================== (copy đến đây) =====================
+
+
+NEGATIVE PROMPT:
+close-up, zoom in, detailed faces, glowing eyes, normal humans, soldiers, flashlights, bright colors, daylight, cinematic, film look, dramatic lighting, HDR, sharp, in focus, stable, tripod, 4k, clean image, gimbal, slow motion, CGI, 3d render, cartoon, music, narrator, text, subtitles, logo, watermark, morphing, extra limbs, blood, gore

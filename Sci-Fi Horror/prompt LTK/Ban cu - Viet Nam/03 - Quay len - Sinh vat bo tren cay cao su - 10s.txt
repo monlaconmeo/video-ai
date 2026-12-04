@@ -1,0 +1,36 @@
+QUAY LÉN TỪ XA: SINH VẬT BÒ TRÊN THÂN CÂY CAO SU (10s, 9:16)
+1 PROMPT = 1 VIDEO 10 GIÂY, 1 CẢNH LIỀN. Mờ, rung, chất lượng kém, quay lén từ xa.
+Cốt truyện: người quay nấp sau gốc cây trong rừng cao su lúc sương sớm. Xa xa, một sinh vật gầy, trắng bệch bò ngược đầu từ trên thân cây xuống, chậm như nhện. Nó dừng lại, đầu xoay ngược 180 độ về phía camera. Người quay lùi lại, vấp ngã, điện thoại rơi xuống lá khô, hết video.
+
+################ BẢN META AI (dán cái này vào Meta AI) ################
+Copy và dán:
+
+Vertical 9:16 shaky phone video, one continuous shot, no cuts, secretly filmed at dawn from behind a tree trunk in a rubber tree plantation, long straight rows of thin gray trees disappearing into thick white fog. Very low quality 360p amateur footage: blurry, grainy, pixelated, motion blur, washed-out colors, looks like a real leaked video, not a movie. Wide view, no zoom, everything far away. Far away between the rows, a single thin pale white creature with very long arms and legs crawls slowly head-first down a tree trunk like a spider, tiny and blurry in the fog. The person filming is scared: hands shaking nonstop, the phone drifting onto the bark of the tree in front, then searching back. The creature stops on the trunk. Its head slowly rotates upside down and turns toward the camera, still tiny and far away. The person gasps, steps back, trips, the phone falls onto dry leaves facing the gray sky, and the video ends. Sound: birds stop singing, total quiet, dry leaves crunching, heavy breathing, a trembling whisper: "Đừng… đừng nhìn…", a sharp gasp, the thud of the phone falling.
+
+#############################################################################
+
+NẾU META AI RA LỖI:
+- Sinh vật đứng dưới đất chứ không bò trên cây → đưa câu "crawls head-first down a tree trunk like a spider" lên đầu prompt.
+- Đầu xoay bị méo, ghê quá mức → đổi "rotates upside down" thành "slowly tilts".
+- Ra nhiều sinh vật → thêm "only one creature in the whole forest".
+
+
+CÔNG CỤ KHÁC (Veo, Sora, Kling, Hailuo):
+
+===================== PROMPT (copy từ đây) =====================
+
+Vertical phone video, one continuous take, no cuts. Filmed in secret on an old smartphone at dawn, from behind the trunk of a rubber tree, in a huge rubber plantation with long straight rows of thin gray trees fading into thick white fog. The blurry bark of the tree covers the right edge of the frame. Very low quality, like a 360p video uploaded many times: blurry, grainy, pixelated, heavy compression blocks, noise, washed-out colors. Wide view, no zoom.
+
+Far away, between the rows, a single thin pale white creature with impossibly long arms and legs crawls slowly head-first down a tree trunk, like a spider, tiny and blurry in the fog.
+
+The person filming is scared. Their hands shake nonstop, the phone drifts onto the bark, then down to the dry leaves, then searches back between the trees, the autofocus pumping.
+
+The creature stops, frozen on the trunk. Its head slowly rotates upside down and turns toward the camera, still tiny and far away, it does not come closer. One second of stillness. The person gasps, steps back, trips, the image spins, the phone falls onto dry leaves facing the gray sky. The video ends.
+
+Sound: birds singing, then all the birds stop at once. Total quiet. Dry leaves crunching under feet, heavy breathing close to the microphone, a trembling whisper in Vietnamese: "Đừng… đừng nhìn…", a sharp gasp, the thud of the phone hitting the ground.
+
+===================== (copy đến đây) =====================
+
+
+NEGATIVE PROMPT:
+two creatures, multiple creatures, people, close-up, zoom in, creature coming closer, detailed face, glowing eyes, bright colors, sunny, cinematic, film look, dramatic lighting, HDR, sharp, in focus, stable, tripod, 4k, clean image, gimbal, slow motion, CGI, 3d render, cartoon, music, narrator, text, subtitles, logo, watermark, morphing, extra limbs

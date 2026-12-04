@@ -1,0 +1,37 @@
+QUAY LÉN TỪ XA: CÁNH ĐỒNG LÚA LÚC NỬA ĐÊM (10s, 9:16)
+1 PROMPT = 1 VIDEO 10 GIÂY, 1 CẢNH LIỀN. Mờ, rung, chất lượng kém, quay lén từ xa.
+Cốt truyện: người quay đứng nép sau bụi chuối đầu làng, giữa cánh đồng có một bóng người cao gầy đứng im. Ánh đèn pin vừa lia tới thì nó gập người xuống, bò bằng bốn chân lao vào bóng tối. Chó cả làng đang sủa bỗng im bặt.
+
+################ BẢN META AI (dán cái này vào Meta AI) ################
+Copy và dán:
+
+Vertical 9:16 shaky phone video, one continuous shot, no cuts, secretly filmed at midnight from behind banana leaves at the edge of a Vietnamese village, looking out over a wide dark rice field under weak moonlight. Very low quality 360p amateur footage: blurry, grainy, pixelated, motion blur, washed-out colors, looks like a real leaked video, not a movie. The view stays wide, no zoom. Far away in the middle of the rice field stands a single very tall, very thin pale figure, standing perfectly still, tiny and blurry. The person filming is scared: hands shaking nonstop, the phone keeps drifting onto the banana leaves, then back to the field. A weak flashlight beam from the person filming sweeps across the field and touches the figure. Instantly the figure bends down unnaturally, drops onto all fours and runs very fast through the rice into the darkness, the rice plants moving behind it. The shaking becomes extreme. Sound: crickets, frogs, dogs barking far away, heavy scared breathing close to the microphone, a trembling whisper in Vietnamese: "Cái gì kia… cái gì vậy trời…", then all the dogs suddenly stop barking, total silence, and the video ends.
+
+#############################################################################
+
+NẾU META AI RA LỖI:
+- Sinh vật quá rõ, quá to → thêm "it stays tiny and far away the whole time".
+- Ra 2 sinh vật → thêm "only one figure" sau "pale figure".
+- Tiếng Việt bị sai → tắt tiếng video, tự thu giọng (xem PHẦN GIỌNG bên dưới).
+- Tạo 3–4 bản, giữ bản đẹp nhất.
+
+
+CÔNG CỤ KHÁC (Veo, Sora, Kling, Hailuo):
+
+===================== PROMPT (copy từ đây) =====================
+
+Vertical phone video, one continuous take, no cuts. Filmed in secret on an old smartphone at midnight, from behind large banana leaves at the edge of a small Vietnamese village, looking out over a wide flat rice field under weak moonlight. Blurry banana leaves cover the left edge of the frame. Very low quality, like a 360p video uploaded many times: blurry, grainy, pixelated, heavy compression blocks, noise, washed-out colors. The view stays wide, no zoom.
+
+Far away in the middle of the rice field stands a single very tall, very thin pale figure, arms hanging too long, perfectly still, tiny and blurry, its shape hard to read.
+
+The person filming is scared. Their hands shake nonstop, the phone drifts onto the banana leaves, then down to the muddy ground, then searches back and finds the figure again, the autofocus pumping in and out.
+
+A weak flashlight beam held by the person filming sweeps slowly across the rice and touches the figure. Instantly it folds down unnaturally, drops onto all fours and runs extremely fast through the rice into the darkness, a line of rice plants bending behind it. The shaking becomes extreme, the phone loses it, then the field is empty and still.
+
+Sound: crickets, frogs, dogs barking far away in the village, heavy fast breathing close to the microphone, a trembling whisper in Vietnamese: "Cái gì kia… cái gì vậy trời…", then every dog suddenly stops barking at once. Total silence. The video ends.
+
+===================== (copy đến đây) =====================
+
+
+NEGATIVE PROMPT:
+two creatures, multiple figures, crowd, close-up, zoom in, creature coming closer, detailed face, glowing eyes, bright colors, daylight, cinematic, film look, dramatic lighting, HDR, sharp, in focus, stable, tripod, 4k, clean image, gimbal, slow motion, CGI, 3d render, cartoon, music, narrator, text, subtitles, logo, watermark, morphing, extra limbs

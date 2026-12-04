@@ -1,0 +1,31 @@
+﻿THÂN 06: ken-harmonica  (13 giây, 3 clip; câu trích hiện ở clip B, có thể dùng làm giọng đọc)
+============================================================
+Chữ trên video (dán vào config.ts): “He taught me one song.\nI still play it.”
+
+Cách dùng: tạo ảnh đầu vào từ ảnh thật của búp bê (Nano Banana / GPT Image), rồi dán phần NHẬN DIỆN + PROMPT vào công cụ image-to-video (Kling, Veo, Runway). Dán NEGATIVE vào ô negative nếu công cụ có.
+
+--- NHẬN DIỆN (dán vào đầu mỗi prompt) ---
+[Veteran: elderly man in his 80s, white hair and full white beard, deep wrinkles, age-spotted hands, olive US Army shirt]
+[Doll: handmade crochet Predator doll, tan knitted face, small red stitched eyes, black yarn dreadlocks with copper beads]
+[Squad: young soldiers in their early 20s, sweat-stained olive fatigues, helmets and boonie hats, dog tags on chains, 1960s jungle gear]
+
+### CLIP A · hồi ức · 5 giây  (file: bodies/ken-harmonica-a.mp4)
+Ảnh đầu vào: Tối ở trại, một lính thổi harmonica, cả nhóm lắc lư theo.
+
+PROMPT:
+Preserve the Squad exactly. Evening at a jungle camp, a kerosene lantern swinging slightly. One soldier plays a battered harmonica while the others sway and tap their boots in the mud. Medium shot, 35mm, slow orbit around the lantern. Sound: harmonica melody, boots tapping, insects. Ends on the harmonica player's closed eyes. 9:16, 5 seconds.
+
+### CLIP B · hồi ức · 4 giây  (file: bodies/ken-harmonica-b.mp4)
+Ảnh đầu vào: Anh ta dúi chiếc harmonica vào tay bạn khi trực thăng tới.
+
+PROMPT:
+Preserve the Squad exactly. Daylight, rotor wash whipping grass and dust. The harmonica player presses the instrument into his friend's palm and closes his fingers over it, shouting something lost in the noise. Close-up on the hands, 85mm, handheld shake from the rotor wind. Sound: roaring helicopter blades. Ends on the harmonica clenched in the friend's fist. 9:16, 4 seconds.
+
+### CLIP C · quay về hiện tại · 4 giây  (file: bodies/ken-harmonica-c.mp4)
+Ảnh đầu vào: Hiện tại: ông nâng chiếc harmonica cũ lên môi.
+
+PROMPT:
+Preserve the Veteran and the Doll exactly. Present day, warm lamplight, the Doll in his lap. The Veteran lifts a dented old harmonica to his lips and plays a few shaky notes, eyes closed. Medium close-up, 50mm, slow push-in. Sound: a thin, trembling harmonica melody. Ends on his closed eyes behind the harmonica. 9:16, 4 seconds.
+
+--- NEGATIVE ---
+blurry, distorted hands, extra fingers, melted face, deformed doll, subtitles, watermark, logo, jitter

@@ -1,0 +1,37 @@
+QUAY LÉN TỪ XA: SINH VẬT BÒ BỐN CHÂN TRÊN CÁNH ĐỒNG BÔNG MISSISSIPPI (10s, 9:16)
+Sinh vật: SINH VẬT BÒ BỐN CHÂN | Đi cùng: NHÀ KHOA HỌC | Kết: sinh vật giật sào, quay đầu về phía khối bông ép, đèn lồng của nhà khoa học lướt sát chỗ nấp, mọi người nhìn theo (không nhìn thẳng camera), người quay sợ bị phát hiện, bỏ chạy.
+Cốt truyện: người quay nấp sau một khối bông ép lớn bọc bạt ở rìa cánh đồng bông Mississippi, dưới ánh trăng. Giữa các luống bông trắng, các nhà khoa học dắt một sinh vật trắng bệch, dáng người nhưng bò bằng bốn chân, cổ bị kẹp bằng sào kim loại dài. Sinh vật dừng lại, giật sào, quay đầu đánh hơi về phía khối bông, một nhà khoa học giơ đèn lồng lên, ánh sáng lướt sát mép khối bông, nhưng không ai nhìn thẳng vào camera. Người quay nín thở, sợ bị phát hiện, rồi bỏ chạy.
+
+################ BẢN META AI (dán cái này vào Meta AI) ################
+Copy và dán:
+
+Vertical 9:16 shaky phone video, one continuous shot, no cuts, secretly filmed at night from behind a huge rectangular cotton module wrapped in tarp at the edge of a cotton field in Mississippi, rows of white cotton bolls glowing faintly under the moon. Very low quality 360p amateur footage: blurry, grainy, pixelated, motion blur, washed-out colors, looks like a real leaked video, not a movie. Filmed from very far away through the phone's maximum digital zoom, the image heavily pixelated and smeared, every small shake of the hands magnified, everything far away and blurry, no detail. Between the cotton rows, three scientists in white coats carrying battery lanterns slowly lead a single thin pale creature with a human-like body that walks on all fours like a dog, its neck held by a long metal catch pole. The person filming is panicking: hands shaking nonstop, the phone drifting onto the packed cotton and torn tarp, then the dirt, then searching back. The creature suddenly stops, pulls hard against the pole and turns its head toward the cotton module, sniffing, but not looking directly into the camera, still far away and blurry. One scientist raises a lantern, the light passing just beside the cotton module, never hitting the lens. All of them turn and look toward the cotton module, searching a little to the side of the camera. The person holds their breath, terrified of being seen, then gasps, turns away and runs down a dark cotton row, the image shaking wildly, then a shaky thumb fumbles on the screen, a soft click, the recording stops abruptly and cuts to black, and the video ends. Sound: crickets and frogs from a ditch, the tarp flapping softly, the clink of the metal pole, a strange hoarse whine from the creature, heavy breathing close to the microphone, a trembling whisper: "Its hands… those are hands…", then "Did they see me?…", dry cotton plants scratching as they run. Finally a soft click as the recording stops, then total silence.
+
+#############################################################################
+
+NẾU META AI RA LỖI:
+- Sinh vật / lính nhìn thẳng vào camera → thêm "they look toward the hiding place, but never into the lens, always a little to the side".
+- Ra con chó hoặc con sói thật → thêm "it is pale and hairless, with long human arms and legs".
+- Cánh đồng bông ra như tuyết, ra ban ngày → thêm "night, cotton bolls only faintly visible in moonlight".
+- Ra nhiều sinh vật → thêm "only one creature".
+
+
+CÔNG CỤ KHÁC (Veo, Sora, Kling, Hailuo):
+
+===================== PROMPT (copy từ đây) =====================
+
+Vertical phone video, one continuous take, no cuts. Filmed in secret on an old smartphone at night, crouching behind a huge rectangular cotton module wrapped in a yellow tarp at the edge of a flat cotton field in the Mississippi Delta. Long rows of white cotton bolls glow faintly under the moon, a line of dark trees on the horizon. The blurry packed cotton and torn tarp cover the right edge of the frame. Very low quality, like a 360p video uploaded many times: blurry, grainy, pixelated, heavy compression blocks, noise, washed-out colors. Filmed from very far away through the phone's maximum digital zoom, the image heavily pixelated and smeared, every small shake of the hands magnified, everything stays far away and blurry, no detail.
+
+Between the cotton rows, three scientists in white coats, holding small battery lanterns, slowly lead a single thin pale hairless creature. It has a human-like body with long arms and legs, but it walks on all fours like a dog, its back bent too high, its long fingers spread on the dirt. One scientist holds its neck with a long metal catch pole.
+
+The person filming is panicking. Their hands shake nonstop, the phone drifts onto the packed cotton and the flapping tarp, then the dirt, then searches back, the autofocus pumping on the white bolls.
+
+The creature suddenly stops and pulls hard against the pole, its head turning toward the cotton module, sniffing the air, but it never looks directly into the camera, its head aimed a little to the side, still far away and blurry. One scientist lifts his lantern high, the light spreading across the rows and sliding right past the cotton module, lighting the cotton beside the person, the edge of the image glowing, but it never hits the camera directly. All of them turn and look toward the cotton module, searching. The person holds their breath, terrified of being seen, then gasps, turns and runs down a dark cotton row, the image black and wildly shaking. Then a shaky thumb fumbles on the screen, a soft click, the recording stops abruptly and cuts to black. The video ends.
+
+Sound: crickets and frogs from a nearby ditch, the tarp flapping softly in the wind, the clink of the metal pole, a strange hoarse whine from the creature, heavy panicked breathing close to the microphone, a trembling whisper: "Its hands… those are hands…", then "Did they see me?…", dry cotton plants scratching as they run. Finally a soft click as the recording stops, then total silence.
+
+===================== (copy đến đây) =====================
+
+
+NEGATIVE PROMPT:
+real dog, wolf, fur, animal, snow, two creatures, multiple creatures, crowd, close-up, wide angle shot, sharp zoom, detailed faces, face filling the frame, creature coming closer, creature reaching the camera, gore, blood, glowing eyes, bright colors, daylight, cinematic, film look, dramatic lighting, HDR, sharp, in focus, stable, tripod, 4k, clean image, gimbal, slow motion, CGI, 3d render, cartoon, calm voice, narrator, music, text, subtitles, logo, watermark, morphing, extra limbs, looking directly at the camera, eye contact with the camera, staring into the lens, light shining into the lens

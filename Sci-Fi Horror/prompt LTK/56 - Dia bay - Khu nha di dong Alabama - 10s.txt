@@ -1,0 +1,37 @@
+QUAY LÉN TỪ XA: ĐĨA BAY TRÊN KHU NHÀ DI ĐỘNG ALABAMA (10s, 9:16)
+Sinh vật: ĐĨA BAY | Đi cùng: LÍNH | Kết: đèn pin của lính lướt sát góc nhà di động, lính quay ra nhìn về phía đó (không nhìn thẳng camera), người quay sợ bị phát hiện, bỏ chạy.
+Cốt truyện: người quay nấp sau góc một căn nhà di động trong khu nhà di động ở vùng quê Alabama. Một đĩa bay kim loại xám xỉn lơ lửng im lìm phía trên dãy nhà ở cuối khu, không một tiếng động. Lính đứng chặn giữa con đường đất, đèn xe quân sự chiếu lên. Một người lính quét đèn pin dọc các căn nhà, luồng sáng lướt sát góc nhà người quay đang nấp, lính quay ra nhìn nhưng không nhìn thẳng vào camera. Người quay nín thở, sợ bị phát hiện, rồi bỏ chạy.
+
+################ BẢN META AI (dán cái này vào Meta AI) ################
+Copy và dán:
+
+Vertical 9:16 shaky phone video, one continuous shot, no cuts, secretly filmed at night from behind the corner of an old white trailer home in a rural trailer park in Alabama, a dirt lane and a row of trailers ahead. Very low quality 360p amateur footage: blurry, grainy, pixelated, motion blur, washed-out colors, looks like a real leaked video, not a movie. Filmed from very far away through the phone's maximum digital zoom, the image heavily pixelated and smeared, every small shake of the hands magnified, everything far away and blurry, no detail. A single dull gray metal flying saucer hovers silently low over the last trailers at the end of the lane, no bright lights, the porch lights below it flickering. Military trucks block the lane with their headlights on, and four soldiers stand in the dirt staring up at it. The person filming is panicking: hands shaking nonstop, the phone drifting onto the dented trailer siding, then the gravel, then searching back. One soldier sweeps a flashlight along the trailers, the beam passing just beside the corner of the trailer, never hitting the lens. The soldiers turn and look toward the trailer, but not directly into the camera, searching a little to the side. The person holds their breath, terrified of being seen, then gasps, pulls back behind the trailer and runs, the image shaking wildly past laundry lines in the dark, then a shaky thumb fumbles on the screen, a soft click, the recording stops abruptly and cuts to black, and the video ends. Sound: cicadas, a dog barking far away, a low pulsing hum, a crackling military radio, heavy breathing close to the microphone, a trembling whisper: "It's right over Miss Darlene's place… oh my God…", then "Did they see me?…", sneakers running on gravel. Finally a soft click as the recording stops, then total silence.
+
+#############################################################################
+
+NẾU META AI RA LỖI:
+- Sinh vật / lính nhìn thẳng vào camera → thêm "they look toward the hiding place, but never into the lens, always a little to the side".
+- Đĩa bay sáng rực, nhiều màu → thêm "old dull metal, no colorful lights".
+- Đĩa bay quá to và quá gần → thêm "it is far away, only a little wider than two trailers".
+- Đèn pin chiếu thẳng vào camera → thêm "the flashlight never touches the camera, it passes right beside the trailer corner".
+
+
+CÔNG CỤ KHÁC (Veo, Sora, Kling, Hailuo):
+
+===================== PROMPT (copy từ đây) =====================
+
+Vertical phone video, one continuous take, no cuts. Filmed in secret on an old smartphone at night, crouching behind the corner of an old white trailer home in a rural trailer park in Alabama, looking down a dirt lane lined with trailers, plastic lawn chairs and a sagging laundry line. The blurry dented siding of the trailer covers the right edge of the frame. Very low quality, like a 360p video uploaded many times: blurry, grainy, pixelated, heavy compression blocks, noise, washed-out colors. Filmed from very far away through the phone's maximum digital zoom, the image heavily pixelated and smeared, every small shake of the hands magnified, everything stays far away and blurry, no detail.
+
+A single dull gray metal flying saucer, only a little wider than two trailers, hovers silently and very low over the last trailers at the end of the lane, slightly tilted, no colorful lights. The yellow porch lights under it flicker on and off. Two olive military trucks block the lane, their headlights on, and four soldiers stand in the dirt, rifles lowered, staring up at it.
+
+The person filming is panicking. Their hands shake nonstop, the phone drifts onto the dented siding, then the gravel and a rusty propane tank, then searches back, the autofocus hunting in the dark.
+
+One soldier turns on a flashlight and slowly sweeps it along the trailers, one after another, coming down the lane, then the beam slides right past the corner of the trailer, lighting the gravel beside the person, the edge of the image flaring white, but it never hits the camera directly. The tiny soldiers turn and look toward the trailer, searching, but none of them looks directly into the camera. The person holds their breath, terrified of being seen, then gasps, pulls back behind the trailer and runs between the homes, the image black and wildly shaking. Then a shaky thumb fumbles on the screen, a soft click, the recording stops abruptly and cuts to black. The video ends.
+
+Sound: loud cicadas, a dog barking far away, a low pulsing hum that makes a wind chime rattle, a crackling military radio, heavy panicked breathing close to the microphone, a trembling whisper: "It's right over Miss Darlene's place… oh my God…", a panicked whisper "Did they see me?…", sneakers running on gravel. Finally a soft click as the recording stops, then total silence.
+
+===================== (copy đến đây) =====================
+
+
+NEGATIVE PROMPT:
+colorful lights, neon, glowing rainbow UFO, two UFOs, multiple saucers, aliens visible, two creatures, multiple creatures, crowd, close-up, wide angle shot, sharp zoom, detailed faces, face filling the frame, saucer coming closer, daylight, bright colors, cinematic, film look, dramatic lighting, HDR, sharp, in focus, stable, tripod, 4k, clean image, gimbal, slow motion, CGI, 3d render, cartoon, video game, explosion, shooting, calm voice, narrator, music, text, subtitles, logo, watermark, morphing, looking directly at the camera, eye contact with the camera, staring into the lens, light shining into the lens

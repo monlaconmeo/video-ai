@@ -1,0 +1,38 @@
+QUAY LÉN TỪ XA: SINH VẬT DƯỚI CỘT ĐÈN ĐƯỜNG (10s, 9:16)
+1 PROMPT = 1 VIDEO 10 GIÂY, 1 CẢNH LIỀN. Mờ, rung, chất lượng kém, quay lén qua khe rèm.
+Cốt truyện: người quay đứng sau rèm cửa sổ tầng 2, nhìn xuống con hẻm vắng. Dưới cột đèn duy nhất có một sinh vật cao gầy, chậm rãi nhìn từng ngôi nhà. Đèn đường chớp tắt. Khi đèn sáng lại thì nó đã biến mất. Rồi tiếng gõ cửa vang lên ngay sau lưng người quay.
+
+################ BẢN META AI (dán cái này vào Meta AI) ################
+Copy và dán:
+
+Vertical 9:16 shaky phone video, one continuous shot, no cuts, secretly filmed at night through a small gap in the curtains of a second-floor window, looking down at an empty narrow Vietnamese alley. Very low quality 360p amateur footage: blurry, grainy, pixelated, motion blur, washed-out colors, looks like a real leaked video, not a movie. Wide view, no zoom. Under the only streetlight, far away, stands a single very tall thin gray creature, tiny and blurry, slowly turning its head to look at each house one by one. The person filming is scared: hands shaking nonstop, the curtain moving in front of the lens, the phone drifting then searching back. The creature's head turns toward this window. The streetlight flickers and goes dark for a second. When it comes back on, the street is empty, the creature is gone. The person breathes out. Then three slow loud knocks on the door right behind the person filming. The phone turns quickly toward the dark room, and the video ends. Sound: distant motorbike, a dog whining, heavy breathing close to the microphone, a trembling whisper: "Nó đang nhìn từng nhà…", the streetlight buzzing, silence, then three loud knocks.
+
+#############################################################################
+
+NẾU META AI RA LỖI:
+- Sinh vật đến gần cửa sổ → thêm "it never comes closer, it stays under the streetlight".
+- Không có tiếng gõ cửa → thêm tiếng "door knock" trong CapCut ở giây 8–9.
+- Thấy sinh vật trong phòng ở cuối → xoá "toward the dark room", thay bằng "the phone drops and the video ends".
+
+
+CÔNG CỤ KHÁC (Veo, Sora, Kling, Hailuo):
+
+===================== PROMPT (copy từ đây) =====================
+
+Vertical phone video, one continuous take, no cuts. Filmed in secret on an old smartphone at night, through a small gap in thin curtains of a second-floor window, looking down at an empty narrow Vietnamese alley with closed metal shop doors and tangled electric wires. The blurry curtain edges cover both sides of the frame. Very low quality, like a 360p video uploaded many times: blurry, grainy, pixelated, heavy compression blocks, noise, washed-out colors. Wide view, no zoom.
+
+Under the only orange streetlight, far away, stands a single very tall, very thin gray creature, tiny and blurry. It slowly turns its head to look at each house, one by one.
+
+The person filming is scared. Their hands shake nonstop, the curtain sways in front of the lens, the phone drifts away then searches back, the autofocus pumping.
+
+The creature's head turns up toward this window and stops. The streetlight flickers and goes dark for one second. When it comes back on, the alley is empty. The creature is gone. The person breathes out shakily.
+
+Then three slow, loud knocks on the door right behind the person filming. The phone jerks around toward the dark room, the image smears with motion blur, and the video ends.
+
+Sound: a distant motorbike, a dog whining, heavy breathing close to the microphone, a trembling whisper in Vietnamese: "Nó đang nhìn từng nhà…", the streetlight buzzing and clicking off, total silence, a shaky exhale, then three loud slow knocks on a wooden door.
+
+===================== (copy đến đây) =====================
+
+
+NEGATIVE PROMPT:
+two creatures, multiple creatures, people in the street, creature coming closer, creature in the room, close-up, zoom in, detailed face, glowing eyes, bright colors, cinematic, film look, dramatic lighting, HDR, sharp, in focus, stable, tripod, 4k, clean image, gimbal, slow motion, CGI, 3d render, cartoon, music, narrator, text, subtitles, logo, watermark, morphing, extra limbs

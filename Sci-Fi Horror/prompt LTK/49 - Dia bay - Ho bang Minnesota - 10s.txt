@@ -1,0 +1,37 @@
+QUAY LÉN TỪ XA: ĐĨA BAY ĐÓNG BĂNG DƯỚI MẶT HỒ MINNESOTA (10s, 9:16)
+Sinh vật: ĐĨA BAY | Đi cùng: NHÀ KHOA HỌC | Kết: nhà khoa học quay ra nhìn về phía lều câu cá (không nhìn thẳng camera), đèn đội đầu lướt sát khe cửa lều, người quay nín thở rồi lùi vào trong.
+Cốt truyện: người quay trốn trong một căn lều câu cá trên mặt hồ đóng băng ở Minnesota, quay qua khe hở cửa lều. Ngoài xa, dưới lớp băng, một đĩa bay kim loại bị đóng băng hiện lên mờ mờ với ánh sáng trắng nhạt, nhà khoa học đang khoan băng quanh nó. Mặt băng kêu răng rắc, nhà khoa học quay ra nhìn về phía lều câu nhưng không nhìn thẳng vào camera, đèn đội đầu lướt sát khe cửa. Người quay nín thở vì sợ bị phát hiện rồi lùi vào trong bóng tối.
+
+################ BẢN META AI (dán cái này vào Meta AI) ################
+Copy và dán:
+
+Vertical 9:16 shaky phone video, one continuous shot, no cuts, secretly filmed at night from inside a small wooden ice fishing shack on a frozen lake in Minnesota, looking out through the narrow gap of the half-open door, blowing snow outside. Very low quality 360p amateur footage: blurry, grainy, pixelated, motion blur, washed-out colors, looks like a real leaked video, not a movie. Filmed from very far away through the phone's maximum digital zoom, the image heavily pixelated and smeared, every small shake of the hands magnified, everything far away and blurry, no detail. Far out on the ice, a single round flying saucer is frozen under the clear ice, a dull metal shape with a faint pale white glow, no colors. Three scientists in heavy parkas and headlamps kneel on the ice around it, drilling holes with a gas ice auger, a sled of equipment beside them. The person filming is panicking: hands shaking nonstop, the phone bumping against the door frame, dropping to the frosty floor, then searching back through the gap. The ice gives a long loud crack. The scientists look up and turn toward the fishing shack, but not directly into the camera, searching a little to the side. One headlamp beam drifts across the ice, passing just beside the shack door, never hitting the lens. The person holds their breath, terrified of being seen, then gasps, turns away and crawls back from the gap into the dark shack, then a shaky thumb fumbles on the screen, a soft click, the recording stops abruptly and cuts to black, and the video ends. Sound: howling wind, the ice auger buzzing, deep booming and cracking of the lake ice, the door creaking, heavy breathing close to the microphone, a freezing whisper: "It's under the ice… it's been there the whole time…", a panicked whisper "Did they see me?…", the door bumping shut. Finally a soft click as the recording stops, then total silence.
+
+#############################################################################
+
+NẾU META AI RA LỖI:
+- Sinh vật / lính nhìn thẳng vào camera → thêm "they look toward the hiding place, but never into the lens, always a little to the side".
+- Đĩa bay sáng rực, nhiều màu → thêm "old dull metal, only a very faint pale glow, no colorful lights".
+- Đĩa bay bay lên khỏi mặt băng → thêm "it stays frozen under the ice the whole time".
+- Không thấy khe cửa lều → thêm "the dark blurry door frame covers both sides of the frame".
+
+
+CÔNG CỤ KHÁC (Veo, Sora, Kling, Hailuo):
+
+===================== PROMPT (copy từ đây) =====================
+
+Vertical phone video, one continuous take, no cuts. Filmed in secret on an old smartphone at night from inside a small wooden ice fishing shack on a frozen lake in northern Minnesota, looking out through the narrow gap of the half-open door. Snow blows across the flat white ice. The dark blurry door frame and the edge of the door cover both sides of the frame. Very low quality, like a 360p video uploaded many times: blurry, grainy, pixelated, heavy compression blocks, noise, washed-out colors. Filmed from very far away through the phone's maximum digital zoom, the image heavily pixelated and smeared, every small shake of the hands magnified, everything stays far away and blurry, no detail.
+
+Far out on the lake, a single round flying saucer lies frozen under the clear ice, a dull gray metal shape giving off a very faint pale white glow from below, no colors. Three scientists in heavy parkas and headlamps kneel on the ice around it, drilling holes with a gas ice auger. A sled full of equipment cases and a small generator light sit beside them.
+
+The person filming is panicking. Their hands shake nonstop, the phone bumps against the door frame, drops toward the frosty plank floor, then searches back through the gap, the autofocus fogging up.
+
+The lake ice lets out a long, deep booming crack. The scientists stop drilling, look up and turn toward the fishing shack, searching, but not directly into the camera, their gaze a little to the side. One headlamp beam drifts slowly across the ice, passing just beside the shack door, lighting the blowing snow, never hitting the lens. The person holds their breath, terrified of being seen, then gasps, turns away and pulls back from the gap into the dark shack, the image going black and shaking. Then a shaky thumb fumbles on the screen, a soft click, the recording stops abruptly and cuts to black. The video ends.
+
+Sound: howling wind, the ice auger buzzing then stopping, deep booming and cracking of the lake ice, a scientist calling out faintly, the shack door creaking, heavy panicked breathing close to the microphone, a freezing whisper: "It's under the ice… it's been there the whole time…", a panicked whisper "Did they see me?…", the door bumping shut. Finally a soft click as the recording stops, then total silence.
+
+===================== (copy đến đây) =====================
+
+
+NEGATIVE PROMPT:
+colorful lights, neon, glowing rainbow UFO, bright glow, two UFOs, multiple saucers, aliens visible, saucer flying, saucer coming closer, daylight, two creatures, multiple creatures, crowd, close-up, wide angle shot, sharp zoom, detailed faces, face filling the frame, creature coming closer, bright colors, cinematic, film look, dramatic lighting, HDR, sharp, in focus, stable, tripod, 4k, clean image, gimbal, slow motion, CGI, 3d render, cartoon, video game, calm voice, narrator, music, text, subtitles, logo, watermark, morphing, looking directly at the camera, eye contact with the camera, staring into the lens, light shining into the lens

@@ -1,0 +1,39 @@
+QUAY LÉN TỪ XA: BÓNG ĐEN KHỔNG LỒ TRONG RỪNG CÂY KHỔNG LỒ CALIFORNIA (10s, 9:16)
+Sinh vật: BÓNG ĐEN KHỔNG LỒ | Đi cùng: NHÀ KHOA HỌC + LÍNH | Kết: đèn trong trại tắt dần, bóng đen và người trong trại quay ra nhìn lên sườn đồi (không nhìn thẳng camera), người quay sợ bị phát hiện, quay đi.
+Cốt truyện: người quay nằm trên sườn đồi nhìn xuống một trại nghiên cứu bí mật giữa rừng cây hồng sam (redwood) ở California. Nhà khoa học đứng quanh màn hình, lính đứng gác. Giữa sương mù, một bóng đen gầy cao hơn cả ngọn cây bước ra từ giữa các thân cây. Đèn trong trại tắt dần từng chiếc, theo từng bước của nó. Nó dừng lại, quay đầu nhìn lên sườn đồi, người trong trại nhìn theo, nhưng không ai nhìn thẳng vào camera. Người quay sợ bị phát hiện, bỏ chạy.
+
+################ BẢN META AI (dán cái này vào Meta AI) ################
+Copy và dán:
+
+Vertical 9:16 shaky phone video, one continuous shot, no cuts, secretly filmed at night lying on a ridge above a giant redwood forest in California, looking down at a secret research camp far below. Very low quality 360p amateur footage: blurry, grainy, pixelated, motion blur, washed-out colors, looks like a real leaked video, not a movie. Filmed from very far away through the phone's maximum digital zoom, the image heavily pixelated and smeared, every small shake of the hands magnified, everything far away and blurry, no detail. The camp has white tents, floodlights and antennas; tiny scientists stand around screens and soldiers stand guard. In the thick fog behind the camp, a single gigantic thin black shadow, taller than the redwood trees, slowly steps out between the trunks. With each step, the camp lights go out one by one. The person filming is panicking: hands shaking nonstop, the phone drifting onto the ferns, then searching back. The giant shadow stops and slowly turns its head toward the ridge, searching, but not directly toward the camera. Down in the camp, a scientist points up at the ridge, a little to the side of the camera, and everyone looks up. The person holds their breath, terrified of being seen, then gasps, rolls away from the edge and runs into the dark forest, the image tumbling, then a shaky thumb fumbles on the screen, a soft click, the recording stops abruptly and cuts to black, and the video ends. Sound: wind in the tall trees, generators humming then dying one by one, a deep low groan like wood bending, heavy breathing close to the microphone, a trembling whisper: "Something's walking out there… oh God, it's taller than the trees…", a whisper "Did they see me?…", branches snapping, running. Finally a soft click as the recording stops, then total silence.
+
+#############################################################################
+
+NẾU META AI RA LỖI:
+- Sinh vật / lính nhìn thẳng vào camera → thêm "they look toward the hiding place, but never into the lens, always a little to the side".
+- Ra Bigfoot / người lông lá → thêm "it is not an animal, just a black thin shadow with no details".
+- Đèn không tắt → cắt ở giây 6–7, giảm sáng dần trong CapCut cho giống mất điện.
+- Không thấy cây to → thêm "giant redwood trees, their trunks wider than houses".
+
+
+CÔNG CỤ KHÁC (Veo, Sora, Kling, Hailuo):
+
+===================== PROMPT (copy từ đây) =====================
+
+Vertical phone video, one continuous take, no cuts. Filmed in secret on an old smartphone at night, lying flat on a ridge covered with ferns, above a giant redwood forest in Northern California, looking down at a secret research camp far below. Blurry ferns cover the bottom of the frame. Very low quality, like a 360p video uploaded many times: blurry, grainy, pixelated, heavy compression blocks, noise, washed-out colors. Filmed from very far away through the phone's maximum digital zoom, the image heavily pixelated and smeared, every small shake of the hands magnified, everything stays far away and blurry, no detail.
+
+The camp sits in a clearing between enormous redwood trunks: white tents, tall floodlights, satellite antennas. Tiny scientists in white coats stand around glowing monitors, soldiers stand guard at the edges.
+
+In the thick fog behind the camp, a single gigantic thin black shadow, taller than the redwood trees, slowly steps out between the trunks. No face, no details, a smoky black outline. With each slow step, the camp floodlights go out one by one.
+
+The person filming is panicking. Their hands shake nonstop, the phone drifts onto the ferns, then the sky, then searches back, the autofocus pumping.
+
+The giant shadow stops and slowly turns its head up toward the ridge, searching, but never directly toward the camera. Down in the camp, a tiny scientist turns and points up at the ridge, a little to the side of the camera, a soldier's flashlight sweeping the ferns nearby. Nobody looks directly into the camera. The person holds their breath, terrified of being seen, then gasps, rolls back from the edge and runs into the dark forest, the image tumbling through branches. Then a shaky thumb fumbles on the screen, a soft click, the recording stops abruptly and cuts to black. The video ends.
+
+Sound: wind in tall trees, generators humming then dying one after another, a deep low groan like giant wood bending, heavy panicked breathing close to the microphone, a trembling whisper: "Something's walking out there… oh God, it's taller than the trees…", a whisper "Did they see me?…", branches snapping, running footsteps on soft ground. Finally a soft click as the recording stops, then total silence.
+
+===================== (copy đến đây) =====================
+
+
+NEGATIVE PROMPT:
+Bigfoot, hairy ape, animal, detailed giant, face, eyes, two giants, crowd, close-up, wide angle shot, sharp zoom, detailed faces, destruction, fire, explosions, bright colors, daylight, cinematic, film look, dramatic lighting, HDR, sharp, in focus, stable, tripod, 4k, clean image, gimbal, slow motion, CGI, 3d render, cartoon, video game, calm voice, narrator, music, text, subtitles, logo, watermark, morphing, looking directly at the camera, eye contact with the camera, staring into the lens, light shining into the lens

@@ -1,0 +1,37 @@
+QUAY LÉN TỪ XA: SINH VẬT BÒ Ở THỊ TRẤN MA (10s, 9:16)
+Sinh vật: SINH VẬT BÒ BỐN CHÂN | Đi cùng: LÍNH | Kết: sinh vật trên mái hiên quán rượu ngẩng đầu, lính quay đèn về phía bức tường gỗ (không nhìn thẳng, không chiếu trúng camera), người quay sợ bị phát hiện, chạy vào sa mạc.
+Cốt truyện: người quay khám phá một thị trấn ma bằng gỗ giữa sa mạc Nevada, nấp sau bức tường đổ của một quán rượu cũ bên kia đường. Lính bao vây quán rượu đối diện, đèn pin chĩa lên một sinh vật màu tối, gầy guộc, bò bằng bốn chân trên mái hiên. Nó dừng lại, ngẩng đầu nhìn về phía bên này đường, lính cũng quay lại nhìn, nhưng không ai nhìn thẳng vào camera. Người quay nín thở rồi chạy vào bóng tối.
+
+################ BẢN META AI (dán cái này vào Meta AI) ################
+Copy và dán:
+
+Vertical 9:16 shaky phone video, one continuous shot, no cuts, secretly filmed at night from behind a broken wooden saloon wall in a desert ghost town in Nevada, looking across the dusty main street at another old wooden saloon. Very low quality 360p amateur footage: blurry, grainy, pixelated, motion blur, washed-out colors, looks like a real leaked video, not a movie. Filmed from very far away through the phone's maximum digital zoom, the image heavily pixelated and smeared, every small shake of the hands magnified, everything far away and blurry, no detail. The blurry edge of the cracked wooden planks covers the left side of the frame. Bright moonlight, tumbleweeds, a dead wagon wheel. Four soldiers stand in the street pointing flashlights up at the porch roof of the saloon. On the roof, a single dark, thin, hairless creature with a human-like body crouches on all fours, not an animal, creeping slowly along the edge. The person filming is panicking: hands shaking nonstop, the phone drifting onto the wooden planks, then up to the sky, then searching back. The creature stops and lifts its head toward this side of the street, searching, but not directly into the camera, its head turned a little to the side. The soldiers turn around and look toward the broken wall, but not directly into the camera, searching a little to the side, a flashlight beam passing just beside the planks, never hitting the lens. The person holds their breath, terrified of being seen, then gasps, turns away and runs out into the desert, the image shaking into the dark sand, then a shaky thumb fumbles on the screen, a soft click, the recording stops abruptly and cuts to black, and the video ends. Sound: dry desert wind, a loose shutter banging, old wood creaking under the creature's weight, coyotes far away, a radio crackling, heavy breathing close to the microphone, a trembling whisper: "There's nobody out here… nobody…", a whisper "Did they see me?…". Finally a soft click as the recording stops, then total silence.
+
+#############################################################################
+
+NẾU META AI RA LỖI:
+- Sinh vật / lính nhìn thẳng vào camera → thêm "they look toward the hiding place, but never into the lens, always a little to the side".
+- Ra mèo rừng, chó sói đồng cỏ → thêm "human-like body with long thin arms and legs, no fur, not an animal".
+- Ra phim cao bồi sạch đẹp → thêm "looks like a cheap leaked phone video, not a western movie".
+- Lính bắn lên mái → thêm "nobody shoots, they only point flashlights".
+
+
+CÔNG CỤ KHÁC (Veo, Sora, Kling, Hailuo):
+
+===================== PROMPT (copy từ đây) =====================
+
+Vertical phone video, one continuous take, no cuts. Filmed in secret on an old smartphone at night, crouching behind a broken wooden saloon wall in an abandoned ghost town in the Nevada desert, looking across the dusty main street at another old saloon. The blurry edge of the cracked, sun-bleached planks covers the left side of the frame. Very low quality, like a 360p video uploaded many times: blurry, grainy, pixelated, heavy compression blocks, noise, washed-out colors. Filmed from very far away through the phone's maximum digital zoom, the image heavily pixelated and smeared, every small shake of the hands magnified, everything stays far away and blurry, no detail.
+
+Bright moonlight falls on the empty street, tumbleweeds and a broken wagon wheel. Four soldiers stand in the street, pointing their flashlights up at the porch roof of the saloon. On the roof, a single dark, thin, hairless creature crouches on all fours, a human-like body with long bony limbs, not an animal, creeping slowly along the edge. Its shape is blurry against the night sky.
+
+The person filming is panicking. Their hands shake nonstop, the phone drifts onto the planks, then up to the stars, then searches back, the autofocus pumping.
+
+The creature stops and slowly lifts its head toward this side of the street, searching, but never directly into the camera, its head aimed a little to the side. The soldiers turn around and look toward the broken wall, searching a little to the side. One flashlight beam slides across the street, passing just beside the planks, never hitting the lens. The person holds their breath, terrified of being seen, then gasps, turns away and runs out into the desert, the image shaking over the dark sand. Then a shaky thumb fumbles on the screen, a soft click, the recording stops abruptly and cuts to black. The video ends.
+
+Sound: dry desert wind, a loose shutter banging, old wood creaking under the creature's weight, coyotes howling far away, a radio crackling, heavy breathing close to the microphone, a trembling whisper: "There's nobody out here… nobody…", the sharp gasp, a whisper "Did they see me?…". Finally a soft click as the recording stops, then total silence.
+
+===================== (copy đến đây) =====================
+
+
+NEGATIVE PROMPT:
+real dog, wolf, fur, coyote, cowboy, western movie, shooting, gunfire, explosions, two creatures, multiple creatures, crowd, close-up, wide angle shot, sharp zoom, detailed faces, face filling the frame, creature coming closer, glowing eyes, bright colors, daylight, cinematic, film look, dramatic lighting, HDR, sharp, in focus, stable, tripod, 4k, clean image, gimbal, slow motion, CGI, 3d render, cartoon, video game, calm voice, narrator, music, text, subtitles, logo, watermark, morphing, extra limbs, looking directly at the camera, eye contact with the camera, staring into the lens, light shining into the lens

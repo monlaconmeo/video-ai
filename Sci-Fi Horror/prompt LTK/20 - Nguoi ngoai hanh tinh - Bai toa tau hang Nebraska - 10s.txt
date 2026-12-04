@@ -1,0 +1,37 @@
+QUAY LÉN TỪ XA: BÃI TOA TÀU HÀNG Ở NEBRASKA (10s, 9:16)
+Sinh vật: NGƯỜI NGOÀI HÀNH TINH | Đi cùng: LÍNH | Kết: lính và sinh vật quay ra nhìn về phía khe giữa hai toa tàu (không nhìn thẳng camera), đèn pin lướt sát mép toa, người quay nín thở rồi hoảng hốt quay đi.
+Cốt truyện: nửa đêm, người quay nấp trong khe hẹp giữa hai toa tàu hàng ở một bãi tàu giữa đồng bằng Nebraska. Ở đường ray bên cạnh, dưới ngọn đèn cao áp, lính dẫn một sinh vật xám cao gầy leo lên một toa tàu đang mở cửa. Trước khi kéo cửa lại, một người lính lia đèn pin dọc đoàn tàu, luồng sáng lướt sát mép toa nơi người quay nấp. Lính và sinh vật quay ra nhìn nhưng không nhìn thẳng vào camera. Người quay nín thở, rồi hoảng hốt quay đi.
+
+################ BẢN META AI (dán cái này vào Meta AI) ################
+Copy và dán:
+
+Vertical 9:16 shaky phone video, one continuous shot, no cuts, secretly filmed at midnight from a narrow gap between two rusty boxcars in a freight rail yard on the Nebraska plains, the blurry steel edges of both boxcars framing the shot. Very low quality 360p amateur footage: blurry, grainy, pixelated, motion blur, washed-out colors, looks like a real leaked video, not a movie. Filmed from very far away through the phone's maximum digital zoom, the image heavily pixelated and smeared, every small shake of the hands magnified, everyone far away and blurry, no detail. On the next track under one tall sodium light, four soldiers help a single tall thin gray creature climb up into an open boxcar, its long thin arms reaching for the door frame. The person filming is panicking: hands shaking, the phone drifting onto the rusty coupler, then the gravel between the rails, then searching back. Before sliding the door shut, one soldier sweeps a flashlight along the train, the beam passing just beside the boxcar edge, never hitting the lens. The creature and the soldiers look this way, but not directly into the camera, searching a little to the side, all far away and blurry. The person holds their breath, terrified of being seen, then gasps, turns away and runs, the image smearing over rails and darkness, then a shaky thumb fumbles on the screen, a soft click, the recording stops abruptly and cuts to black, and the video ends. Sound: wind across the plains, metal creaking, a distant train horn, a heavy boxcar door rolling, a radio crackle, heavy breathing close to the microphone, a trembling whisper: "Where are they t-taking it… where does this train go…", then a terrified whisper "Did they see me?…", running on loose gravel and railroad ties. Finally a soft click as the recording stops, then total silence.
+
+#############################################################################
+
+NẾU META AI RA LỖI:
+- Sinh vật / lính nhìn thẳng vào camera → thêm "they look toward the hiding place, but never into the lens, always a little to the side".
+- Tàu chạy, cảnh chuyển động nhanh → thêm "the trains are parked and not moving".
+- Hai mép toa che quá nhiều → thêm "the boxcar edges are only thin blurry strips at both sides".
+- Ra 2 sinh vật → đổi "four soldiers" thành "two soldiers".
+
+
+CÔNG CỤ KHÁC (Veo, Sora, Kling, Hailuo):
+
+===================== PROMPT (copy từ đây) =====================
+
+Vertical phone video, one continuous take, no cuts. Filmed in secret on an old smartphone at midnight, squeezed into a narrow gap between two rusty parked boxcars in a freight rail yard on the flat Nebraska plains. Thin blurry strips of rusted steel and a coupler frame both sides of the shot. Beyond the gap, several sets of tracks shine faintly under one tall orange sodium light. Very low quality, like a 360p video uploaded many times: blurry, grainy, pixelated, heavy compression blocks, noise, washed-out colors. Filmed from very far away through the phone's maximum digital zoom, the image heavily pixelated and smeared, every small shake of the hands magnified, everyone stays far away and blurry, no detail.
+
+On the next track, the big sliding door of a brown boxcar stands open. Four soldiers in dark uniforms help a single tall thin gray creature climb up into it. Its long thin arms reach for the door frame, its legs fold awkwardly as it pulls itself inside.
+
+The person filming is panicking. Their hands shake nonstop, the phone knocks against the coupler, drops toward the gravel and a wooden tie, then searches back, the autofocus pumping under the orange light.
+
+Before sliding the door shut, one soldier turns and sweeps a flashlight slowly along the parked train. The beam crawls from car to car and passes just beside the boxcar edge where the person hides, never hitting the lens. The creature, standing in the open doorway, and the soldiers look in this direction too, searching, but none of them looks directly into the camera, their gaze a little to the side, still far away and blurry. The person holds their breath, terrified of being seen, then gasps, turns away and runs, the image smearing over rails and darkness, then a shaky thumb fumbles on the screen, a soft click, the recording stops abruptly and cuts to black, and the video ends.
+
+Sound: wind across the plains, cold metal creaking, a distant freight train horn, a heavy boxcar door rumbling on its rail, a radio crackle, heavy panicked breathing close to the microphone, a trembling stuttering whisper: "Where are they t-taking it… where does this train go…", then a breathless whisper "Did they see me?… did they see me?", running on loose gravel and railroad ties. Finally a soft click as the recording stops, then total silence.
+
+===================== (copy đến đây) =====================
+
+
+NEGATIVE PROMPT:
+two creatures, multiple aliens, crowd, train moving fast, close-up, wide angle shot, sharp zoom, detailed faces, face filling the frame, creature coming closer, glowing eyes, bright colors, cinematic, film look, dramatic lighting, HDR, sharp, in focus, stable, tripod, 4k, clean image, gimbal, slow motion, CGI, 3d render, cartoon, video game, calm voice, narrator, music, text, subtitles, logo, watermark, morphing, extra limbs, looking directly at the camera, eye contact with the camera, staring into the lens, light shining into the lens

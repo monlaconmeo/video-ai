@@ -1,0 +1,36 @@
+QUAY LÉN TỪ XA: KHỐI TAM GIÁC ĐEN TRÊN BIỂN ĐÊM (10s, 9:16)
+1 PROMPT = 1 VIDEO 10 GIÂY, 1 CẢNH LIỀN. Mờ, rung, chất lượng kém, quay lén từ xa.
+Cốt truyện: người quay nấp sau thuyền thúng trên bãi biển. Các vì sao trên trời tắt dần thành một khoảng đen hình tam giác khổng lồ đang hạ xuống, không một tiếng động. Ba đốm đèn đỏ dưới đáy bật sáng, một luồng sáng trắng chiếu xuống mặt biển. Điện thoại nhiễu sóng, hình vỡ, hết video.
+
+################ BẢN META AI (dán cái này vào Meta AI) ################
+Copy và dán:
+
+Vertical 9:16 shaky phone video, one continuous shot, no cuts, secretly filmed at night from behind a round bamboo fishing basket boat lying on a dark beach, looking up at the sky over the sea. Very low quality 360p amateur footage: blurry, grainy, pixelated, motion blur, washed-out colors, looks like a real leaked video, not a movie. Wide view, no zoom. The stars above the sea slowly disappear one by one, as an enormous silent black triangle shape slowly descends, so big it blocks half the sky, almost invisible against the night. The person filming is terrified: hands shaking nonstop, the phone drifting onto the basket boat, then the sand, then searching back up to the sky. Three dull red lights at the corners of the triangle turn on. A wide white beam of light shines down onto the sea far away, lighting up the waves. The image starts to glitch, colors break into digital noise, the picture freezes and the video ends. Sound: waves, wind, heavy scared breathing close to the microphone, a deep low hum that grows louder, a trembling whisper: "Oh my God… oh my God, it's huge…", then loud digital static.
+
+#############################################################################
+
+NẾU META AI RA LỖI:
+- Ra đĩa bay tròn, sáng rực → đổi "black triangle" thành "dark triangle-shaped object with no lights, darker than the sky".
+- Khối tam giác quá nhỏ → thêm "it is gigantic, much bigger than a city".
+- Không bị nhiễu ở cuối → cắt 1 giây cuối, thêm hiệu ứng "Glitch" trong CapCut.
+
+
+CÔNG CỤ KHÁC (Veo, Sora, Kling, Hailuo):
+
+===================== PROMPT (copy từ đây) =====================
+
+Vertical phone video, one continuous take, no cuts. Filmed in secret on an old smartphone at night, crouching behind a round bamboo basket boat lying on a dark empty beach, looking up over the sea. The blurry woven edge of the basket boat covers the bottom of the frame. Very low quality, like a 360p video uploaded many times: blurry, grainy, pixelated, heavy compression blocks, noise, washed-out colors. Wide view, no zoom.
+
+Above the sea, the stars slowly go out one by one in a straight line, as an enormous silent black triangle descends from the clouds. It is gigantic, blocking half the sky, almost invisible, only visible because there are no stars where it is.
+
+The person filming is terrified. Their hands shake nonstop, the phone drifts onto the basket boat, then down to the sand, then searches back up, the autofocus failing in the dark.
+
+Three dull red lights at the corners of the triangle slowly turn on. A wide pale white beam shines down onto the sea far away, the waves glowing beneath it. The image begins to glitch, colors tear into blocky digital noise, the picture freezes for a moment, and the video ends.
+
+Sound: waves on the sand, wind, heavy fast breathing close to the microphone, a deep low vibrating hum that grows until the phone speaker distorts, a trembling whisper: "Oh my God… oh my God, it's huge…", then loud digital static and silence.
+
+===================== (copy đến đây) =====================
+
+
+NEGATIVE PROMPT:
+round flying saucer, bright UFO, colorful lights, aliens visible, people on the beach, close-up, zoom in, daylight, cinematic, film look, dramatic lighting, HDR, sharp, in focus, stable, tripod, 4k, clean image, gimbal, CGI, 3d render, cartoon, video game, music, narrator, text, subtitles, logo, watermark, morphing

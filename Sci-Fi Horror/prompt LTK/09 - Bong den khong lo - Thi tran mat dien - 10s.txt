@@ -1,0 +1,37 @@
+QUAY LÉN TỪ XA: BÓNG ĐEN KHỔNG LỒ Ở THỊ TRẤN MẤT ĐIỆN (10s, 9:16)
+Sinh vật: BÓNG ĐEN KHỔNG LỒ | Đi cùng: LÍNH | Kết: bóng đen dừng lại cúi đầu nhìn xuống phố, lính quay ra nhìn về phía xe bán tải (không nhìn thẳng camera), người quay sợ bị phát hiện, quay đi.
+Cốt truyện: cả thị trấn nhỏ ở Oregon mất điện. Người quay nấp sau một chiếc xe bán tải trên phố chính. Lính đứng giữa đường, ngước nhìn một bóng đen hình người cao hơn cả tháp nước đang chậm rãi bước qua phía sau dãy nhà. Nó dừng lại, cúi đầu nhìn xuống phố, lính quay lại nhìn về phía chiếc xe, nhưng không ai nhìn thẳng vào camera. Người quay sợ bị phát hiện, bỏ chạy.
+
+################ BẢN META AI (dán cái này vào Meta AI) ################
+Copy và dán:
+
+Vertical 9:16 shaky phone video, one continuous shot, no cuts, secretly filmed at night from behind a parked pickup truck on the main street of a small town in Oregon during a total blackout, all windows and street lights dark. Very low quality 360p amateur footage: blurry, grainy, pixelated, motion blur, washed-out colors, looks like a real leaked video, not a movie. Filmed from very far away through the phone's maximum digital zoom, the image heavily pixelated and smeared, every small shake of the hands magnified. In the middle of the street, a few tiny soldiers stand next to military trucks with their headlights on, looking up. Behind the buildings, a single gigantic dark humanoid shadow, taller than the town water tower, walks slowly in the fog, almost invisible against the night sky, its shape blurry and smoky. The person filming is panicking: hands shaking nonstop, the phone drifting onto the truck, then the street, then searching back up. The giant shadow stops, and slowly bends its head down toward the street, as if searching, but not directly toward the camera. The soldiers turn around and look toward the parked cars, but not directly into the camera, searching a little to the side. The person holds their breath, terrified of being seen, then gasps, turns away and runs between the houses, the image smearing in the dark, then a shaky thumb fumbles on the screen, a soft click, the recording stops abruptly and cuts to black, and the video ends. Sound: total silence of a dead town, a dog barking then stopping, a deep slow booming footstep that shakes the ground, car alarms going off, heavy breathing close to the microphone, a trembling whisper: "Oh my God… it's as big as the tower…", then "Did it see me?…", fast running footsteps. Finally a soft click as the recording stops, then total silence.
+
+#############################################################################
+
+NẾU META AI RA LỖI:
+- Sinh vật / lính nhìn thẳng vào camera → thêm "they look toward the hiding place, but never into the lens, always a little to the side".
+- Ra người khổng lồ rõ mặt → thêm "it has no face, just a black shape like smoke".
+- Bóng đen quá nhỏ → thêm "its head is above the clouds".
+- Quá tối, không thấy gì → thêm "faint moonlight behind it so we can see its outline".
+
+
+CÔNG CỤ KHÁC (Veo, Sora, Kling, Hailuo):
+
+===================== PROMPT (copy từ đây) =====================
+
+Vertical phone video, one continuous take, no cuts. Filmed in secret on an old smartphone at night, crouching behind a parked pickup truck on the main street of a small town in Oregon during a total blackout. Every window and street light is dark. The blurry tailgate of the truck covers the bottom of the frame. Very low quality, like a 360p video uploaded many times: blurry, grainy, pixelated, heavy compression blocks, noise, washed-out colors. Filmed from very far away through the phone's maximum digital zoom, the image heavily pixelated and smeared, every small shake of the hands magnified.
+
+In the middle of the street, a few tiny soldiers stand beside two military trucks with headlights on, frozen, looking up. Behind the old brick buildings, in the fog, a single gigantic dark humanoid shadow, taller than the town's water tower, walks slowly past. It has no face, no details, just a black smoky outline against faint moonlight.
+
+The person filming is panicking. Their hands shake nonstop, the phone drifts onto the truck, then down to the street, then searches back up, the autofocus failing in the dark.
+
+The giant shadow stops. Slowly, it bends its head down over the street, as if searching, but not directly toward the camera. The soldiers turn around and look toward the parked cars, searching, but none of them looks directly into the camera. One second of total stillness. The person holds their breath, terrified of being seen, then gasps, turns away and runs between the houses, the image smearing through the darkness. Then a shaky thumb fumbles on the screen, a soft click, the recording stops abruptly and cuts to black. The video ends.
+
+Sound: the dead silence of a town without power, a dog barking then suddenly stopping, a deep slow booming footstep that rattles windows and sets off car alarms, heavy breathing close to the microphone, a trembling whisper: "Oh my God… it's as big as the tower…", then "Did it see me?…", fast running footsteps. Finally a soft click as the recording stops, then total silence.
+
+===================== (copy đến đây) =====================
+
+
+NEGATIVE PROMPT:
+detailed giant, face, eyes, monster details, kaiju, Godzilla, robot, two giants, crowd, close-up, wide angle shot, sharp zoom, detailed faces, destruction, explosions, bright colors, daylight, cinematic, film look, dramatic lighting, HDR, sharp, in focus, stable, tripod, 4k, clean image, gimbal, slow motion, CGI, 3d render, cartoon, video game, calm voice, narrator, music, text, subtitles, logo, watermark, morphing, looking directly at the camera, eye contact with the camera, staring into the lens, light shining into the lens

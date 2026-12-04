@@ -1,0 +1,37 @@
+QUAY LÉN TỪ XA: ĐĨA BAY GIỮA CÁNH ĐỒNG ĐIỆN GIÓ IOWA (10s, 9:16)
+Sinh vật: ĐĨA BAY | Đi cùng: LÍNH | Kết: đèn rọi trên xe quân sự quét qua lướt sát chân tua-bin gió, lính quay ra nhìn (không nhìn thẳng camera), người quay sợ bị phát hiện, bỏ chạy.
+Cốt truyện: người quay nấp sau chân đế bê tông của một tua-bin gió khổng lồ trên cánh đồng ở Iowa. Ở phía xa, một đĩa bay kim loại xám xỉn lơ lửng im lìm giữa những cánh quạt đang quay chậm, đèn đỏ trên đỉnh các tua-bin nhấp nháy. Xe quân sự đỗ dưới đất, lính đứng nhìn lên. Đèn rọi trên một chiếc xe quét qua cánh đồng, lướt sát chân tua-bin, lính quay ra nhìn nhưng không nhìn thẳng vào camera. Người quay nín thở, sợ bị phát hiện, rồi bỏ chạy.
+
+################ BẢN META AI (dán cái này vào Meta AI) ################
+Copy và dán:
+
+Vertical 9:16 shaky phone video, one continuous shot, no cuts, secretly filmed at night from behind the concrete base of a giant wind turbine on flat farmland in Iowa, a row of tall white turbines stretching into the dark, small red lights blinking slowly on top of each one. Very low quality 360p amateur footage: blurry, grainy, pixelated, motion blur, washed-out colors, looks like a real leaked video, not a movie. Filmed from very far away through the phone's maximum digital zoom, the image heavily pixelated and smeared, every small shake of the hands magnified, everything far away and blurry, no detail. Far away, a single dull gray metal flying saucer hovers silently between two turbines, the huge blades turning slowly around it, no colorful lights. Military trucks are parked in the field below, and four soldiers stand looking up. The person filming is panicking: hands shaking nonstop, the phone drifting onto the gray concrete base, then the dirt, then searching back. A searchlight on one truck swings across the field, passing just beside the turbine base, never hitting the lens. The soldiers turn and look toward the turbine, but not directly into the camera, searching a little to the side. The person holds their breath, terrified of being seen, then gasps, turns away and runs across the dark field, the image shaking wildly, then a shaky thumb fumbles on the screen, a soft click, the recording stops abruptly and cuts to black, and the video ends. Sound: the slow heavy whoosh of turbine blades, wind over the field, a low droning hum, a soldier calling out, heavy breathing close to the microphone, a trembling whisper: "It's just sitting there… between the blades…", then "Did they see me?…", running through stubble. Finally a soft click as the recording stops, then total silence.
+
+#############################################################################
+
+NẾU META AI RA LỖI:
+- Sinh vật / lính nhìn thẳng vào camera → thêm "they look toward the hiding place, but never into the lens, always a little to the side".
+- Đĩa bay sáng rực, nhiều màu → thêm "old dull metal, no colorful lights, only the small red lights on the turbines".
+- Cánh quạt đâm vào đĩa bay hoặc vỡ → thêm "the blades turn slowly and never touch the saucer".
+- Đèn rọi chiếu thẳng vào camera → thêm "the searchlight never touches the camera, it passes right beside the turbine base".
+
+
+CÔNG CỤ KHÁC (Veo, Sora, Kling, Hailuo):
+
+===================== PROMPT (copy từ đây) =====================
+
+Vertical phone video, one continuous take, no cuts. Filmed in secret on an old smartphone at night, crouching behind the wide concrete base of a giant white wind turbine on flat harvested farmland in Iowa. A long row of turbines stretches into the dark, small red aviation lights blinking slowly on top of each one. The blurry gray concrete base and the bottom of the steel tower cover the right edge of the frame. Very low quality, like a 360p video uploaded many times: blurry, grainy, pixelated, heavy compression blocks, noise, washed-out colors. Filmed from very far away through the phone's maximum digital zoom, the image heavily pixelated and smeared, every small shake of the hands magnified, everything stays far away and blurry, no detail.
+
+Far across the field, a single dull gray metal flying saucer hovers silently between two distant turbines, at the height of the blades, the long blades slowly sweeping past it without touching it. It has no colorful lights, only the blinking red turbine lights reflecting dimly on its metal. Two olive military trucks are parked in the field below it, and four soldiers stand beside them, looking up.
+
+The person filming is panicking. Their hands shake nonstop, the phone drifts onto the cold concrete, then the dirt and corn stubble, then up to the giant blade passing overhead, then searches back.
+
+A searchlight mounted on one truck swings away from the saucer and across the field, crossing the stubble, closer and closer, then slides right past the turbine base, lighting the concrete beside the person, the edge of the image glowing white, but it never hits the camera directly. The tiny soldiers turn and look toward the turbine, searching, but none of them looks directly into the camera. The person holds their breath, terrified of being seen, then gasps, turns away and runs across the dark field, the image black and wildly shaking. Then a shaky thumb fumbles on the screen, a soft click, the recording stops abruptly and cuts to black. The video ends.
+
+Sound: the slow heavy whoosh of the giant blades passing overhead, wind across the open field, a low droning hum under it, a soldier calling out far away, heavy panicked breathing close to the microphone, a trembling whisper: "It's just sitting there… between the blades…", a panicked whisper "Did they see me?…", feet running through dry corn stubble. Finally a soft click as the recording stops, then total silence.
+
+===================== (copy đến đây) =====================
+
+
+NEGATIVE PROMPT:
+colorful lights, neon, glowing rainbow UFO, two UFOs, multiple saucers, aliens visible, two creatures, multiple creatures, crowd, close-up, wide angle shot, sharp zoom, detailed faces, face filling the frame, saucer coming closer, blades breaking, explosion, daylight, bright colors, cinematic, film look, dramatic lighting, HDR, sharp, in focus, stable, tripod, 4k, clean image, gimbal, slow motion, CGI, 3d render, cartoon, video game, shooting, calm voice, narrator, music, text, subtitles, logo, watermark, morphing, looking directly at the camera, eye contact with the camera, staring into the lens, light shining into the lens

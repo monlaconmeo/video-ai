@@ -1,0 +1,37 @@
+QUAY LÉN TỪ XA: TRẠM CÁP TREO KHU TRƯỢT TUYẾT Ở COLORADO (10s, 9:16)
+Sinh vật: NGƯỜI NGOÀI HÀNH TINH | Đi cùng: LÍNH (đồ mùa đông) | Kết: đèn rọi quét qua dãy xe trượt tuyết, lướt sát chỗ nấp, lính và sinh vật quay ra nhìn (không nhìn thẳng camera), người quay nín thở rồi hoảng hốt quay đi.
+Cốt truyện: đêm tuyết rơi lất phất, người quay nấp sau một chiếc xe trượt tuyết đậu cạnh trạm cáp treo đã đóng cửa của một khu trượt tuyết ở Colorado. Xa xa, lính mặc đồ mùa đông dắt một sinh vật xám cao gầy bước xuống từ chiếc xe ủi tuyết. Một người lính xoay đèn rọi trên nóc xe, luồng sáng quét qua dãy xe trượt tuyết, lướt sát chỗ nấp. Lính và sinh vật quay ra nhìn nhưng không nhìn thẳng vào camera. Người quay nín thở, rồi hoảng hốt quay đi.
+
+################ BẢN META AI (dán cái này vào Meta AI) ################
+Copy và dán:
+
+Vertical 9:16 shaky phone video, one continuous shot, no cuts, secretly filmed at night in light snowfall from behind a parked snowmobile next to a closed ski resort chairlift station in the Colorado mountains, empty chairs swaying on the cable above. Very low quality 360p amateur footage: blurry, grainy, pixelated, motion blur, washed-out colors, looks like a real leaked video, not a movie. Filmed from very far away through the phone's maximum digital zoom, the image heavily pixelated and smeared, every small shake of the hands magnified, everyone far away and blurry, no detail. Far across the snow, four soldiers in white winter gear lead a single tall thin gray creature down from the cab of a big tracked snowcat, its thin legs sinking in the snow. The person filming is panicking: hands shaking from cold and fear, the phone drifting onto the snowmobile seat, then the snow, then searching back. One soldier turns the spotlight on top of the snowcat and sweeps it across the row of snowmobiles, the beam passing just beside the snowmobile, never hitting the lens. The creature and the soldiers look this way, but not directly into the camera, searching a little to the side, all far away and blurry. The person holds their breath, terrified of being seen, then gasps, turns away and runs, the image a white blur of snow, then a shaky thumb fumbles on the screen, a soft click, the recording stops abruptly and cuts to black, and the video ends. Sound: mountain wind, the chairlift cable creaking, a snowcat diesel engine rumbling, a crackling military radio, heavy breathing and chattering teeth close to the microphone, a trembling whisper: "It's n-not even cold… it's not wearing anything…", then a terrified whisper "Did they see me?…", boots crunching through deep snow. Finally a soft click as the recording stops, then total silence.
+
+#############################################################################
+
+NẾU META AI RA LỖI:
+- Sinh vật / lính nhìn thẳng vào camera → thêm "they look toward the hiding place, but never into the lens, always a little to the side".
+- Đèn rọi chiếu thẳng vào ống kính, cháy sáng → thêm "the spotlight passes beside the snowmobile and never touches the camera".
+- Ra cảnh ban ngày, người trượt tuyết → thêm "night, the resort is closed and empty, no skiers".
+- Sinh vật mặc áo khoác → thêm "the gray creature has bare thin gray skin, no clothes".
+
+
+CÔNG CỤ KHÁC (Veo, Sora, Kling, Hailuo):
+
+===================== PROMPT (copy từ đây) =====================
+
+Vertical phone video, one continuous take, no cuts. Filmed in secret on an old smartphone at night in light snowfall, crouching behind a parked snowmobile next to a closed ski resort chairlift station in the Colorado Rockies. Empty chairlift chairs sway slowly on the cable overhead. The blurry black seat and windshield of the snowmobile cover the bottom left of the frame. Very low quality, like a 360p video uploaded many times: blurry, grainy, pixelated, heavy compression blocks, noise, washed-out colors. Filmed from very far away through the phone's maximum digital zoom, the image heavily pixelated and smeared, every small shake of the hands magnified, everyone stays far away and blurry, no detail.
+
+Far across the groomed snow, a big red tracked snowcat sits with its headlights on. Four soldiers in white winter camouflage help a single tall thin gray creature step down from its cab. The creature has bare gray skin, its long thin legs sink into the snow, its arms held stiffly at its sides.
+
+The person filming is panicking and freezing. Their hands shake nonstop, the phone tips onto the snowmobile seat, drops toward the snow, snowflakes hitting the lens, then searches back, the autofocus struggling.
+
+One soldier climbs up and turns the spotlight on the roof of the snowcat. A wide white beam sweeps slowly across the row of parked snowmobiles, sliding over each one, then passes just beside the snowmobile, lighting the snow next to the camera, never hitting the lens. The creature and the other soldiers turn and look this way too, searching, but none of them looks directly into the camera, their gaze a little to the side, still far away and blurry. The person holds their breath, terrified of being seen, then gasps, turns away and runs, the image becoming a white blur of snow and dark sky, then a shaky thumb fumbles on the screen, a soft click, the recording stops abruptly and cuts to black, and the video ends.
+
+Sound: howling mountain wind, the chairlift cable creaking, a diesel snowcat engine rumbling, a crackling military radio, heavy breathing and chattering teeth close to the microphone, a trembling stuttering whisper: "It's n-not even cold… it's not wearing anything…", then a breathless whisper "Did they see me?… did they see me?", boots crunching through deep snow. Finally a soft click as the recording stops, then total silence.
+
+===================== (copy đến đây) =====================
+
+
+NEGATIVE PROMPT:
+two creatures, multiple aliens, crowd, skiers, daylight, sunny, close-up, wide angle shot, sharp zoom, detailed faces, face filling the frame, creature coming closer, glowing eyes, clothes on the creature, bright colors, cinematic, film look, dramatic lighting, HDR, sharp, in focus, stable, tripod, 4k, clean image, gimbal, slow motion, CGI, 3d render, cartoon, video game, calm voice, narrator, music, text, subtitles, logo, watermark, morphing, extra limbs, looking directly at the camera, eye contact with the camera, staring into the lens, light shining into the lens

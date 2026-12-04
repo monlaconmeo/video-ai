@@ -1,0 +1,37 @@
+QUAY LÉN TỪ XA: CỬA SAU BỆNH VIỆN QUÂN Y (10s, 9:16)
+Sinh vật: NGƯỜI NGOÀI HÀNH TINH | Đi cùng: NHÀ KHOA HỌC + LÍNH | Kết: sinh vật ngồi dậy, mọi người cùng ngước nhìn lên phía bãi đỗ xe (không nhìn thẳng camera), người quay sợ bị phát hiện, bỏ chạy.
+Cốt truyện: người quay đứng trên tầng 3 bãi đỗ xe nhiều tầng, nhìn xuống khu bốc dỡ phía sau bệnh viện ở Ohio. Nhà khoa học mặc đồ bảo hộ trắng đẩy một chiếc băng ca phủ tấm bạc. Sinh vật dưới tấm bạc từ từ ngồi dậy, ngước nhìn lên bãi đỗ xe, mọi người nhìn theo, nhưng không ai nhìn thẳng vào camera. Người quay sợ bị phát hiện, rụt lại và bỏ chạy.
+
+################ BẢN META AI (dán cái này vào Meta AI) ################
+Copy và dán:
+
+Vertical 9:16 shaky phone video, one continuous shot, no cuts, secretly filmed at night from the third floor of a concrete parking garage, looking down over the railing at the loading dock behind a hospital in Ohio. Very low quality 360p amateur footage: blurry, grainy, pixelated, motion blur, washed-out colors, looks like a real leaked video, not a movie. Filmed from very far away through the phone's maximum digital zoom, the image heavily pixelated and smeared, every small shake of the hands magnified, everyone far away and blurry, no detail. Under harsh white lights, three scientists in white hazmat suits push a hospital stretcher covered with a silver sheet out of a military ambulance, two soldiers standing guard. The person filming is panicking: hands shaking nonstop, the phone drifting onto the concrete railing, then searching back. Under the sheet, a long thin gray creature slowly sits up, the sheet sliding off. The scientists step back. The creature turns its head and looks up toward the parking garage, but not directly into the camera, its gaze searching the floors a little to the side, still far away and blurry. Everyone looks up at the garage too. The person freezes, terrified of being seen, then gasps, pulls the phone away from the railing and runs, the image smearing into the dark concrete ceiling, then a shaky thumb fumbles on the screen, a soft click, the recording stops abruptly and cuts to black, and the video ends. Sound: generator humming, beeping truck reversing, heavy breathing close to the microphone, a trembling whisper: "Is it… is it alive?… oh no, no, no…", a sharp gasp, "Did they see me?…", running footsteps echoing in the garage. Finally a soft click as the recording stops, then total silence.
+
+#############################################################################
+
+NẾU META AI RA LỖI:
+- Sinh vật / lính nhìn thẳng vào camera → thêm "they look toward the hiding place, but never into the lens, always a little to the side".
+- Sinh vật quá to, quá rõ → thêm "it is tiny and blurry like everyone else".
+- Ra người nằm thay vì sinh vật → thêm "a gray alien creature, not a human".
+- Nhà khoa học bị nhân đôi → bỏ "two soldiers standing guard".
+
+
+CÔNG CỤ KHÁC (Veo, Sora, Kling, Hailuo):
+
+===================== PROMPT (copy từ đây) =====================
+
+Vertical phone video, one continuous take, no cuts. Filmed in secret on an old smartphone at night from the third floor of an empty concrete parking garage, leaning over the railing, looking down at the loading dock behind a large hospital in Ohio. The blurry concrete railing covers the bottom of the frame. Very low quality, like a 360p video uploaded many times: blurry, grainy, pixelated, heavy compression blocks, noise, washed-out colors. Filmed from very far away through the phone's maximum digital zoom, the image heavily pixelated and smeared, every small shake of the hands magnified, everyone stays far away and blurry, no detail.
+
+Under harsh white floodlights, three scientists in white hazmat suits push a hospital stretcher covered with a silver thermal sheet out of the back of an olive military ambulance. Two soldiers stand guard by the doors.
+
+The person filming is panicking. Their hands shake nonstop, the phone drifts onto the railing, then down to parked cars, then searches back, the autofocus pumping.
+
+Under the sheet, a long thin gray creature slowly sits up, the silver sheet sliding off its narrow shoulders. The scientists step back. The creature slowly turns its head and looks up toward the parking garage, scanning the floors, but never directly into the camera, its gaze aimed a little to the side, still far away and blurry. The scientists and soldiers look up at the garage too. One second of stillness. The person holds their breath, terrified of being seen, then gasps, pulls back from the railing and runs, the image smearing across the dark concrete ceiling. Then a shaky thumb fumbles on the screen, a soft click, the recording stops abruptly and cuts to black. The video ends.
+
+Sound: a generator humming, a truck reversing beeper, heavy breathing close to the microphone, a trembling stuttering whisper: "Is it… is it alive?… oh no, no, no…", a sharp gasp, a breathless whisper "Did they see me?…", fast footsteps echoing through the garage. Finally a soft click as the recording stops, then total silence.
+
+===================== (copy đến đây) =====================
+
+
+NEGATIVE PROMPT:
+two creatures, multiple aliens, crowd, close-up, wide angle shot, sharp zoom, detailed faces, face filling the frame, creature coming closer, gore, blood, glowing eyes, bright colors, cinematic, film look, dramatic lighting, HDR, sharp, in focus, stable, tripod, 4k, clean image, gimbal, slow motion, CGI, 3d render, cartoon, calm voice, narrator, music, text, subtitles, logo, watermark, morphing, extra limbs, looking directly at the camera, eye contact with the camera, staring into the lens, light shining into the lens

@@ -1,0 +1,37 @@
+QUAY LÉN TỪ XA: MỎ DẦU TRÊN ĐỒNG BẰNG NORTH DAKOTA (10s, 9:16)
+Sinh vật: NGƯỜI NGOÀI HÀNH TINH | Đi cùng: NHÀ KHOA HỌC + LÍNH | Kết: sinh vật quay đầu về phía hàng máy bơm dầu (không nhìn thẳng camera), đèn pin của lính lướt sát chỗ nấp, người quay nín thở rồi hoảng hốt quay đi.
+Cốt truyện: lúc chạng vạng, người quay nấp sau một chiếc máy bơm dầu đang gật gù trên đồng bằng North Dakota. Xa xa, cạnh một ngọn lửa đốt khí, các nhà khoa học mặc đồ bảo hộ quét máy đo cầm tay quanh một sinh vật xám cao gầy, hai người lính đứng gác. Sinh vật bỗng quay đầu về phía hàng máy bơm, một người lính lia đèn pin theo, luồng sáng lướt sát chân máy bơm. Không ai nhìn thẳng vào camera. Người quay nín thở, rồi hoảng hốt quay đi.
+
+################ BẢN META AI (dán cái này vào Meta AI) ################
+Copy và dán:
+
+Vertical 9:16 shaky phone video, one continuous shot, no cuts, secretly filmed at dusk from behind a slowly nodding oil pumpjack on the flat North Dakota plains, the dark steel beam rising and falling at the edge of the frame. Very low quality 360p amateur footage: blurry, grainy, pixelated, motion blur, washed-out colors, looks like a real leaked video, not a movie. Filmed from very far away through the phone's maximum digital zoom, the image heavily pixelated and smeared, every small shake of the hands magnified, everyone far away and blurry, no detail. Far away, next to a small gas flare, two scientists in white hazmat suits wave handheld scanners around a single tall thin gray creature standing still, two soldiers guarding them. The person filming is panicking: hands shaking nonstop, the phone drifting onto the pumpjack, then the frozen dirt, then searching back. The creature slowly turns its head toward the pumpjacks, a soldier follows its gaze and sweeps his flashlight this way, the beam passing just beside the pumpjack, never hitting the lens. They all look in this direction, but not directly into the camera, searching a little to the side, all far away and blurry. The person holds their breath, terrified of being seen, then gasps, turns away and runs, the image blurring into the dark prairie, then a shaky thumb fumbles on the screen, a soft click, the recording stops abruptly and cuts to black, and the video ends. Sound: the rhythmic creak and thump of the pumpjack, prairie wind, the roar of the gas flare, scanners beeping faintly, heavy breathing close to the microphone, a trembling whisper: "It l-looked over here… why did it look over here…", then a terrified whisper "Did they see me?…", boots crunching on frozen ground. Finally a soft click as the recording stops, then total silence.
+
+#############################################################################
+
+NẾU META AI RA LỖI:
+- Sinh vật / lính nhìn thẳng vào camera → thêm "they look toward the hiding place, but never into the lens, always a little to the side".
+- Máy bơm dầu che hết khung hình → thêm "only the blurry edge of the pumpjack on the left side of the frame".
+- Ngọn lửa quá to, cảnh quá sáng → thêm "a small distant gas flare, the scene stays dark".
+- Nhà khoa học bị nhân bản → giữ đúng "two scientists" và "two soldiers", bỏ chi tiết khác.
+
+
+CÔNG CỤ KHÁC (Veo, Sora, Kling, Hailuo):
+
+===================== PROMPT (copy từ đây) =====================
+
+Vertical phone video, one continuous take, no cuts. Filmed in secret on an old smartphone at dusk, crouching behind a nodding oil pumpjack in a flat oil field on the North Dakota plains. The blurry dark steel of the pumpjack rises and falls along the left side of the frame. A few more pumpjacks nod slowly on the dim horizon. Very low quality, like a 360p video uploaded many times: blurry, grainy, pixelated, heavy compression blocks, noise, washed-out colors. Filmed from very far away through the phone's maximum digital zoom, the image heavily pixelated and smeared, every small shake of the hands magnified, everyone stays far away and blurry, no detail.
+
+Far out in the field, lit by the orange glow of one small gas flare and a work light on a pickup truck, a single tall thin gray creature stands perfectly still. Two scientists in white hazmat suits slowly wave handheld scanners around its body, two soldiers in dark uniforms stand guard nearby.
+
+The person filming is panicking. Their hands shake nonstop, the phone bumps against the pumpjack frame, dips to the frozen dirt, then searches back, the autofocus pulsing in and out.
+
+The creature slowly turns its head toward the line of pumpjacks. One soldier follows its gaze and raises a flashlight, sweeping it across the field. The beam slides along the ground and passes just beside the pumpjack, lighting the dust next to the camera, never hitting the lens. The scientists and soldiers look in this direction too, searching, but none of them looks directly into the camera, their eyes aimed a little to the side, still far away and blurry. The person holds their breath, terrified of being seen, then gasps, turns away and runs, the image smearing into the dark prairie, then a shaky thumb fumbles on the screen, a soft click, the recording stops abruptly and cuts to black, and the video ends.
+
+Sound: the heavy rhythmic creak and thump of the pumpjack, cold prairie wind, the low roar of the gas flare, faint electronic beeping from the scanners, heavy panicked breathing close to the microphone, a trembling stuttering whisper: "It l-looked over here… why did it look over here…", then a breathless whisper "Did they see me?… did they see me?", boots crunching on frozen ground. Finally a soft click as the recording stops, then total silence.
+
+===================== (copy đến đây) =====================
+
+
+NEGATIVE PROMPT:
+two creatures, multiple aliens, crowd, oil workers crowd, close-up, wide angle shot, sharp zoom, detailed faces, face filling the frame, creature coming closer, glowing eyes, big explosion, fire, bright colors, cinematic, film look, dramatic lighting, HDR, sharp, in focus, stable, tripod, 4k, clean image, gimbal, slow motion, CGI, 3d render, cartoon, video game, calm voice, narrator, music, text, subtitles, logo, watermark, morphing, extra limbs, looking directly at the camera, eye contact with the camera, staring into the lens, light shining into the lens

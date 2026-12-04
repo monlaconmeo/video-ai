@@ -1,0 +1,37 @@
+QUAY LÉN TỪ XA: KHUÔN VIÊN ĐẠI HỌC CỔ Ở MASSACHUSETTS (10s, 9:16)
+Sinh vật: NGƯỜI NGOÀI HÀNH TINH | Đi cùng: NHÀ KHOA HỌC + LÍNH | Kết: lính và sinh vật dừng ở bậc thềm, quay ra nhìn về phía hàng rào cây (không nhìn thẳng camera), đèn pin lướt sát chỗ nấp, người quay nín thở rồi hoảng hốt quay đi.
+Cốt truyện: khuya, người quay nấp sau hàng rào cây cạnh bãi để xe đạp trong khuôn viên một trường đại học cổ ở Massachusetts. Bên kia sân cỏ, hai nhà khoa học và hai người lính dẫn một sinh vật xám cao gầy lên bậc thềm của tòa nhà khoa học bằng gạch đỏ. Đến cửa, một người lính quay lại lia đèn pin qua sân, luồng sáng lướt sát hàng rào cây. Lính và sinh vật quay ra nhìn nhưng không nhìn thẳng vào camera. Người quay nín thở, rồi hoảng hốt quay đi.
+
+################ BẢN META AI (dán cái này vào Meta AI) ################
+Copy và dán:
+
+Vertical 9:16 shaky phone video, one continuous shot, no cuts, secretly filmed late at night from behind a trimmed hedge next to a bike rack on an old college campus in Massachusetts, looking across a dark lawn at a brick science building with tall windows. Very low quality 360p amateur footage: blurry, grainy, pixelated, motion blur, washed-out colors, looks like a real leaked video, not a movie. Filmed from very far away through the phone's maximum digital zoom, the image heavily pixelated and smeared, every small shake of the hands magnified, everyone far away and blurry, no detail. Under an old iron lamppost, two scientists in white coats and two soldiers lead a single tall thin gray creature up the stone steps of the building. The person filming is panicking: hands shaking, the phone drifting onto the hedge leaves and a bicycle wheel, then the path, then searching back. At the door, one soldier turns and sweeps a flashlight across the lawn, the beam passing just beside the hedge, never hitting the lens. The creature and the others look this way, but not directly into the camera, searching a little to the side, all far away and blurry. The person holds their breath, terrified of being seen, then gasps, turns away and runs, the image smearing past bike racks into the dark, then a shaky thumb fumbles on the screen, a soft click, the recording stops abruptly and cuts to black, and the video ends. Sound: autumn leaves blowing across the path, a distant clock tower bell, a heavy wooden door creaking open, a radio crackle, heavy breathing close to the microphone, a trembling whisper: "That's the b-biology building… I have class in there…", then a terrified whisper "Did they see me?…", a bicycle falling over, running on brick paths. Finally a soft click as the recording stops, then total silence.
+
+#############################################################################
+
+NẾU META AI RA LỖI:
+- Sinh vật / lính nhìn thẳng vào camera → thêm "they look toward the hiding place, but never into the lens, always a little to the side".
+- Ra sinh viên đứng xem → thêm "the campus is completely empty, no students".
+- Cửa sổ sáng đèn như phim → thêm "the building is dark, only one lamppost and the flashlight".
+- Hàng rào cây che hết → thêm "only the blurry top of the hedge at the bottom of the frame".
+
+
+CÔNG CỤ KHÁC (Veo, Sora, Kling, Hailuo):
+
+===================== PROMPT (copy từ đây) =====================
+
+Vertical phone video, one continuous take, no cuts. Filmed in secret on an old smartphone late at night, crouching behind a trimmed boxwood hedge next to a metal bike rack on an old college campus in Massachusetts. The blurry dark hedge and a bicycle wheel cover the bottom and left edge of the frame. Across a wide dark lawn with fallen leaves stands an old red brick science building with tall white-framed windows. Very low quality, like a 360p video uploaded many times: blurry, grainy, pixelated, heavy compression blocks, noise, washed-out colors. Filmed from very far away through the phone's maximum digital zoom, the image heavily pixelated and smeared, every small shake of the hands magnified, everyone stays far away and blurry, no detail.
+
+Under a single old iron lamppost, two scientists in white lab coats and two soldiers in dark uniforms walk a single tall thin gray creature up the wide stone steps of the building. The creature climbs slowly, its long arms hanging, its large head tilted down.
+
+The person filming is panicking. Their hands shake nonstop, the phone drifts into the hedge leaves, then onto a bicycle wheel, down to the brick path, then searches back, the autofocus hunting.
+
+At the top of the steps, as the heavy door opens, one soldier turns around and sweeps a flashlight across the lawn. The beam passes over the leaves and benches and slides just beside the hedge, never hitting the lens. The creature and the others pause and look in this direction too, searching, but none of them looks directly into the camera, their gaze a little to the side, still far away and blurry. The person holds their breath, terrified of being seen, then gasps, turns away and runs, the image smearing past the bike racks into darkness, then a shaky thumb fumbles on the screen, a soft click, the recording stops abruptly and cuts to black, and the video ends.
+
+Sound: dry autumn leaves scraping across the path, a distant clock tower bell striking, a heavy wooden door creaking, a short radio crackle, heavy panicked breathing close to the microphone, a trembling stuttering whisper: "That's the b-biology building… I have class in there…", then a breathless whisper "Did they see me?… did they see me?", a bicycle clattering over, running on brick paths. Finally a soft click as the recording stops, then total silence.
+
+===================== (copy đến đây) =====================
+
+
+NEGATIVE PROMPT:
+two creatures, multiple aliens, crowd, students, close-up, wide angle shot, sharp zoom, detailed faces, face filling the frame, creature coming closer, glowing eyes, bright windows, bright colors, cinematic, film look, dramatic lighting, HDR, sharp, in focus, stable, tripod, 4k, clean image, gimbal, slow motion, CGI, 3d render, cartoon, video game, calm voice, narrator, music, text, subtitles, logo, watermark, morphing, extra limbs, looking directly at the camera, eye contact with the camera, staring into the lens, light shining into the lens

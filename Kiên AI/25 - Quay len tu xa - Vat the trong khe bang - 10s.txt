@@ -1,0 +1,36 @@
+LEAKED CLASSIFIED FILES — SECRETLY FILMED FROM FAR AWAY: THE OBJECT IN THE ICE CANYON (10s, 9:16)
+ONE PROMPT = ONE 10-SECOND VIDEO, ONE CONTINUOUS TAKE (no cuts — cuts make it look like an AI montage).
+Copy the whole block below, paste, generate (text-to-video). Tools: Veo 3.1, Sora 2, Kling 3.x, Hailuo.
+
+################ META AI VERSION (use this one on Meta AI) ################
+Meta AI has no negative field and likes short prompts, so everything is in one short block. Copy and paste:
+
+Vertical 9:16 shaky phone video, one continuous shot, no cuts, secretly filmed from behind a snowbank far away at max zoom. Very low quality 360p amateur footage: blurry, out of focus, pixelated, grainy, shaking hands, motion blur, falling snow, flat white washed-out colors, looks like a real leaked video, not a movie. Far away, a huge dark object stuck in an ice canyon. At the bottom, small blurry people in orange jackets, a man in a long black coat with his back to the camera, and a tall thin pale gray alien with dull skin, just a blurry shape. The alien slowly lifts its head and stares straight at the camera. There is only one alien in the whole video. It stays far away and small the whole time, never coming closer, and the camera never zooms in on it. The camera quickly swings away into the snow and the video ends.
+
+#############################################################################
+
+
+OTHER TOOLS (Veo, Sora, Kling, Hailuo):
+
+===================== PROMPT (copy from here) =====================
+
+Vertical phone video, one continuous take, no cuts. Filmed in secret on an old smartphone at maximum digital zoom, lying behind a snowbank on a ridge about 1 kilometer away. Very low quality, like a 360p video uploaded many times: very blurry, out of focus and pixelated from the zoom, heavy compression blocks, strong shaky hands with sudden jerks, heavy motion blur every time the phone moves, the image never stays still or sharp, smeared details, noise, constant small hand shake, autofocus searching on falling snowflakes, flat white overcast light, washed-out colors, snow out of focus at the bottom of the frame.
+
+Far away, a deep ice canyon, and a huge dark pointed object stuck in the ice wall, with a small yellow crane on top. At the bottom, a few tiny blurry people in orange jackets stand near work lights, one tall man in a long black coat with his back to the camera, and a tall thin pale gray figure with dull skin with a large head standing still in the snow, only a blurry shape.
+
+For a few seconds nothing much happens, snow falls, the phone shakes slightly. The shaking gets worse. Then the gray figure slowly lifts its head and looks straight up at the camera. There is only one alien in the whole video. It stays far away and small the whole time, never coming closer, and the camera never zooms in on it. The phone holder freezes, then quickly swings the phone away into the snow, and the video ends.
+
+Sound: phone microphone with strong wind noise, snow crunching close to the mic, a distant engine, nervous breathing, the wind suddenly drops, a gasp.
+
+===================== (copy until here) =====================
+
+
+NEGATIVE PROMPT (if the tool has a separate field):
+cuts, montage, multiple shots, cinematic, film look, dramatic lighting, color grading, HDR, sharp, in focus, stable, steady, tripod, high detail, high resolution, 4k, clean image, smooth camera, gimbal, drone shot, aerial view, slow motion, epic, CGI, 3d render, video game, cartoon, close-up, detailed faces, detailed alien skin, glowing eyes, music, text, subtitles, logo, watermark, morphing, extra limbs, recognizable celebrities
+
+SETTINGS + TIPS:
+- 9:16, text-to-video, 10 seconds. Turn OFF "enhance / prompt optimizer / magic prompt".
+- Generate 3–4 versions, keep the most boring-looking, shakiest one — that is the most believable.
+- CapCut: no styled filters. Only: sharpness −20, add a little noise, export 720p (or even 480p).
+- On-screen text (top): 0s "Footage they never wanted you to see…", 9.5s "Part 2?".
+- Add "AI-generated video" to the post caption.

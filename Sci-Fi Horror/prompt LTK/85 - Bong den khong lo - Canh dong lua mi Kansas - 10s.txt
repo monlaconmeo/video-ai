@@ -1,0 +1,37 @@
+QUAY LÉN TỪ XA: BÓNG ĐEN KHỔNG LỒ TRÊN CÁNH ĐỒNG LÚA MÌ (10s, 9:16)
+Sinh vật: BÓNG ĐEN KHỔNG LỒ | Đi cùng: LÍNH | Kết: bóng đen dừng ở đường chân trời cúi đầu nhìn xuống cánh đồng, lính quay đèn về phía máy gặt (không nhìn thẳng, không chiếu trúng camera), người quay sợ bị phát hiện, chạy vào lúa mì.
+Cốt truyện: đêm trăng trên cánh đồng lúa mì mênh mông ở Kansas. Người quay nấp sau bánh xe khổng lồ của một chiếc máy gặt đậu giữa ruộng. Trên con đường đất, lính đứng cạnh xe quân sự, ngước nhìn một bóng đen hình người cao chạm mây đang chậm rãi bước dọc đường chân trời. Nó dừng lại, cúi đầu nhìn xuống cánh đồng, lính quay đèn về phía máy gặt, nhưng không ai nhìn thẳng vào camera. Người quay nín thở rồi chạy vào giữa lúa mì.
+
+################ BẢN META AI (dán cái này vào Meta AI) ################
+Copy và dán:
+
+Vertical 9:16 shaky phone video, one continuous shot, no cuts, secretly filmed at night from behind the huge rear wheel of a combine harvester parked in a vast wheat field in Kansas, under a pale moon. Very low quality 360p amateur footage: blurry, grainy, pixelated, motion blur, washed-out colors, looks like a real leaked video, not a movie. Filmed from very far away through the phone's maximum digital zoom, the image heavily pixelated and smeared, every small shake of the hands magnified. The blurry muddy tire of the combine covers the right side of the frame. Silver wheat moving in the wind, a dirt road, a few tiny soldiers standing beside two military trucks with headlights on, looking up. Far away along the flat horizon, a single gigantic dark humanoid shadow, its head reaching the low clouds, walks slowly across the land, its shape blurry and smoky against the moonlit sky. The person filming is panicking: hands shaking nonstop, the phone drifting onto the tire, then down into the wheat, then searching back up. The giant shadow stops and slowly bends its head down toward the field, as if searching, but not directly toward the camera. The soldiers turn and look toward the combine, but not directly into the camera, searching a little to the side, a flashlight beam passing just beside the wheel, never hitting the lens. The person holds their breath, terrified of being seen, then gasps, turns away and runs into the wheat, stalks whipping across the image, then a shaky thumb fumbles on the screen, a soft click, the recording stops abruptly and cuts to black, and the video ends. Sound: wind hissing through the wheat, crickets suddenly stopping, a deep distant booming step that makes the ground tremble, the combine's metal creaking, truck engines idling, radio static, heavy breathing close to the microphone, a trembling whisper: "It's walking across the whole sky…", then "Did it see me?…", running through dry stalks. Finally a soft click as the recording stops, then total silence.
+
+#############################################################################
+
+NẾU META AI RA LỖI:
+- Sinh vật / lính nhìn thẳng vào camera → thêm "they look toward the hiding place, but never into the lens, always a little to the side".
+- Ra người khổng lồ rõ mặt → thêm "it has no face, just a black shape like smoke".
+- Bóng đen quá nhỏ → thêm "its head is in the clouds".
+- Ra lốc xoáy thay vì bóng người → thêm "a humanoid shape with head, arms and legs, not a tornado".
+
+
+CÔNG CỤ KHÁC (Veo, Sora, Kling, Hailuo):
+
+===================== PROMPT (copy từ đây) =====================
+
+Vertical phone video, one continuous take, no cuts. Filmed in secret on an old smartphone at night, crouching behind the huge rear wheel of a combine harvester parked in a vast wheat field in Kansas, under a pale moon. The blurry muddy tire covers the right side of the frame. Very low quality, like a 360p video uploaded many times: blurry, grainy, pixelated, heavy compression blocks, noise, washed-out colors. Filmed from very far away through the phone's maximum digital zoom, the image heavily pixelated and smeared, every small shake of the hands magnified.
+
+Silver wheat waves in the wind under the moonlight. On a dirt road nearby, a few tiny soldiers stand beside two military trucks with headlights on, frozen, looking up. Far away along the flat horizon, a single gigantic dark humanoid shadow walks slowly across the land, its head reaching the low clouds. It has no face, no details, just a black smoky outline against the moonlit sky.
+
+The person filming is panicking. Their hands shake nonstop, the phone drifts onto the tire, then down into the wheat, then searches back up, the autofocus failing in the dark.
+
+The giant shadow stops on the horizon. Slowly, it bends its head down toward the field, as if searching, but not directly toward the camera. It does not come closer. The soldiers turn and look toward the combine, searching a little to the side, none of them looking into the lens. A flashlight beam skims across the wheat, passing just beside the wheel, never hitting the lens. The person holds their breath, terrified of being seen, then gasps, turns away and runs into the wheat, stalks whipping across the image. Then a shaky thumb fumbles on the screen, a soft click, the recording stops abruptly and cuts to black. The video ends.
+
+Sound: wind hissing through the wheat, crickets suddenly stopping, a deep distant booming step that makes the ground tremble, the combine's metal creaking, truck engines idling, radio static, heavy breathing close to the microphone, a trembling whisper: "It's walking across the whole sky…", then "Did it see me?…", running through dry stalks. Finally a soft click as the recording stops, then total silence.
+
+===================== (copy đến đây) =====================
+
+
+NEGATIVE PROMPT:
+detailed giant, face, eyes, monster details, kaiju, Godzilla, robot, tornado, two giants, crowd, close-up, wide angle shot, sharp zoom, detailed faces, destruction, explosions, shooting, bright colors, daylight, cinematic, film look, dramatic lighting, HDR, sharp, in focus, stable, tripod, 4k, clean image, gimbal, slow motion, CGI, 3d render, cartoon, video game, calm voice, narrator, music, text, subtitles, logo, watermark, morphing, looking directly at the camera, eye contact with the camera, staring into the lens, light shining into the lens

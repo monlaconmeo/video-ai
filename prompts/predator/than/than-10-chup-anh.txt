@@ -1,0 +1,31 @@
+﻿THÂN 10: chup-anh  (13 giây, 3 clip; câu trích hiện ở clip B, có thể dùng làm giọng đọc)
+============================================================
+Chữ trên video (dán vào config.ts): “This was the last time\nwe were all together.”
+
+Cách dùng: tạo ảnh đầu vào từ ảnh thật của búp bê (Nano Banana / GPT Image), rồi dán phần NHẬN DIỆN + PROMPT vào công cụ image-to-video (Kling, Veo, Runway). Dán NEGATIVE vào ô negative nếu công cụ có.
+
+--- NHẬN DIỆN (dán vào đầu mỗi prompt) ---
+[Veteran: elderly man in his 80s, white hair and full white beard, deep wrinkles, age-spotted hands, olive US Army shirt]
+[Doll: handmade crochet Predator doll, tan knitted face, small red stitched eyes, black yarn dreadlocks with copper beads]
+[Squad: young soldiers in their early 20s, sweat-stained olive fatigues, helmets and boonie hats, dog tags on chains, 1960s jungle gear]
+
+### CLIP A · hồi ức · 5 giây  (file: bodies/chup-anh-a.mp4)
+Ảnh đầu vào: Tiểu đội xô đẩy nhau xếp hàng chụp ảnh.
+
+PROMPT:
+Preserve the Squad exactly. Midday at a jungle firebase, sandbags behind them. The Squad shoves and jostles into two rows for a photo, one pulling another's hat over his eyes, everyone laughing. Wide shot from camera position, 35mm, locked static frame. Sound: laughter, someone shouting "hold still!". Ends on them finally settling into place. 9:16, 5 seconds.
+
+### CLIP B · hồi ức · 4 giây  (file: bodies/chup-anh-b.mp4)
+Ảnh đầu vào: Đèn flash lóe, khuôn mặt cả nhóm đông cứng thành ảnh đen trắng.
+
+PROMPT:
+Preserve the Squad exactly. Same setup. The camera flash fires; the frame freezes and slowly drains into a grainy black-and-white still of their smiling faces. Locked static frame, 35mm. Sound: the mechanical click of a shutter, then sudden silence. Ends on the frozen black-and-white photo. 9:16, 4 seconds.
+
+### CLIP C · quay về hiện tại · 4 giây  (file: bodies/chup-anh-c.mp4)
+Ảnh đầu vào: Hiện tại: chính tấm ảnh đó trên bàn, ngón tay ông chạm từng khuôn mặt.
+
+PROMPT:
+Preserve the Veteran's hand, the Doll and the squad photo exactly. Present day, warm lamplight. The same black-and-white squad photo stands framed on the desk; the Veteran's fingertip touches each young face in turn, the Doll beside the frame. Close-up, 85mm, slow lateral slide following his finger. Sound: fingertip tapping glass, clock ticking. Ends on his finger resting on one face. 9:16, 4 seconds.
+
+--- NEGATIVE ---
+blurry, distorted hands, extra fingers, melted face, deformed doll, subtitles, watermark, logo, jitter

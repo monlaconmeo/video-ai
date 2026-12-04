@@ -1,0 +1,37 @@
+QUAY LÉN TỪ XA: SINH VẬT BÒ BỐN CHÂN TRONG ĐƯỜNG CỐNG NGẦM NEW YORK (10s, 9:16)
+Sinh vật: SINH VẬT BÒ BỐN CHÂN | Đi cùng: LÍNH | Kết: sinh vật giật dây xích, quay đầu về phía ống cống lớn, đèn gắn súng của lính lướt sát chỗ nấp, mọi người nhìn theo (không nhìn thẳng camera), người quay sợ bị phát hiện, bỏ chạy.
+Cốt truyện: người quay nấp sau một đường ống lớn trong đường cống ngầm dưới thành phố New York. Ở xa trong đường hầm, lính đeo mặt nạ dắt một sinh vật trắng bệch, dáng người nhưng bò bốn chân, cổ đeo vòng kim loại và dây xích dài, lội qua dòng nước bẩn. Sinh vật dừng lại, giật dây xích, quay đầu đánh hơi về phía đường ống, đèn của lính lia theo, lướt sát mép ống, nhưng không ai nhìn thẳng vào camera. Người quay nín thở, sợ bị phát hiện, rồi bỏ chạy.
+
+################ BẢN META AI (dán cái này vào Meta AI) ################
+Copy và dán:
+
+Vertical 9:16 shaky phone video, one continuous shot, no cuts, secretly filmed at night from behind a large rusty pipe inside an old brick sewer tunnel under New York City, dirty water flowing along the floor. Very low quality 360p amateur footage: blurry, grainy, pixelated, motion blur, washed-out colors, looks like a real leaked video, not a movie. Filmed from very far away through the phone's maximum digital zoom, the image heavily pixelated and smeared, every small shake of the hands magnified, everything far away and blurry, no detail down the tunnel. Lit by the lights on their rifles and a few caged bulbs, three soldiers in gas masks lead a single thin pale creature with a human-like body that walks on all fours through the shallow water, a metal collar on its neck and a long chain leash held by a soldier. The person filming is panicking: hands shaking nonstop, the phone drifting onto the slimy pipe, then the dark water, then searching back. The creature suddenly stops, yanks the chain and turns its head toward the pipe, sniffing, but not looking directly into the camera, still far away and blurry. The soldiers' lights swing after it, passing just beside the pipe, never hitting the lens. All of them turn and look toward the pipe, searching a little to the side of the camera. The person holds their breath, terrified of being seen, then gasps, turns away and runs splashing into the dark tunnel, the image shaking wildly, then a shaky thumb fumbles on the screen, a soft click, the recording stops abruptly and cuts to black, and the video ends. Sound: rushing water, a subway train rumbling overhead, the chain rattling, a low wet growl from the creature, muffled breathing through gas masks, a radio crackling, heavy breathing close to the microphone, a trembling whisper: "They've got it on a chain… down here…", then "Did they see me?…", feet splashing in water. Finally a soft click as the recording stops, then total silence.
+
+#############################################################################
+
+NẾU META AI RA LỖI:
+- Sinh vật / lính nhìn thẳng vào camera → thêm "they look toward the hiding place, but never into the lens, always a little to the side".
+- Ra con chó hoặc con sói thật → thêm "it is pale and hairless, with long human arms and legs".
+- Lính nổ súng → thêm "no shooting, the lights on their rifles are only used as flashlights".
+- Ra nhiều sinh vật → thêm "only one creature".
+
+
+CÔNG CỤ KHÁC (Veo, Sora, Kling, Hailuo):
+
+===================== PROMPT (copy từ đây) =====================
+
+Vertical phone video, one continuous take, no cuts. Filmed in secret on an old smartphone at night, crouching behind a large rusty water pipe that runs along the wall of an old arched brick sewer tunnel under New York City. Dirty water flows down the middle of the tunnel floor, a few caged yellow bulbs on the walls. The blurry curve of the slimy pipe covers the bottom left of the frame. Very low quality, like a 360p video uploaded many times: blurry, grainy, pixelated, heavy compression blocks, noise, washed-out colors. Filmed from very far away through the phone's maximum digital zoom, the image heavily pixelated and smeared, every small shake of the hands magnified, everything stays far away and blurry, no detail down the tunnel.
+
+Far down the tunnel, three soldiers in gas masks, the small lights on their rifles pointed at the water, slowly lead a single thin pale hairless creature through the shallow stream. It has a human-like body with long arms and legs, but it walks on all fours, its spine curved, its knees bent the wrong way. A metal collar is locked around its neck, and a soldier holds a long chain leash.
+
+The person filming is panicking. Their hands shake nonstop, the phone drifts onto the wet pipe, then the dark water, then searches back, the autofocus failing on the reflections.
+
+The creature suddenly stops and yanks the chain hard, pulling the soldier forward a step. It turns its head toward the pipe and sniffs the air, but it never looks directly into the camera, its head aimed a little to the side, still far away and blurry. The soldiers' rifle lights swing after it, sliding along the brick wall and right past the pipe, lighting the water beside the person, the edge of the image flaring white, but they never hit the camera directly. All of them turn and look toward the pipe, searching. The person holds their breath, terrified of being seen, then gasps, turns and runs splashing into the dark tunnel, the image black and wildly shaking. Then a shaky thumb fumbles on the screen, a soft click, the recording stops abruptly and cuts to black. The video ends.
+
+Sound: rushing water echoing, a subway train rumbling overhead and dust falling, the chain rattling, a low wet growl from the creature, muffled breathing through gas masks, a radio crackling, heavy panicked breathing close to the microphone, a trembling whisper: "They've got it on a chain… down here…", then "Did they see me?…", feet splashing through water. Finally a soft click as the recording stops, then total silence.
+
+===================== (copy đến đây) =====================
+
+
+NEGATIVE PROMPT:
+real dog, wolf, fur, animal, rat, alligator, two creatures, multiple creatures, crowd, close-up, wide angle shot, sharp zoom, detailed faces, face filling the frame, creature coming closer, creature reaching the camera, gore, blood, glowing eyes, gunfire, muzzle flash, bright colors, cinematic, film look, dramatic lighting, HDR, sharp, in focus, stable, tripod, 4k, clean image, gimbal, slow motion, CGI, 3d render, cartoon, calm voice, narrator, music, text, subtitles, logo, watermark, morphing, extra limbs, looking directly at the camera, eye contact with the camera, staring into the lens, light shining into the lens

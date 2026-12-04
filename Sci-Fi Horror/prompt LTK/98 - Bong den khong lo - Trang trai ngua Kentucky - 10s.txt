@@ -1,0 +1,39 @@
+QUAY LÉN TỪ XA: BÓNG ĐEN KHỔNG LỒ SAU TRANG TRẠI NGỰA, KENTUCKY (10s, 9:16)
+Sinh vật: BÓNG ĐEN KHỔNG LỒ | Đi cùng: NHÀ KHOA HỌC + LÍNH | Kết: đàn ngựa hoảng loạn, bóng đen quay đầu về phía xe chở ngựa, nhà khoa học và lính quay ra nhìn (không nhìn thẳng camera), đèn pin lướt sát xe, người quay nín thở rồi bỏ chạy.
+Cốt truyện: đêm sương mù trên một trang trại ngựa ở Kentucky, hàng rào gỗ trắng chạy dài qua đồng cỏ. Người quay nấp sau một chiếc xe chở ngựa đỗ cạnh chuồng. Giữa bãi cỏ, hai nhà khoa học đứng bên máy đo, lính gác quanh xe quân sự. Trong sương phía sau đồi, một bóng đen hình người khổng lồ chậm rãi bước ra, và cả đàn ngựa trong bãi hí vang, chạy loạn dọc hàng rào. Nó dừng lại, quay đầu về phía chuồng ngựa, nhà khoa học và lính quay lại nhìn, đèn pin lướt sát xe chở ngựa, nhưng không ai nhìn thẳng vào camera. Người quay nín thở, rồi hoảng hốt bỏ chạy.
+
+################ BẢN META AI (dán cái này vào Meta AI) ################
+Copy và dán:
+
+Vertical 9:16 shaky phone video, one continuous shot, no cuts, secretly filmed on a foggy night from behind a silver horse trailer parked next to a barn on a horse farm in Kentucky, white wooden fences running across rolling pastures. Very low quality 360p amateur footage: blurry, grainy, pixelated, motion blur, washed-out colors, looks like a real leaked video, not a movie. Filmed from very far away through the phone's maximum digital zoom, the image heavily pixelated and smeared, every small shake of the hands magnified, the blurry metal corner of the trailer on the right side of the frame. In the pasture, two tiny scientists stand beside an instrument case with a glowing screen, and two soldiers stand by a military truck with its headlights on. Behind the hill, in the fog, a single gigantic dark humanoid shadow slowly steps out, faceless, no details, just a smoky black outline taller than the barn silo; the horses in the paddock panic, rearing and galloping along the fence. The person filming is panicking: hands shaking nonstop, the phone dipping into the wet grass, then onto the trailer, then searching back. The giant shadow stops on the hilltop and slowly turns its head toward the barn. The scientists and soldiers turn and look toward the horse trailer, but not directly into the camera, searching a little to the side, a flashlight beam sliding along the fence and passing just beside the trailer, never hitting the lens. The person holds their breath, terrified of being seen, then gasps, turns away and runs behind the barn, the image smearing in the dark, then a shaky thumb fumbles on the screen, a soft click, the recording stops abruptly and cuts to black, and the video ends. Sound: horses screaming and galloping, hooves thundering on the ground, wooden fence boards rattling, a deep slow footstep, a soldier calling out, heavy breathing close to the microphone, a trembling whisper: "The horses know… they all know…", then "Did they see me?…", running footsteps through wet grass. Finally a soft click as the recording stops, then total silence.
+
+#############################################################################
+
+NẾU META AI RA LỖI:
+- Sinh vật / lính nhìn thẳng vào camera → thêm "they look toward the hiding place, but never into the lens, always a little to the side".
+- Ra ngựa khổng lồ hoặc kỵ sĩ → thêm "the giant is not a horse or a rider, it is a black faceless human-shaped shadow".
+- Ngựa đứng yên → thêm "the horses run in panic along the fence, rearing up".
+- Ngựa chạy về phía camera, che khung hình → thêm "the horses stay far away in the paddock, tiny".
+
+
+CÔNG CỤ KHÁC (Veo, Sora, Kling, Hailuo):
+
+===================== PROMPT (copy từ đây) =====================
+
+Vertical phone video, one continuous take, no cuts. Filmed in secret on an old smartphone on a foggy night, crouching behind a silver horse trailer parked next to a red barn on a horse farm in Kentucky. White wooden fences run across rolling pastures. The blurry metal corner of the trailer covers the right edge of the frame. Very low quality, like a 360p video uploaded many times: blurry, grainy, pixelated, heavy compression blocks, noise, washed-out colors. Filmed from very far away through the phone's maximum digital zoom, the image heavily pixelated and smeared, every small shake of the hands magnified, everything far away and blurry, no detail.
+
+In the pasture, two tiny scientists stand beside an instrument case with a glowing screen, and two soldiers wait beside a military truck with its headlights cutting through the fog. A dozen small horses are in the paddock behind them.
+
+Behind the low hill, in the fog, a single gigantic dark humanoid shadow slowly steps out, taller than the barn's silo. It has no face, no details, only a smoky black outline. The horses panic at once, rearing up and galloping wildly along the fence.
+
+The person filming is panicking. Their hands shake nonstop, the phone dips into the wet grass, knocks against the trailer, then searches back up, the autofocus lost in the fog.
+
+The giant shadow stops on the hilltop and slowly turns its head toward the barn, as if searching. The scientists and soldiers turn and look toward the horse trailer, but none of them looks directly into the camera, searching a little to the side. A flashlight beam slides along the white fence, passing just beside the trailer, never hitting the lens. The person holds their breath, terrified of being seen, then gasps, turns away and runs behind the barn, the image smearing into darkness. Then a shaky thumb fumbles on the screen, a soft click, the recording stops abruptly and cuts to black. The video ends.
+
+Sound: horses screaming and galloping, hooves thundering on soft ground, fence boards rattling, a deep slow footstep under it all, a soldier calling out across the pasture, heavy panicked breathing close to the microphone, a trembling whisper: "The horses know… they all know…", then "Did they see me?…", running footsteps through wet grass. Finally a soft click as the recording stops, then total silence.
+
+===================== (copy đến đây) =====================
+
+
+NEGATIVE PROMPT:
+detailed giant, face, eyes, giant horse, rider, headless horseman, kaiju, Godzilla, robot, two giants, multiple creatures, crowd, close-up, wide angle shot, sharp zoom, detailed faces, face filling the frame, creature coming closer, horses running at the camera, destruction, explosions, blood, bright colors, daylight, cinematic, film look, dramatic lighting, HDR, sharp, in focus, stable, tripod, 4k, clean image, gimbal, slow motion, CGI, 3d render, cartoon, video game, calm voice, narrator, music, text, subtitles, logo, watermark, morphing, looking directly at the camera, eye contact with the camera, staring into the lens, light shining into the lens

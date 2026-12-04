@@ -1,0 +1,39 @@
+QUAY LÉN TỪ XA: BÓNG ĐEN KHỔNG LỒ ĐỨNG TRONG SƯƠNG BIỂN, ĐỒI CÁT CAPE COD, MASSACHUSETTS (10s, 9:16)
+Sinh vật: BÓNG ĐEN KHỔNG LỒ | Đi cùng: LÍNH | Kết: bóng đen đứng ngoài biển quay đầu về phía đồi cát, lính trên bãi biển quay ra nhìn (không nhìn thẳng camera), đèn pin lướt sát hàng rào, người quay nín thở rồi bỏ chạy.
+Cốt truyện: đêm sương mù trên những đồi cát ven biển Cape Cod, bang Massachusetts. Người quay nấp sau hàng rào cọc gỗ chắn cát trên đỉnh đồi. Dưới bãi biển, lính đứng bên xe quân sự, đèn pha chiếu ra màn sương. Ngoài khơi, giữa lớp sương biển dày đặc, một bóng đen hình người khổng lồ đứng bất động, sóng vỗ quanh chân nó. Nó từ từ quay đầu về phía đồi cát, lính quay lại nhìn, đèn pin quét lướt sát hàng rào, nhưng không ai nhìn thẳng vào camera. Người quay nín thở, rồi hoảng hốt bỏ chạy.
+
+################ BẢN META AI (dán cái này vào Meta AI) ################
+Copy và dán:
+
+Vertical 9:16 shaky phone video, one continuous shot, no cuts, secretly filmed on a foggy night from behind a weathered wooden slat beach fence on top of a sand dune at Cape Cod, Massachusetts, looking down at the beach and the sea. Very low quality 360p amateur footage: blurry, grainy, pixelated, motion blur, washed-out colors, looks like a real leaked video, not a movie. Filmed from very far away through the phone's maximum digital zoom, the image heavily pixelated and smeared, every small shake of the hands magnified, the blurry wooden slats and wire of the fence across the right side of the frame, beach grass blowing. Down on the beach, a few tiny soldiers stand beside a military truck, its headlights shining into the sea fog. Out in the ocean, inside the thick fog, a single gigantic dark humanoid shadow stands completely still, waves breaking around its legs, faceless, no details, just a smoky gray-black outline. The person filming is panicking: hands shaking nonstop, the phone dipping into the sand, then onto the fence slats, then searching back. The giant shadow slowly turns its head toward the dunes. The soldiers turn and look up toward the dunes, but not directly into the camera, searching a little to the side, a flashlight beam crawling up the sand and passing just beside the fence, never hitting the lens. The person holds their breath, terrified of being seen, then gasps, turns away and runs down the back of the dune, the image tumbling into darkness, then a shaky thumb fumbles on the screen, a soft click, the recording stops abruptly and cuts to black, and the video ends. Sound: heavy surf crashing, wind hissing through the beach grass, a distant lighthouse foghorn, a deep low hum rolling in from the sea, a radio crackling, heavy breathing close to the microphone, a trembling whisper: "It's just standing in the ocean… it's not moving…", then "Did they see me?…", feet sinking and stumbling in soft sand. Finally a soft click as the recording stops, then total silence.
+
+#############################################################################
+
+NẾU META AI RA LỖI:
+- Sinh vật / lính nhìn thẳng vào camera → thêm "they look toward the hiding place, but never into the lens, always a little to the side".
+- Ra quái vật biển hoặc tàu thủy → thêm "it is not a ship or a sea creature, it is a giant black human-shaped shadow".
+- Sương quá dày, không thấy gì → thêm "the truck headlights light up the fog so its outline is visible".
+- Không thấy hàng rào → thêm "an old wooden sand fence with gaps between the slats in the foreground".
+
+
+CÔNG CỤ KHÁC (Veo, Sora, Kling, Hailuo):
+
+===================== PROMPT (copy từ đây) =====================
+
+Vertical phone video, one continuous take, no cuts. Filmed in secret on an old smartphone on a foggy night, lying behind a weathered wooden slat beach fence on top of a sand dune at Cape Cod, Massachusetts, looking down at the beach and the sea. The blurry wooden slats and rusty wire of the fence cover the right edge of the frame, beach grass blowing in front of the lens. Very low quality, like a 360p video uploaded many times: blurry, grainy, pixelated, heavy compression blocks, noise, washed-out colors. Filmed from very far away through the phone's maximum digital zoom, the image heavily pixelated and smeared, every small shake of the hands magnified, everything far away and blurry, no detail.
+
+Down on the beach, a few tiny soldiers stand beside a military truck, its headlights shining out into the thick sea fog.
+
+Out in the ocean, inside the fog, a single gigantic dark humanoid shadow stands completely still, waves breaking white around its legs. It has no face, no details, only a smoky gray-black outline fading in and out of the fog.
+
+The person filming is panicking. Their hands shake nonstop, the phone dips into the sand, catches on the fence slats, then searches back to the sea, the autofocus lost in the fog.
+
+The giant shadow slowly turns its head toward the dunes, as if searching. The soldiers turn and look up toward the dunes, but none of them looks directly into the camera, searching a little to the side. A flashlight beam crawls up the sand, passing just beside the fence, never hitting the lens. The person holds their breath, terrified of being seen, then gasps, turns away and runs, sliding down the back of the dune, the image tumbling into darkness. Then a shaky thumb fumbles on the screen, a soft click, the recording stops abruptly and cuts to black. The video ends.
+
+Sound: heavy surf crashing, wind hissing through the beach grass, a distant lighthouse foghorn, a deep low hum rolling in from the sea, a radio crackling, heavy panicked breathing close to the microphone, a trembling whisper: "It's just standing in the ocean… it's not moving…", then "Did they see me?…", feet sinking and stumbling in soft sand. Finally a soft click as the recording stops, then total silence.
+
+===================== (copy đến đây) =====================
+
+
+NEGATIVE PROMPT:
+detailed giant, face, eyes, sea monster, tentacles, ship, kaiju, Godzilla, robot, two giants, multiple creatures, crowd, close-up, wide angle shot, sharp zoom, detailed faces, face filling the frame, creature coming closer, destruction, tidal wave, explosions, bright colors, daylight, cinematic, film look, dramatic lighting, HDR, sharp, in focus, stable, tripod, 4k, clean image, gimbal, slow motion, CGI, 3d render, cartoon, video game, calm voice, narrator, music, text, subtitles, logo, watermark, morphing, looking directly at the camera, eye contact with the camera, staring into the lens, light shining into the lens

@@ -1,0 +1,39 @@
+QUAY LÉN TỪ XA: SINH VẬT BÒ TRONG ĐẦM VIỆT QUẤT (10s, 9:16)
+Sinh vật: SINH VẬT BÒ BỐN CHÂN | Đi cùng: NHÀ KHOA HỌC | Kết: sinh vật dừng giữa đầm ngẩng đầu, nhà khoa học quay đèn về phía nhà kho (không nhìn thẳng, không chiếu trúng camera), người quay sợ bị phát hiện, chạy ra sau kho.
+Cốt truyện: đêm thu hoạch ở một đầm việt quất ngập nước tại Massachusetts, mặt nước phủ kín quả đỏ. Người quay nấp sau góc một nhà kho dụng cụ bằng gỗ. Giữa đầm, ba nhà khoa học mặc đồ lội nước theo dõi một sinh vật da trắng bệch, không lông, bò bằng bốn chân rẽ qua lớp quả nổi. Nó dừng lại ngẩng đầu, các nhà khoa học quay đèn về phía nhà kho, nhưng không ai nhìn thẳng vào camera. Người quay nín thở rồi chạy mất.
+
+################ BẢN META AI (dán cái này vào Meta AI) ################
+Copy và dán:
+
+Vertical 9:16 shaky phone video, one continuous shot, no cuts, secretly filmed at night from behind the corner of a wooden tool shed at the edge of a flooded cranberry bog in Massachusetts. Very low quality 360p amateur footage: blurry, grainy, pixelated, motion blur, washed-out colors, looks like a real leaked video, not a movie. Filmed from very far away through the phone's maximum digital zoom, the image heavily pixelated and smeared, every small shake of the hands magnified, everything far away and blurry, no detail. The blurry grey planks of the shed cover the right side of the frame. The water is covered with a thick carpet of floating red cranberries, lit by the headlights of a parked van and mist on the water. Three scientists in waders and headlamps stand in the bog, one holding a tablet. A single pale, hairless creature with a thin human-like body walking on all fours, not an animal, crawls slowly through the floating berries, pushing a trail through the red surface. The person filming is panicking: hands shaking nonstop, the phone tipping onto the shed wall, then the muddy ground, then searching back. The creature stops and lifts its head toward the shed, searching, but not directly into the camera, its head turned a little to the side. The scientists turn their headlamps toward the shore, but not directly into the camera, searching a little to the side, the beams passing just beside the shed, never hitting the lens. The person holds their breath, terrified of being seen, then gasps, pulls back behind the shed and runs, the image swinging into the dark, then a shaky thumb fumbles on the screen, a soft click, the recording stops abruptly and cuts to black, and the video ends. Sound: water sloshing, berries knocking softly together, frogs, a van engine idling, a quiet beeping from the tablet, heavy breathing close to the microphone, a trembling whisper: "It's… it's swimming through the berries…", a whisper "Did they see me?…". Finally a soft click as the recording stops, then total silence.
+
+#############################################################################
+
+NẾU META AI RA LỖI:
+- Sinh vật / nhà khoa học nhìn thẳng vào camera → thêm "they look toward the hiding place, but never into the lens, always a little to the side".
+- Ra cá sấu, rái cá hoặc thú → thêm "pale grey human-like body with long thin arms, no fur, not an animal".
+- Mặt nước không đỏ → đưa "a red carpet of floating cranberries" lên đầu câu.
+- Đèn chiếu thẳng vào ống kính → thêm "the headlamp beams stop on the shed wall next to the camera".
+
+
+CÔNG CỤ KHÁC (Veo, Sora, Kling, Hailuo):
+
+===================== PROMPT (copy từ đây) =====================
+
+Vertical phone video, one continuous take, no cuts. Filmed in secret on an old smartphone at night, crouching behind the corner of a wooden tool shed at the edge of a flooded cranberry bog in Massachusetts. The blurry grey planks of the shed cover the right side of the frame. Very low quality, like a 360p video uploaded many times: blurry, grainy, pixelated, heavy compression blocks, noise, washed-out colors. Filmed from very far away through the phone's maximum digital zoom, the image heavily pixelated and smeared, every small shake of the hands magnified, everything stays far away and blurry, no detail.
+
+The whole bog is covered by a thick carpet of floating red cranberries, faded by the bad camera, lit by the headlights of a parked white van. Thin mist drifts over the water. Three scientists in waders and headlamps stand knee-deep in the bog, one holding a glowing tablet.
+
+A single pale, hairless creature crawls slowly through the floating berries, its thin human-like body moving on all fours, not an animal, leaving a dark trail through the red surface. It is blurry, with no clear details.
+
+The person filming is panicking. Their hands shake nonstop, the phone tips onto the shed wall, then down to the muddy ground, then searches back, the focus losing the creature in the mist.
+
+The creature stops and slowly lifts its head toward the shed, searching, but never directly into the camera, its head aimed a little to the side, far away and blurry. The scientists turn and point their headlamps toward the shore, searching a little to the side. The beams pass just beside the shed, never hitting the lens. The person holds their breath, terrified of being seen, then gasps, pulls back behind the shed and runs, the image swinging into darkness. Then a shaky thumb fumbles on the screen, a soft click, the recording stops abruptly and cuts to black. The video ends.
+
+Sound: water sloshing, berries knocking softly against each other, frogs croaking, a van engine idling, a quiet beeping from the tablet, heavy breathing close to the microphone, a trembling whisper: "It's… it's swimming through the berries…", the sharp gasp, a whisper "Did they see me?…". Finally a soft click as the recording stops, then total silence.
+
+===================== (copy đến đây) =====================
+
+
+NEGATIVE PROMPT:
+real dog, wolf, fur, alligator, otter, soldiers shooting, gunfire, explosions, two creatures, multiple creatures, crowd, farmers, close-up, wide angle shot, sharp zoom, detailed faces, face filling the frame, creature coming closer, glowing eyes, bright colors, daylight, cinematic, film look, dramatic lighting, HDR, sharp, in focus, stable, tripod, 4k, clean image, gimbal, slow motion, CGI, 3d render, cartoon, video game, calm voice, narrator, music, text, subtitles, logo, watermark, morphing, extra limbs, looking directly at the camera, eye contact with the camera, staring into the lens, light shining into the lens

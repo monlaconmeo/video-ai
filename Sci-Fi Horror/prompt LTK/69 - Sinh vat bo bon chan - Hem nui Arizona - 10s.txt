@@ -1,0 +1,37 @@
+QUAY LÉN TỪ XA: SINH VẬT BÒ BỐN CHÂN TRONG HẺM NÚI ARIZONA (10s, 9:16)
+Sinh vật: SINH VẬT BÒ BỐN CHÂN | Đi cùng: NHÀ KHOA HỌC | Kết: sinh vật dừng lại, quay đầu về phía tảng đá, đèn đội đầu của nhà khoa học lướt sát chỗ nấp, mọi người nhìn theo (không nhìn thẳng camera), người quay sợ bị phát hiện, bỏ chạy.
+Cốt truyện: người quay nấp sau một tảng đá lớn dưới đáy hẻm núi hẹp có vách đá đỏ uốn lượn ở Arizona, lúc chạng vạng. Phía xa trong khe núi, các nhà khoa học đội đèn đầu dắt một sinh vật trắng bệch, dáng người nhưng bò bằng bốn chân, cổ bị buộc bằng dây thừng dài. Sinh vật dừng lại, quay đầu đánh hơi về phía tảng đá, đèn đội đầu của các nhà khoa học quay theo, lướt sát mép tảng đá, nhưng không ai nhìn thẳng vào camera. Người quay nín thở, sợ bị phát hiện, rồi bỏ chạy.
+
+################ BẢN META AI (dán cái này vào Meta AI) ################
+Copy và dán:
+
+Vertical 9:16 shaky phone video, one continuous shot, no cuts, secretly filmed at deep dusk from behind a big boulder on the sandy floor of a narrow slot canyon in Arizona, smooth curved red-orange rock walls rising high on both sides, only a thin strip of dark blue sky above. Very low quality 360p amateur footage: blurry, grainy, pixelated, motion blur, washed-out colors, looks like a real leaked video, not a movie. Filmed from very far away through the phone's maximum digital zoom, the image heavily pixelated and smeared, every small shake of the hands magnified, everything far away and blurry, no detail down the canyon. Three scientists wearing headlamps slowly lead a single thin pale creature with a human-like body that walks on all fours like a dog, a long rope tied around its neck. The person filming is panicking: hands shaking nonstop, the phone drifting onto the rough boulder, then the sand, then up the curved rock wall, then searching back. The creature suddenly stops and turns its head toward the boulder, sniffing, but not looking directly into the camera, still far away and blurry. The scientists' headlamps turn with it, the beams passing just beside the boulder, never hitting the lens. All of them turn and look toward the boulder, searching a little to the side of the camera. The person holds their breath, terrified of being seen, then gasps, turns away and runs back through the twisting canyon, the image shaking wildly over red rock, then a shaky thumb fumbles on the screen, a soft click, the recording stops abruptly and cuts to black, and the video ends. Sound: wind whistling high through the narrow canyon, sand trickling down the rocks, every small sound echoing, a low rattling breath from the creature, heavy breathing close to the microphone, a trembling whisper: "Don't echo… don't echo… oh God, it's turning…", then "Did they see me?…", fast footsteps in soft sand. Finally a soft click as the recording stops, then total silence.
+
+#############################################################################
+
+NẾU META AI RA LỖI:
+- Sinh vật / lính nhìn thẳng vào camera → thêm "they look toward the hiding place, but never into the lens, always a little to the side".
+- Ra con chó hoặc con sói thật → thêm "it is pale and hairless, with long human arms and legs".
+- Hẻm núi sáng rực như ảnh du lịch → thêm "deep dusk, almost dark, dull colors, only headlamps".
+- Ra nhiều sinh vật → thêm "only one creature".
+
+
+CÔNG CỤ KHÁC (Veo, Sora, Kling, Hailuo):
+
+===================== PROMPT (copy từ đây) =====================
+
+Vertical phone video, one continuous take, no cuts. Filmed in secret on an old smartphone at deep dusk, crouching behind a big rough boulder on the sandy floor of a narrow slot canyon in Arizona. Smooth, wavy red-orange sandstone walls rise high on both sides, only a thin strip of dark blue sky visible far above. The blurry boulder covers the left edge of the frame. Very low quality, like a 360p video uploaded many times: blurry, grainy, pixelated, heavy compression blocks, noise, washed-out dull colors. Filmed from very far away through the phone's maximum digital zoom, the image heavily pixelated and smeared, every small shake of the hands magnified, everything stays far away and blurry, no detail down the canyon.
+
+Far down the narrow passage, three scientists in khaki field clothes and headlamps slowly lead a single thin pale hairless creature over the sand. It has a human-like body with long arms and legs, but it walks on all fours like a dog, its shoulder blades sticking up, its head low. A long rope is tied around its neck, held by one scientist.
+
+The person filming is panicking. Their hands shake nonstop, the phone drifts onto the boulder, then the sand, then up the curved canyon wall toward the sky, then searches back, the focus pumping in the fading light.
+
+The creature suddenly stops and turns its head toward the boulder, sniffing the air, but it never looks directly into the camera, its head aimed a little to the side, still far away and blurry. The scientists' headlamps turn with it, the beams sliding along the wavy rock wall and right past the boulder, lighting the sand beside the person, the edge of the image glowing white, but they never hit the camera directly. All of them turn and look toward the boulder, searching. The person holds their breath, terrified of being seen, then gasps, turns away and runs back through the twisting canyon, the image wildly shaking over red rock. Then a shaky thumb fumbles on the screen, a soft click, the recording stops abruptly and cuts to black. The video ends.
+
+Sound: wind whistling high above in the narrow canyon, sand trickling down the walls, every small sound echoing, a low rattling breath from the creature, heavy panicked breathing close to the microphone, a trembling whisper: "Don't echo… don't echo… oh God, it's turning…", then "Did they see me?…", fast footsteps in soft sand echoing off the walls. Finally a soft click as the recording stops, then total silence.
+
+===================== (copy đến đây) =====================
+
+
+NEGATIVE PROMPT:
+real dog, wolf, coyote, fur, animal, two creatures, multiple creatures, crowd, close-up, wide angle shot, sharp zoom, detailed faces, face filling the frame, creature coming closer, creature reaching the camera, gore, blood, glowing eyes, bright colors, sunlight beams, travel photo, cinematic, film look, dramatic lighting, HDR, sharp, in focus, stable, tripod, 4k, clean image, gimbal, slow motion, CGI, 3d render, cartoon, calm voice, narrator, music, text, subtitles, logo, watermark, morphing, extra limbs, looking directly at the camera, eye contact with the camera, staring into the lens, light shining into the lens
