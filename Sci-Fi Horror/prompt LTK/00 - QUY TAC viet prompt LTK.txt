@@ -39,7 +39,13 @@ Mọi prompt mới trong thư mục này phải theo đủ các quy tắc dướ
        - Sinh vật bò bốn chân
        - Bóng đen khổng lồ
 3.4  Chỉ MỘT sinh vật (hoặc một đĩa bay) trong mỗi video. Luôn viết "a single…".
-3.5  Sinh vật luôn đi cùng LÍNH và/hoặc NHÀ KHOA HỌC (áp giải, dắt, vây quanh, nghiên cứu). Tối đa khoảng 5 người để AI không nhân bản nhân vật.
+3.5  Người đi cùng sinh vật: TÙY CHỌN, một trong ba kiểu:
+       - LÍNH (áp giải, dắt, vây quanh, canh gác)
+       - NHÀ KHOA HỌC (nghiên cứu, đo đạc, ghi chép), có thể kèm lính
+       - KHÔNG AI: sinh vật ở một mình
+       Nếu có người đi cùng thì tối đa khoảng 5 người để AI không nhân bản nhân vật.
+       Dòng tóm tắt ghi rõ "Đi cùng: LÍNH", "Đi cùng: NHÀ KHOA HỌC", "Đi cùng: LÍNH + NHÀ KHOA HỌC" hoặc "Đi cùng: KHÔNG".
+       Khi sinh vật ở một mình, câu thì thầm cuối là "Did it see me?…".
 3.6  Sinh vật mờ, ít chi tiết, không mắt phát sáng (trừ khi đó là đặc điểm chính, như mắt đỏ của sinh vật có cánh).
 3.7  Không máu me, không cảnh bắn nhau, không nổ.
 
@@ -100,7 +106,7 @@ two creatures, multiple creatures, crowd, close-up, wide angle shot, sharp zoom,
 [ ] 9:16, 10 giây, 1 cảnh liền, quay từ rất xa có zoom số tối đa (vỡ hạt, rung phóng to)
 [ ] Có vật nấp cụ thể, mép vật lấp ló trong khung hình
 [ ] Bối cảnh ở Mỹ (được phép trùng bối cảnh cũ)
-[ ] Chỉ 1 sinh vật, có lính hoặc nhà khoa học đi cùng
+[ ] Chỉ 1 sinh vật; đi cùng: lính, nhà khoa học hoặc không ai (tối đa ~5 người)
 [ ] Quay ra nhìn nhưng KHÔNG nhìn thẳng camera, đèn KHÔNG chiếu trúng ống kính
 [ ] Người quay nín thở, sợ bị phát hiện, rồi quay đi
 [ ] Kết bằng cảnh tắt máy quay: click, hình cắt đen đột ngột, hết video
