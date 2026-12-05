@@ -126,5 +126,6 @@ DANH SÁCH (100 prompt; tên bối cảnh 11–100 lấy theo tên file):
 98. Bong den khong lo: Trang trai ngua Kentucky.
 99. Bong den khong lo: Vuon dao Georgia.
 100. Bong den khong lo: Khu pho bo hoang Detroit Michigan.
+101. Nguoi ngoai hanh tinh: Cong dich chuyen can cu sa mac Nevada (hoc tu video mau downreel).
 
 Thư mục "Ban cu - Viet Nam": 5 bản bối cảnh Việt Nam (viết trước, giữ lại để tham khảo).
