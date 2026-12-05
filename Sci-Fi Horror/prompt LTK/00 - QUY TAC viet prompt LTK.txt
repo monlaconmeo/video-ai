@@ -30,8 +30,8 @@ Mọi prompt mới trong thư mục này phải theo đủ các quy tắc dướ
 =====================================================================
 3. NỘI DUNG
 =====================================================================
-3.1  Bối cảnh: một địa điểm cụ thể ở Mỹ, ghi rõ tiểu bang (Arizona, Kansas, Montana…).
-3.2  Không trùng bối cảnh với loạt "Kiên AI" (số 22–41) và với các prompt đã có trong thư mục này.
+3.1  Bối cảnh: một địa điểm ở Mỹ. Có thể ghi tên tiểu bang hoặc không.
+3.2  Bối cảnh ĐƯỢC PHÉP trùng nhau (trùng với loạt "Kiên AI", với "prompt K bé" hay giữa các prompt trong thư mục này đều được).
 3.3  Sinh vật: chọn MỘT trong 5 loại:
        - Người ngoài hành tinh
        - Quái vật truyền thuyết: chỉ mô tả ngoại hình, KHÔNG ghi tên (không viết "Mothman", "Wendigo"…)
@@ -99,7 +99,7 @@ two creatures, multiple creatures, crowd, close-up, wide angle shot, sharp zoom,
 =====================================================================
 [ ] 9:16, 10 giây, 1 cảnh liền, quay từ rất xa có zoom số tối đa (vỡ hạt, rung phóng to)
 [ ] Có vật nấp cụ thể, mép vật lấp ló trong khung hình
-[ ] Bối cảnh ở Mỹ, có tên tiểu bang, không trùng bối cảnh cũ
+[ ] Bối cảnh ở Mỹ (được phép trùng bối cảnh cũ)
 [ ] Chỉ 1 sinh vật, có lính hoặc nhà khoa học đi cùng
 [ ] Quay ra nhìn nhưng KHÔNG nhìn thẳng camera, đèn KHÔNG chiếu trúng ống kính
 [ ] Người quay nín thở, sợ bị phát hiện, rồi quay đi
