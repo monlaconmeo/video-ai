@@ -13,18 +13,18 @@ Mọi prompt mới trong thư mục này phải theo đủ các quy tắc dướ
 2. PHONG CÁCH QUAY (FOUND FOOTAGE)
 =====================================================================
 2.1  Quay lén bằng điện thoại cũ. Người quay luôn nấp sau một vật cụ thể (thùng rác, đống cỏ, lan can, rễ cây, bồn nước, xe…), và mép vật đó lấp ló mờ ở một cạnh khung hình.
-2.2  Chất lượng CỰC KÉM: 240p, rất mờ và mất nét khắp khung hình (không chỗ nào nét), ống kính bẩn làm nhoè ánh sáng, nhiễu hạt, vỡ khối to như video bị nén đi nén lại nhiều lần, màu nhạt. Phải trông như video rò rỉ thật, không giống phim.
-       - Câu ĐẦU TIÊN của prompt phải có chữ "extremely blurry, very low quality":
-         Bản Meta AI: "Vertical 9:16 extremely blurry, very low quality, shaky phone video, …"
-         Bản công cụ khác: "Vertical, extremely blurry, very low quality phone video, …"
+2.2  Chất lượng KÉM GIỐNG VIDEO MẪU (downreel_video.mp4): 720p kiểu video đăng lại trên mạng xã hội, hơi mềm, hơi mờ sương, nén nhẹ làm nhoè chi tiết nhỏ, hạt nhiễu nhẹ, màu nhạt ngả bụi, tương phản thấp, tiền cảnh mờ vì ngoài nét. Vẫn nhìn rõ hình dạng người, xe, sinh vật; KHÔNG vỡ khối, KHÔNG nhoè nát.
+       - Câu ĐẦU TIÊN của prompt phải có chữ "slightly soft, low quality":
+         Bản Meta AI: "Vertical 9:16 slightly soft, low quality, shaky phone video, …"
+         Bản công cụ khác: "Vertical, slightly soft, low quality phone video, …"
        - Câu mẫu (BẮT BUỘC có trong cả bản Meta AI và bản công cụ khác, đặt ngay trước câu zoom ở mục 2.3):
-         "Extremely low quality 240p footage, like a real leaked video re-uploaded and re-compressed many times, not a movie: very blurry and out of focus everywhere, nothing sharp anywhere in the frame, a smudged dirty lens smearing every light, heavy grain and noise, strong pixelation, big blocky compression artifacts, heavy motion blur, dull washed-out colors."
+         "Low quality 720p footage, like a real leaked video re-uploaded to social media, not a movie: slightly soft and hazy, mild compression smearing the fine details, light grain, faded dusty desaturated colors, low contrast, the out-of-focus foreground blurred by the long zoom, the background flattened and a little hazy."
 2.3  Quay TỪ RẤT XA và ZOOM LẠI GẦN bằng zoom số tối đa của điện thoại:
-       - Nhờ zoom, nhân vật và sinh vật trông gần hơn, to hơn trong khung hình, nhưng vẫn mờ, vỡ hạt, không rõ chi tiết hay khuôn mặt.
+       - Nhờ zoom, nhân vật và sinh vật trông gần hơn, to hơn trong khung hình, nhưng hơi mềm, chi tiết nhỏ nhoè, không rõ mặt.
        - Zoom làm mọi cái run tay bị phóng to: hình giật mạnh, trôi khỏi chủ thể rất nhanh, lấy nét chập chờn.
-       - Ảnh nhoè và vỡ khối nặng vì zoom số; viền vật đang nấp chỉ là một mảng mờ lớn ở mép khung.
+       - Zoom như ống kính tele: hậu cảnh bị nén phẳng; viền vật đang nấp ở tiền cảnh mờ nhoè vì ngoài nét.
        - Câu mẫu (BẮT BUỘC có trong cả bản Meta AI và bản công cụ khác):
-         "Filmed from very far away through the phone's maximum digital zoom, the image heavily pixelated and smeared, every small shake of the hands magnified, the zoom making everyone and everything look much closer and bigger in the frame, yet still blurry, grainy and without detail, faces unreadable; nobody actually moves closer, the closeness comes only from the zoom."
+         "Filmed from very far away through the phone's maximum zoom, like a long telephoto lens, the background flattened and compressed, every small shake of the hands magnified, the zoom making everyone and everything look much closer and bigger in the frame, yet slightly soft, small details smeared, faces not clear; nobody actually moves closer, the closeness comes only from the zoom."
        - Không dùng chữ "tiny" cho nhân vật và sinh vật (ngược với zoom). Ngoại lệ: lính / nhà khoa học đứng cạnh bóng đen khổng lồ.
        - Sinh vật vẫn KHÔNG tiến lại gần. Cảm giác gần chỉ đến từ zoom.
 2.4  Máy rung liên tục vì người quay run tay, hồi hộp: máy lệch khỏi chủ thể (xuống đất, sang vật đang nấp, lên trời) rồi lóng ngóng tìm lại, lấy nét chập chờn.
@@ -116,13 +116,13 @@ Vẫn là MỘT cảnh quay liền, các nhãn thời gian chỉ để chia nh�
 =====================================================================
 7. NEGATIVE PROMPT (luôn có các mục sau)
 =====================================================================
-two creatures, multiple creatures, crowd, close-up, wide angle shot, sharp zoom, detailed faces, face filling the frame, creature coming closer, bright colors, cinematic, film look, dramatic lighting, HDR, sharp, in focus, stable, tripod, 4k, clean image, gimbal, slow motion, CGI, 3d render, cartoon, calm voice, narrator, music, text, subtitles, logo, watermark, morphing, looking directly at the camera, eye contact with the camera, staring into the lens, light shining into the lens, high resolution, 1080p, crisp, clear image, sharp details, detailed textures, clean lens, high quality
+two creatures, multiple creatures, crowd, close-up, wide angle shot, sharp zoom, detailed faces, face filling the frame, creature coming closer, bright colors, cinematic, film look, dramatic lighting, HDR, stable, tripod, 4k, clean image, gimbal, slow motion, CGI, 3d render, cartoon, calm voice, narrator, music, text, subtitles, logo, watermark, morphing, looking directly at the camera, eye contact with the camera, staring into the lens, light shining into the lens, 4k, 8k, ultra sharp, crisp, hyper detailed, vivid saturated colors, high contrast, clean studio quality
 (Thêm các mục riêng cho từng loại sinh vật, ví dụ: "real dog, wolf" cho sinh vật bò bốn chân, "Bigfoot" cho bóng đen trong rừng.)
 
 =====================================================================
 8. KIỂM TRA TRƯỚC KHI LƯU
 =====================================================================
-[ ] 9:16, 10 giây, 1 cảnh liền, quay từ rất xa có zoom số tối đa (vỡ hạt, rung phóng to), 240p cực mờ, câu đầu có "extremely blurry, very low quality"
+[ ] 9:16, 10 giây, 1 cảnh liền, quay từ rất xa có zoom tối đa (rung phóng to), chất lượng kém giống video mẫu (720p hơi mềm, màu nhạt), câu đầu có "slightly soft, low quality"
 [ ] Có vật nấp cụ thể, mép vật lấp ló trong khung hình
 [ ] Bối cảnh ở Mỹ (được phép trùng bối cảnh cũ)
 [ ] Chỉ 1 sinh vật; đi cùng: lính, nhà khoa học hoặc không ai (tối đa ~5 người)
