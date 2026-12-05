@@ -18,7 +18,9 @@ Mọi prompt mới trong thư mục này phải theo đủ các quy tắc dướ
        - Nhờ zoom, nhân vật và sinh vật trông gần hơn, to hơn trong khung hình, nhưng vẫn mờ, vỡ hạt, không rõ chi tiết hay khuôn mặt.
        - Zoom làm mọi cái run tay bị phóng to: hình giật mạnh, trôi khỏi chủ thể rất nhanh, lấy nét chập chờn.
        - Ảnh nhoè và vỡ khối nặng vì zoom số; viền vật đang nấp chỉ là một mảng mờ lớn ở mép khung.
-       - Câu mẫu: "Filmed from very far away through the phone's maximum digital zoom, the image heavily pixelated and smeared, every small shake of the hands magnified, everyone far away and blurry, no detail"
+       - Câu mẫu (BẮT BUỘC có trong cả bản Meta AI và bản công cụ khác):
+         "Filmed from very far away through the phone's maximum digital zoom, the image heavily pixelated and smeared, every small shake of the hands magnified, the zoom making everyone and everything look much closer and bigger in the frame, yet still blurry, grainy and without detail, faces unreadable; nobody actually moves closer, the closeness comes only from the zoom."
+       - Không dùng chữ "tiny" cho nhân vật và sinh vật (ngược với zoom). Ngoại lệ: lính / nhà khoa học đứng cạnh bóng đen khổng lồ.
        - Sinh vật vẫn KHÔNG tiến lại gần. Cảm giác gần chỉ đến từ zoom.
 2.4  Máy rung liên tục vì người quay run tay, hồi hộp: máy lệch khỏi chủ thể (xuống đất, sang vật đang nấp, lên trời) rồi lóng ngóng tìm lại, lấy nét chập chờn.
 2.5  Thời điểm: ban đêm, chạng vạng hoặc sương mù. Ánh sáng chỉ đến từ nguồn có thật trong cảnh: đèn pha, đèn đường, đèn xe, đèn pin, ánh trăng.
