@@ -66,6 +66,8 @@ Mọi prompt mới trong thư mục này phải theo đủ các quy tắc dướ
 5.2  Tiếng thở gấp, hoảng loạn sát micro trong suốt video.
 5.3  Lời thì thầm bằng TIẾNG ANH, run rẩy, nói lắp. Câu cuối luôn là: "Did they see me?…" (hoặc "Did it see me?…" nếu chỉ có sinh vật).
 5.4  Không nhạc nền, không người dẫn chuyện.
+5.5  Âm thanh cuối cùng luôn là tiếng "click" nhỏ khi tắt máy, rồi im lặng hoàn toàn:
+       "Finally a soft click as the recording stops, then total silence."
 
 =====================================================================
 6. CẤU TRÚC FILE
