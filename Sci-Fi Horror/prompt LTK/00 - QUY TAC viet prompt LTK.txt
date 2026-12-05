@@ -14,6 +14,8 @@ Mọi prompt mới trong thư mục này phải theo đủ các quy tắc dướ
 =====================================================================
 2.1  Quay lén bằng điện thoại cũ. Người quay luôn nấp sau một vật cụ thể (thùng rác, đống cỏ, lan can, rễ cây, bồn nước, xe…), và mép vật đó lấp ló mờ ở một cạnh khung hình.
 2.2  Chất lượng kém: 360p, mờ, nhiễu hạt, vỡ khối như video đăng lại nhiều lần, màu nhạt. Phải trông như video rò rỉ thật, không giống phim.
+       - Câu mẫu (BẮT BUỘC có trong cả bản Meta AI và bản công cụ khác, đặt ngay trước câu zoom ở mục 2.3):
+         "Very low quality 360p footage, like a real leaked video re-uploaded many times, not a movie: blurry, heavy grain and noise, pixelated, blocky compression artifacts, motion blur, dull washed-out colors."
 2.3  Quay TỪ RẤT XA và ZOOM LẠI GẦN bằng zoom số tối đa của điện thoại:
        - Nhờ zoom, nhân vật và sinh vật trông gần hơn, to hơn trong khung hình, nhưng vẫn mờ, vỡ hạt, không rõ chi tiết hay khuôn mặt.
        - Zoom làm mọi cái run tay bị phóng to: hình giật mạnh, trôi khỏi chủ thể rất nhanh, lấy nét chập chờn.
