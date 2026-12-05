@@ -16,7 +16,7 @@ GIỌNG HOẢNG SỢ (nếu giọng AI nghe như đang diễn):
 - Không lọc tạp âm. Có thể dùng thêm âm thanh trong CapCut, Pixabay hoặc Freesound: "panic breathing", "scared whisper", "gasp", "door knock", "static".
 
 HẬU KỲ CAPCUT:
-- Độ nét −20 đến −30, thêm nhẹ hiệu ứng "Camera Shake" và một chút nhiễu hạt (noise), xuất 480p hoặc 720p.
+- Nếu video AI vẫn quá nét: Độ nét −40 đến −60, thêm hiệu ứng "Blur" nhẹ (10–20), thêm nhiễu hạt (noise / grain) mạnh, thêm nhẹ "Camera Shake", xuất 360p hoặc 480p (càng thấp càng giống video rò rỉ).
 - Chữ trên màn hình (phía trên): 0s "Footage they never wanted you to see…" hoặc "Video này bị xoá sau 2 tiếng…", 9.5s "Part 2?".
 - Ghi "Video tạo bằng AI" trong caption khi đăng.
 

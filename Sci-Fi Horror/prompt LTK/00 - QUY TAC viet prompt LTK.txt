@@ -13,9 +13,12 @@ Mọi prompt mới trong thư mục này phải theo đủ các quy tắc dướ
 2. PHONG CÁCH QUAY (FOUND FOOTAGE)
 =====================================================================
 2.1  Quay lén bằng điện thoại cũ. Người quay luôn nấp sau một vật cụ thể (thùng rác, đống cỏ, lan can, rễ cây, bồn nước, xe…), và mép vật đó lấp ló mờ ở một cạnh khung hình.
-2.2  Chất lượng kém: 360p, mờ, nhiễu hạt, vỡ khối như video đăng lại nhiều lần, màu nhạt. Phải trông như video rò rỉ thật, không giống phim.
+2.2  Chất lượng CỰC KÉM: 240p, rất mờ và mất nét khắp khung hình (không chỗ nào nét), ống kính bẩn làm nhoè ánh sáng, nhiễu hạt, vỡ khối to như video bị nén đi nén lại nhiều lần, màu nhạt. Phải trông như video rò rỉ thật, không giống phim.
+       - Câu ĐẦU TIÊN của prompt phải có chữ "extremely blurry, very low quality":
+         Bản Meta AI: "Vertical 9:16 extremely blurry, very low quality, shaky phone video, …"
+         Bản công cụ khác: "Vertical, extremely blurry, very low quality phone video, …"
        - Câu mẫu (BẮT BUỘC có trong cả bản Meta AI và bản công cụ khác, đặt ngay trước câu zoom ở mục 2.3):
-         "Very low quality 360p footage, like a real leaked video re-uploaded many times, not a movie: blurry, heavy grain and noise, pixelated, blocky compression artifacts, motion blur, dull washed-out colors."
+         "Extremely low quality 240p footage, like a real leaked video re-uploaded and re-compressed many times, not a movie: very blurry and out of focus everywhere, nothing sharp anywhere in the frame, a smudged dirty lens smearing every light, heavy grain and noise, strong pixelation, big blocky compression artifacts, heavy motion blur, dull washed-out colors."
 2.3  Quay TỪ RẤT XA và ZOOM LẠI GẦN bằng zoom số tối đa của điện thoại:
        - Nhờ zoom, nhân vật và sinh vật trông gần hơn, to hơn trong khung hình, nhưng vẫn mờ, vỡ hạt, không rõ chi tiết hay khuôn mặt.
        - Zoom làm mọi cái run tay bị phóng to: hình giật mạnh, trôi khỏi chủ thể rất nhanh, lấy nét chập chờn.
@@ -113,13 +116,13 @@ Vẫn là MỘT cảnh quay liền, các nhãn thời gian chỉ để chia nh�
 =====================================================================
 7. NEGATIVE PROMPT (luôn có các mục sau)
 =====================================================================
-two creatures, multiple creatures, crowd, close-up, wide angle shot, sharp zoom, detailed faces, face filling the frame, creature coming closer, bright colors, cinematic, film look, dramatic lighting, HDR, sharp, in focus, stable, tripod, 4k, clean image, gimbal, slow motion, CGI, 3d render, cartoon, calm voice, narrator, music, text, subtitles, logo, watermark, morphing, looking directly at the camera, eye contact with the camera, staring into the lens, light shining into the lens
+two creatures, multiple creatures, crowd, close-up, wide angle shot, sharp zoom, detailed faces, face filling the frame, creature coming closer, bright colors, cinematic, film look, dramatic lighting, HDR, sharp, in focus, stable, tripod, 4k, clean image, gimbal, slow motion, CGI, 3d render, cartoon, calm voice, narrator, music, text, subtitles, logo, watermark, morphing, looking directly at the camera, eye contact with the camera, staring into the lens, light shining into the lens, high resolution, 1080p, crisp, clear image, sharp details, detailed textures, clean lens, high quality
 (Thêm các mục riêng cho từng loại sinh vật, ví dụ: "real dog, wolf" cho sinh vật bò bốn chân, "Bigfoot" cho bóng đen trong rừng.)
 
 =====================================================================
 8. KIỂM TRA TRƯỚC KHI LƯU
 =====================================================================
-[ ] 9:16, 10 giây, 1 cảnh liền, quay từ rất xa có zoom số tối đa (vỡ hạt, rung phóng to)
+[ ] 9:16, 10 giây, 1 cảnh liền, quay từ rất xa có zoom số tối đa (vỡ hạt, rung phóng to), 240p cực mờ, câu đầu có "extremely blurry, very low quality"
 [ ] Có vật nấp cụ thể, mép vật lấp ló trong khung hình
 [ ] Bối cảnh ở Mỹ (được phép trùng bối cảnh cũ)
 [ ] Chỉ 1 sinh vật; đi cùng: lính, nhà khoa học hoặc không ai (tối đa ~5 người)
