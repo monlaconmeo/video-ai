@@ -92,7 +92,8 @@ Mọi prompt mới trong thư mục này phải theo đủ các quy tắc dướ
        e. NẾU META AI RA LỖI: 3–4 cách sửa, dòng đầu luôn là cách sửa lỗi nhân vật nhìn thẳng camera
        f. BẢN CHO CÔNG CỤ KHÁC: chia đoạn, chi tiết hơn, giữa hai dòng "copy từ đây" / "copy đến đây"
        g. NEGATIVE PROMPT
-6.3  Prompt viết bằng tiếng Anh. Mô tả, hướng dẫn và mẹo viết bằng tiếng Việt.
+6.3  Phần PROMPT (bản Meta AI, bản công cụ khác, negative prompt) viết 100% TIẾNG ANH, không lẫn một chữ tiếng Việt nào, kể cả lời thì thầm, tên địa danh và âm thanh.
+     Phần hướng dẫn (tiêu đề, dòng tóm tắt, cốt truyện, "Nếu Meta AI ra lỗi") vẫn viết tiếng Việt.
 
 =====================================================================
 7. NEGATIVE PROMPT (luôn có các mục sau)
@@ -112,4 +113,5 @@ two creatures, multiple creatures, crowd, close-up, wide angle shot, sharp zoom,
 [ ] Kết bằng cảnh tắt máy quay: click, hình cắt đen đột ngột, hết video
 [ ] Không có tiếng hét xác nhận bị phát hiện, câu cuối là "Did they see me?…"
 [ ] Đủ 7 phần theo mục 6.2
+[ ] Phần prompt 100% tiếng Anh (không chữ tiếng Việt nào, kể cả lời thì thầm)
 [ ] Đã thêm dòng vào DANH SÁCH trong file "00 - DOC TRUOC"
