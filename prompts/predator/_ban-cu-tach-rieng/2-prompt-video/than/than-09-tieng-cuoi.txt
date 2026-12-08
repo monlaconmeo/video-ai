@@ -1,26 +1,14 @@
-﻿THÂN 09: tieng-cuoi  (13 giây, 3 clip)
-============================================================
-Giọng đọc ở clip B (không bắt buộc, KHÔNG hiện chữ): “He made us laugh when nothing was funny.”
+One 10-second vertical 9:16 video made of 3 shots with clean cuts.
 
-### CLIP A · hồi ức · 5 giây  (file: bodies/tieng-cuoi-a.mp4)
-Cảnh: Người bạn cạo râu bằng mũ sắt, làm trò cho cả nhóm cười.
-
+=== SHOT 1 (0-4s) ===
 [Squad: five young soldiers in their early 20s, sweat-stained olive fatigues, dog tags on chains, 1960s jungle gear. The Young Soldier has light-brown hair; the Friend has dark hair]
-Preserve the Squad exactly. Morning mist at a jungle camp. The Friend, shaving over an upturned helmet, dabs foam on his nose and pulls a ridiculous face; the Young Soldier and the others double over laughing. Medium shot, 35mm, locked static frame. Sound: laughter, water splashing, birds. Ends on the foam-nosed grin. No on-screen text, no subtitles, no captions. 9:16, 5 seconds.
+Preserve the Squad exactly. Morning mist at a jungle camp. The Friend, shaving over an upturned helmet, dabs foam on his nose and pulls a ridiculous face; the Young Soldier and the others double over laughing. Medium shot, 35mm, locked static frame. Sound: laughter, water splashing, birds. Ends on the foam-nosed grin. No on-screen text, no subtitles, no captions. 9:16, 4 seconds.
 
-### CLIP B · hồi ức · 4 giây  (file: bodies/tieng-cuoi-b.mp4)
-Cảnh: Đêm căng thẳng, người bạn chấm bọt lên mũi anh lính trẻ để chọc cười.
-
+=== SHOT 2 (4-7s) ===
 [Squad: five young soldiers in their early 20s, sweat-stained olive fatigues, dog tags on chains, 1960s jungle gear. The Young Soldier has light-brown hair; the Friend has dark hair]
-Preserve the Squad exactly. Night, tense silence in a foxhole, a flare fading in the sky. The Friend gently taps the scared Young Soldier on the nose with one muddy fingertip; the Young Soldier cracks a small smile. Close-up, 85mm, slow push-in. Sound: distant rumble, a stifled laugh. Ends on the small smile. No on-screen text, no subtitles, no captions. 9:16, 4 seconds.
+Preserve the Squad exactly. Night, tense silence in a foxhole, a flare fading in the sky. The Friend gently taps the scared Young Soldier on the nose with one muddy fingertip; the Young Soldier cracks a small smile. Close-up, 85mm, slow push-in. Sound: distant rumble, a stifled laugh. Ends on the small smile. No on-screen text, no subtitles, no captions. 9:16, 3 seconds.
 
-### CLIP C · quay về hiện tại · 4 giây  (file: bodies/tieng-cuoi-c.mp4)
-Cảnh: Ông chạm nhẹ mũi búp bê y như bạn từng làm, bật cười trong nước mắt.
-Ảnh cuối (end frame, nếu công cụ có): khung-noi.png
-
+=== SHOT 3 (7-10s) ===
 [Veteran: elderly man in his 80s, white hair and full white beard, deep wrinkles, age-spotted hands, plain olive-green army field jacket with no lettering]
 [Doll: handmade crochet Predator doll, tan knitted face, glossy orange-red eyes, black yarn dreadlocks with copper beads, not holding any sign]
-Preserve the Veteran, the Doll and the squad photo exactly. Night, the same amber lamp. The Veteran taps the Doll's nose with one fingertip, the way his friend once did, and a small smile breaks through his tears. His hand lowers out of frame and his eyes lift to the squad photo. Slow pull-back, 50mm. Sound: a soft, broken laugh, clock ticking. His shoulders drop as he breathes out. Ends on the connecting shot: medium close-up, the Veteran seated in the armchair, the Doll held against his chest in his left arm, his eyes resting on the squad photo on the desk. No on-screen text, no subtitles, no captions. 9:16, 4 seconds.
-
---- NEGATIVE (dán vào ô negative nếu có) ---
-blurry, distorted hands, extra fingers, melted face, deformed doll, text, letters, captions, subtitles, title card, watermark, logo, jitter
+Preserve the Veteran, the Doll and the squad photo exactly. Night, the same amber lamp. The Veteran taps the Doll's nose with one fingertip, the way his friend once did, and a small smile breaks through his tears. His hand lowers out of frame and his eyes lift to the squad photo. Slow pull-back, 50mm. Sound: a soft, broken laugh, clock ticking. Ends on the connecting shot: medium close-up, the Veteran seated in the armchair, the Doll held against his chest in his left arm, his eyes resting on the squad photo on the desk. No on-screen text, no subtitles, no captions. 9:16, 3 seconds.

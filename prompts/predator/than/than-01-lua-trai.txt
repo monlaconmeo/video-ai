@@ -1,19 +1,15 @@
-﻿THÂN 01: lua-trai
-Lưu clip: predator/bodies/lua-trai-a.mp4, lua-trai-b.mp4, lua-trai-c.mp4
+﻿THÂN 01: Lửa trại cười vui, rồi bàn tay đặt lên vai trong mưa
+Lưu clip: predator/bodies/lua-trai.mp4
 Giọng đọc (không bắt buộc): He told me… you can feel scared, and still be brave.
+Đính kèm: 3-  ảnh tham chiếu/thân/1.1.png
 ============================================================
 
-[A] Tiểu đội cười quanh lửa trại
-Đính kèm: anh-goc/tieu-doi.png
+Animate my photo into a 10-second vertical 9:16 video. The photo is the first frame. Use exactly the same soldiers.
 
-Create a realistic video that looks like an old 1960s film, vertical 9:16. Use the same young soldiers as in my photo. Night in the jungle. Five young soldiers sit close together around a small campfire. The dark-haired one raises an old canteen and everyone laughs. He puts his arm around his friend with light-brown hair. The camera slowly moves closer. Natural, slow movement. Nobody speaks. No text on screen.
+0-4s: Night in the jungle. Five young soldiers sit close around a small campfire. The friend raises an old canteen, everyone laughs, and he puts his arm around the young soldier.
+4-8s: Cut to another night, heavy rain. The young soldier sits against a tree, scared and breathing fast. The friend kneels beside him and puts a hand on his shoulder. He calms down.
+8-10s: Close-up of the friend. He looks at the young soldier with a calm, warm smile. The whole picture slowly fades to soft warm white.
 
-[B] Dưới mưa, người bạn đặt tay lên vai anh lính trẻ
-Đính kèm: anh-goc/tieu-doi.png
+Keep these the same from start to finish. The friend: a young soldier, about 20, short curly black hair, warm smile. The young soldier: about 20, short light-brown hair, freckles. All soldiers wear plain olive-green 1960s jungle uniforms with no name tags and no patches. No weapons, no fighting, no blood.
 
-Create a realistic video that looks like an old 1960s film, vertical 9:16. Use the same young soldiers as in my photo. Night in the jungle, heavy rain. The young soldier with light-brown hair sits against a tree, scared and breathing fast. His dark-haired friend kneels beside him and puts a hand on his shoulder. He slowly calms down. The camera slowly moves closer. Natural, slow movement. Nobody speaks. No text on screen.
-
-[C] Ông đặt tay lên vai mình, nơi bạn từng đặt tay
-Đính kèm: anh-goc/khung-noi.png
-
-Create a realistic cinematic video, vertical 9:16. Use the same old man, crochet doll and room as in my photo. Night, one warm lamp. The old man sits with his eyes closed, his right hand resting on his own shoulder, as if remembering a friend's hand there. He lowers his hand and opens his eyes. At the end he sits in his armchair, holding the doll to his chest and looking at the framed photo of his old squad. The doll is a toy and never moves by itself. Slow, quiet and emotional. Nobody speaks. No text on screen.
+Looks like real faded 1960s color film with soft grain. Natural, slow movement. Full-frame vertical 9:16, no borders. Nobody speaks. No music. No text or letters anywhere.

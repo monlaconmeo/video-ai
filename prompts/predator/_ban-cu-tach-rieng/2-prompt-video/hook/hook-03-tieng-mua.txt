@@ -1,13 +1,3 @@
-﻿HOOK 03: tieng-mua  (6 giây, 1 clip, file: hooks/tieng-mua.mp4)
-============================================================
-Gợi ý caption bài đăng (KHÔNG hiện trong video): Every time it rains, he's back there.
-
-Cảnh: Sấm nổ, ông giật mình chộp lấy búp bê, mắt tìm về tấm ảnh.
-Ảnh cuối (end frame, nếu công cụ có): khung-noi.png
-
 [Veteran: elderly man in his 80s, white hair and full white beard, deep wrinkles, age-spotted hands, plain olive-green army field jacket with no lettering]
 [Doll: handmade crochet Predator doll, tan knitted face, glossy orange-red eyes, black yarn dreadlocks with copper beads, not holding any sign]
-Preserve the Veteran, the Doll and the squad photo exactly. Night, rain running down the dark window. A thunderclap: the Veteran flinches, his hand finds the Doll on the armrest and pulls it hard against his chest. His breath slows; his eyes settle on the squad photo. Locked static frame, 50mm. Sound: rain, one thunderclap, a sharp inhale, then only soft rain fading. Ends on the connecting shot: medium close-up, the Veteran seated in the armchair, the Doll held against his chest in his left arm, his eyes resting on the squad photo on the desk. No on-screen text, no subtitles, no captions. 9:16, 6 seconds.
-
---- NEGATIVE (dán vào ô negative nếu có) ---
-blurry, distorted hands, extra fingers, melted face, deformed doll, text, letters, captions, subtitles, title card, watermark, logo, jitter
+Preserve the Veteran, the Doll and the squad photo exactly. Night, rain running down the dark window. A thunderclap: the Veteran flinches, his hand finds the Doll on the armrest and pulls it hard against his chest. His breath slows; his eyes settle on the squad photo. Locked static frame, 50mm. Sound: rain, one thunderclap, a sharp inhale, then only soft rain fading. Ends on the connecting shot: medium close-up, the Veteran seated in the armchair, the Doll held against his chest in his left arm, his eyes resting on the squad photo on the desk. The action is finished by second 4; the last second holds the connecting shot. No on-screen text, no subtitles, no captions. 9:16, 5 seconds.

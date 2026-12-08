@@ -1,19 +1,15 @@
-﻿THÂN 10: chup-anh
-Lưu clip: predator/bodies/chup-anh-a.mp4, chup-anh-b.mp4, chup-anh-c.mp4
+﻿THÂN 10: Cả nhóm xô đẩy nhau ngồi chụp ảnh
+Lưu clip: predator/bodies/chup-anh.mp4
 Giọng đọc (không bắt buộc): This was the last time we were all together.
+Đính kèm: 3-  ảnh tham chiếu/thân/2.1.png
 ============================================================
 
-[A] Tiểu đội xô đẩy nhau ngồi thành hàng chụp ảnh
-Đính kèm: anh-goc/tieu-doi.png
+Create a new 10-second vertical 9:16 video. Use my photo only for the faces and uniforms of the soldiers. Do not start from the photo. Start directly with the scene below.
 
-Create a realistic video that looks like an old 1960s film, vertical 9:16. Use the same young soldiers as in my photo. A sunny day at a jungle camp with a wall of sandbags. Four young soldiers push each other and laugh while sitting down in a row for a group photo. The camera stays still, facing them. Natural, slow movement. Nobody speaks. No text on screen.
+0-4s: A sunny day at a jungle camp with a wall of sandbags. Four young soldiers push each other and laugh while sitting down in a row for a group photo.
+4-8s: They sit shoulder to shoulder, the friend's arm around the young soldier, and smile proudly straight ahead. A white camera flash.
+8-10s: Close-up of the friend. He looks at the young soldier with a calm, warm smile. The whole picture slowly fades to soft warm white.
 
-[B] Máy ảnh chớp, hình thành ảnh đen trắng
-Đính kèm: anh-goc/tieu-doi.png
+Keep these the same from start to finish. The friend: a young soldier, about 20, short curly black hair, warm smile. The young soldier: about 20, short light-brown hair, freckles. All soldiers wear plain olive-green 1960s jungle uniforms with no name tags and no patches. No weapons, no fighting, no blood.
 
-Create a realistic video that looks like an old 1960s film, vertical 9:16. Use the same young soldiers as in my photo. A sunny day at a jungle camp. Four young soldiers sit side by side in a row, smiling at the camera. A white flash, and the picture freezes into an old black-and-white photograph. The camera stays still. Natural, slow movement. Nobody speaks. No text on screen.
-
-[C] Ngón tay ông chạm vào tấm ảnh đó
-Đính kèm: anh-goc/khung-noi.png
-
-Create a realistic cinematic video, vertical 9:16. Use the same old man, crochet doll and room as in my photo. Night, one warm lamp. Close-up of an old framed black-and-white photo of four young soldiers. The old man's finger gently touches one face, then moves away. The camera slowly pulls back to show him. At the end he sits in his armchair, holding the doll to his chest and looking at the framed photo of his old squad. The doll is a toy and never moves by itself. Slow, quiet and emotional. Nobody speaks. No text on screen.
+Looks like real faded 1960s color film with soft grain. Natural, slow movement. Full-frame vertical 9:16, no borders. Nobody speaks. No music. No text or letters anywhere.

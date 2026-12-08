@@ -1,20 +1,41 @@
-﻿CÁCH LÀM VỚI META AI
+﻿CÁCH GHÉP: 1 HOOK bất kỳ + 1 THÂN bất kỳ + 1 KẾT bất kỳ
 ============================================================
 
-ẢNH ĐÍNH KÈM (đã có đủ, không phải tạo thêm)
-- 3-  ảnh tham chiếu/1.png đến 6.png: khung đầu của hook 1 đến 6.
-- anh-goc/khung-noi.png: ông + búp bê + căn phòng. Dùng cho hook 7-10, clip C và mọi đoạn kết.
-- anh-goc/tieu-doi.png: các anh lính. Dùng cho clip A và B.
+Có 10 hook, 10 thân, 10 kết. Mỗi file = 1 prompt = 1 clip.
+Ghép 3 clip = 1 video 20 giây.
 
-BƯỚC 1: tạo clip
-Mỗi clip: đính kèm đúng 1 ảnh ghi ở dòng "Đính kèm", dán 1 prompt, ra video.
+THỜI GIAN
+  HOOK   0-5s   (5 giây):  0-3s chuyện gây chú ý, 3-5s ôm búp bê nhắm mắt
+  THÂN   5-15s  (10 giây): 0-4s kỷ niệm vui, 4-8s hai người bạn, 8-10s người bạn cười, sáng trắng dần
+  KẾT    15-20s (5 giây):  0-1s mở mắt, 1-4s hành động kết, 4-5s giữ yên
+  Meta AI ra clip hook, kết dài 10 giây thì LẤY 5 GIÂY ĐẦU, bỏ phần sau. Thân giữ đủ 10 giây.
+ Tổng cộng ghép được 10 x 10 x 10 = 1000 video.
 
-BƯỚC 2: ghép
-1 HOOK bất kỳ + 1 THÂN bất kỳ (đủ A, B, C) + 1 KẾT bất kỳ.
-Hook và clip C luôn ở cùng căn phòng, cùng đêm đó, ông ôm búp bê nhớ về tiểu đội. Nhờ vậy ghép kiểu nào cũng thành chuyện.
+VÌ SAO GHÉP KIỂU NÀO CŨNG KHỚP
+  HOOK: có chuyện làm ông nhớ đồng đội  -> luôn kết thúc: ông ôm búp bê, NHẮM MẮT
+  THÂN: ký ức thời trẻ, không có ông già -> luôn kết thúc: người bạn mỉm cười, hình SÁNG TRẮNG dần
+  KẾT:  luôn bắt đầu: ông ôm búp bê, MỞ MẮT ra -> rồi tìm được bình yên
+
+TẠO CLIP
+  1. Đính kèm đúng 1 ảnh ghi ở dòng "Đính kèm".
+  2. Dán phần tiếng Anh bên dưới dòng kẻ. Chọn khung dọc 9:16.
+  3. Không đính kèm ảnh sản phẩm có tấm bảng chữ, vì clip sẽ dính bảng chữ.
+
+KIỂM TRA TRƯỚC KHI GHÉP (sai 1 ý thì tạo lại)
+  - Ông: tóc trắng dày, râu trắng ngắn, áo lính xanh rêu, không đeo kính.
+  - Búp bê: tay không, không cầm bảng.
+  - Khung dọc, không có chữ.
+  - Đầu clip và cuối clip đúng như phần "vì sao ghép kiểu nào cũng khớp".
+
+GHÉP
+  - Cắt thẳng giữa các clip, không chuyển mờ chồng lên nhau, để đủ 20 giây.
+  - Hook: nếu đến giây thứ 5 ông chưa nhắm mắt thì cắt bớt ở giữa, giữ lại đoạn nhắm mắt.
+  - Dùng 1 bài nhạc chạy suốt video.
 
 NẾU BỊ LỖI
-- Meta AI ra ảnh thay vì video: bấm Animate trên ảnh đó, dán lại đúng prompt đó.
-- Clip cứ bắt đầu y hệt ảnh đính kèm, không sang cảnh mới: gõ "Create an image of the first moment of this scene" kèm prompt, rồi bấm Animate.
-- Búp bê bị vẽ khác: đính kèm thêm bup-be.jpg, thêm câu "The doll must look exactly like my photo."
-- Có chữ lạ trong hình: bỏ clip đó, tạo lại.
+  - Ông ra mặt khác, áo khác: ảnh chưa được đính kèm hoặc chưa được dùng làm khung đầu. Mở ảnh đó, bấm Animate rồi dán lại prompt.
+  - Thân 03 đến 10 cứ bắt đầu y hệt ảnh đính kèm: gõ "Create an image of the first moment of this scene" kèm ảnh và prompt, rồi bấm Animate trên ảnh mới.
+
+VIẾT THÊM ĐOẠN MỚI
+  - Giữ nguyên đoạn 3-5s của hook, 8-10s của thân, 0-1s của kết.
+  - Kỷ vật (thư, kèn, vòng dây...) chỉ nằm trong thân, kết không nhắc lại.

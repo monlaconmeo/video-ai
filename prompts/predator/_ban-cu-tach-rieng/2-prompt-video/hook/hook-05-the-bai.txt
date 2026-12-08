@@ -1,13 +1,3 @@
-﻿HOOK 05: the-bai  (6 giây, 1 clip, file: hooks/the-bai.mp4)
-============================================================
-Gợi ý caption bài đăng (KHÔNG hiện trong video): He still carries them.
-
-Cảnh: Ông siết thẻ bài cũ trong tay, buông xuống cạnh tấm ảnh.
-Ảnh cuối (end frame, nếu công cụ có): khung-noi.png
-
 [Veteran: elderly man in his 80s, white hair and full white beard, deep wrinkles, age-spotted hands, plain olive-green army field jacket with no lettering]
 [Doll: handmade crochet Predator doll, tan knitted face, glossy orange-red eyes, black yarn dreadlocks with copper beads, not holding any sign]
-Preserve the Veteran, the Doll and the squad photo exactly. Night, one amber lamp. The Veteran closes his right fist around a pair of old, worn-smooth dog tags and holds it tight, then gently lays the tags down beside the squad photo. Slow pull-back from his hand to him, 50mm. Sound: the thin clink of metal, a long breath. Ends on the connecting shot: medium close-up, the Veteran seated in the armchair, the Doll held against his chest in his left arm, his eyes resting on the squad photo on the desk. No on-screen text, no subtitles, no captions. 9:16, 6 seconds.
-
---- NEGATIVE (dán vào ô negative nếu có) ---
-blurry, distorted hands, extra fingers, melted face, deformed doll, text, letters, captions, subtitles, title card, watermark, logo, jitter
+Preserve the Veteran, the Doll and the squad photo exactly. Night, one amber lamp. The Veteran closes his right fist around a pair of old, worn-smooth dog tags and holds it tight, then gently lays the tags down beside the squad photo. Slow pull-back from his hand to him, 50mm. Sound: the thin clink of metal, a long breath. Ends on the connecting shot: medium close-up, the Veteran seated in the armchair, the Doll held against his chest in his left arm, his eyes resting on the squad photo on the desk. The action is finished by second 4; the last second holds the connecting shot. No on-screen text, no subtitles, no captions. 9:16, 5 seconds.

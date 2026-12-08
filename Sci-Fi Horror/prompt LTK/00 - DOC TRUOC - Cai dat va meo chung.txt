@@ -16,116 +16,20 @@ GIỌNG HOẢNG SỢ (nếu giọng AI nghe như đang diễn):
 - Không lọc tạp âm. Có thể dùng thêm âm thanh trong CapCut, Pixabay hoặc Freesound: "panic breathing", "scared whisper", "gasp", "door knock", "static".
 
 HẬU KỲ CAPCUT:
-- Muốn giống video mẫu (downreel): Độ nét −15 đến −25, giảm bão hoà màu −15, giảm tương phản nhẹ, thêm chút nhiễu hạt, xuất 720p. Đừng làm mờ quá tay, hình vẫn phải nhìn rõ sinh vật.
+- NHIỄU KIỂU PHIM TÀI LIỆU: kéo video vào "LAM MO VIDEO - keo tha vao day.bat" (thư mục Sci-Fi Horror), chọn mức 1. Không cần chỉnh nét trong CapCut nữa.
 - Chữ trên màn hình (phía trên): 0s "Footage they never wanted you to see…" hoặc "Video này bị xoá sau 2 tiếng…", 9.5s "Part 2?".
 - Ghi "Video tạo bằng AI" trong caption khi đăng.
 
 CÔNG THỨC CHUNG (bối cảnh Mỹ):
-Quay lén từ xa → sinh vật đi cùng lính / nhà khoa học → họ quay ra nhìn về phía chỗ nấp, nhưng KHÔNG nhìn thẳng vào camera (ánh nhìn, đèn pin, laser chỉ lướt sát bên cạnh) → người quay nín thở, sợ bị phát hiện, hoảng hốt quay đi.
-Người xem không biết chắc người quay đã bị phát hiện hay chưa, vì vậy càng hồi hộp.
-Giọng thì thầm bằng tiếng Anh cho hợp bối cảnh, kết bằng câu "Did they see me?…".
+Khu vực 51 → quay lén từ rất xa, trong góc khuất → sự việc lớn xảy ra ngay giây 1–2,5 kèm tiếng dội lớn → người quay thốt lên 2 câu ngắn → sinh vật khuất dần, KHÔNG ai nhìn về phía máy → lùi vào bóng tối, tắt máy. Thời tiết và hướng đi đổi theo từng video.
+Người xem không biết sinh vật là gì và bị đưa đi đâu, vì vậy càng tò mò.
+Giọng người quay bằng tiếng Anh, hạ thấp, kinh ngạc: "Oh my God… look!" rồi một câu nói đúng điều đang thấy.
 
-DANH SÁCH (100 prompt; tên bối cảnh 11–100 lấy theo tên file):
-01. Người ngoài hành tinh: trạm dừng xe tải Route 66, Arizona. Đèn pin của lính lướt sát thùng rác, cả nhóm nhìn về phía đó.
-02. Người ngoài hành tinh: cửa sau bệnh viện, Ohio. Sinh vật trên băng ca ngồi dậy, mọi người ngước nhìn lên bãi đỗ xe.
-03. Quái vật truyền thuyết: sinh vật có cánh, mắt đỏ trên cầu sắt, West Virginia. Đôi mắt đỏ dò tìm dọc bờ sông, nó dang cánh.
-04. Quái vật truyền thuyết: sinh vật đầu sọ hươu trong rừng tuyết, Montana. Nó ngửi thấy, ngẩng lên nhìn dò hàng cây có chòi săn.
-05. Đĩa bay: trên nhà kho trang trại, Kansas. Luồng sáng lướt sát đống cỏ, lính nhìn về phía đó.
-06. Đĩa bay: chìm dưới đầm lầy, Florida. Cửa mở, có bóng người bên trong, đèn thuyền lính lướt qua rặng đước.
-07. Bò bốn chân: trang trại sa mạc, Utah. Sinh vật giật sào, đánh hơi về phía bồn nước, mọi người nhìn theo.
-08. Bò bốn chân: trung tâm thương mại bỏ hoang, Illinois. Sinh vật ngước nhìn tầng 2, laser đỏ dò trên tường gần chỗ nấp.
-09. Bóng đen khổng lồ: thị trấn mất điện, Oregon. Bóng đen cúi xuống nhìn phố, lính quay về phía hàng xe.
-10. Bóng đen khổng lồ: rừng cây hồng sam, California. Đèn trại tắt dần, bóng đen quay nhìn lên sườn đồi, nhà khoa học chỉ tay lên đó.
-11. Nguoi ngoai hanh tinh: Rap chieu phim ngoai troi bo hoang Nevada.
-12. Nguoi ngoai hanh tinh: Mo dau North Dakota.
-13. Nguoi ngoai hanh tinh: Tiem rua xe dem Texas.
-14. Nguoi ngoai hanh tinh: Nghia trang New Orleans.
-15. Nguoi ngoai hanh tinh: Tram cap treo khu truot tuyet Colorado.
-16. Nguoi ngoai hanh tinh: Vuon nho California.
-17. Nguoi ngoai hanh tinh: Cho ca cang Maine.
-18. Nguoi ngoai hanh tinh: Nha nghi ven duong Nevada.
-19. Nguoi ngoai hanh tinh: Khuon vien dai hoc Massachusetts.
-20. Nguoi ngoai hanh tinh: Bai toa tau hang Nebraska.
-21. Nguoi ngoai hanh tinh: Dai thien van New Mexico.
-22. Nguoi ngoai hanh tinh: Khu vui choi dong cua Pennsylvania.
-23. Nguoi ngoai hanh tinh: San golf dem Georgia.
-24. Nguoi ngoai hanh tinh: Dap thuy dien Washington.
-25. Nguoi ngoai hanh tinh: Bai xe nha tho vung que Alabama.
-26. Nguoi ngoai hanh tinh: San sau tiem bowling Wisconsin.
-27. Nguoi ngoai hanh tinh: Suoi nuoc nong Wyoming.
-28. Nguoi ngoai hanh tinh: Khu dan cu Virginia.
-29. Quai vat truyen thuyet: Quai vat ho Vermont.
-30. Quai vat truyen thuyet: Nguoi dau de Maryland.
-31. Quai vat truyen thuyet: Chim khong lo Texas.
-32. Quai vat truyen thuyet: Sinh vat dau ngua New Jersey.
-33. Quai vat truyen thuyet: Nguoi than lan South Carolina.
-34. Quai vat truyen thuyet: Nguoi ech Ohio.
-35. Quai vat truyen thuyet: Sinh vat trong hang Kentucky.
-36. Quai vat truyen thuyet: Sinh vat chan dai California.
-37. Quai vat truyen thuyet: Nguoi dau cho Michigan.
-38. Quai vat truyen thuyet: Hinh nguoi doi mu trum Kentucky.
-39. Quai vat truyen thuyet: Yeu tinh tai to trang trai Kentucky.
-40. Quai vat truyen thuyet: Nguoi mat cu Arkansas.
-41. Quai vat truyen thuyet: Bo sat co canh Maryland.
-42. Quai vat truyen thuyet: Quai vat song Georgia.
-43. Quai vat truyen thuyet: Meo dung hai chan Tennessee.
-44. Quai vat truyen thuyet: Nguoi lun xam Massachusetts.
-45. Quai vat truyen thuyet: Sinh vat gai lung Texas.
-46. Quai vat truyen thuyet: Thu sung den Ozark Missouri.
-47. Dia bay: Mep vuc Grand Canyon Arizona.
-48. Dia bay: Xa lo sa mac Nevada.
-49. Dia bay: Ho bang Minnesota.
-50. Dia bay: Canh dong muoi Utah.
-51. Dia bay: Vach da Big Sur California.
-52. Dia bay: Dau truong rodeo Oklahoma.
-53. Dia bay: Ruong bi ngo New Hampshire.
-54. Dia bay: Nha may loc dau Louisiana.
-55. Dia bay: Rung chay Idaho.
-56. Dia bay: Khu nha di dong Alabama.
-57. Dia bay: Bai phe lieu New Jersey.
-58. Dia bay: Sa lan song Mississippi Missouri.
-59. Dia bay: Deo nui bao tuyet Colorado.
-60. Dia bay: Tram bien ap Indiana.
-61. Dia bay: Doi cat trang New Mexico.
-62. Dia bay: Canh dong dien gio Iowa.
-63. Dia bay: Vung dat xau South Dakota.
-64. Dia bay: Kho say thuoc la North Carolina.
-65. Sinh vat bo bon chan: Benh vien tam than bo hoang Pennsylvania.
-66. Sinh vat bo bon chan: Duong cong ngam New York.
-67. Sinh vat bo bon chan: Mai nha Chicago.
-68. Sinh vat bo bon chan: Canh dong bong Mississippi.
-69. Sinh vat bo bon chan: Hem nui Arizona.
-70. Sinh vat bo bon chan: San sau nha Nevada.
-71. Sinh vat bo bon chan: So thu bo hoang Georgia.
-72. Sinh vat bo bon chan: Nha tho bo hoang Louisiana.
-73. Sinh vat bo bon chan: Dam viet quat Massachusetts.
-74. Sinh vat bo bon chan: Thi tran ma Nevada.
-75. Sinh vat bo bon chan: Vuon tao Washington.
-76. Sinh vat bo bon chan: Khu dan cu ngap lut Texas.
-77. Sinh vat bo bon chan: Duong mon Tennessee.
-78. Sinh vat bo bon chan: Kenh thoat nuoc Los Angeles.
-79. Sinh vat bo bon chan: Chuong bo sua Wisconsin.
-80. Sinh vat bo bon chan: Xa lo tuyet Wyoming.
-81. Sinh vat bo bon chan: Cong vien nuoc bo hoang Arkansas.
-82. Sinh vat bo bon chan: Trang trai cay thong Oregon.
-83. Bong den khong lo: Pho song bac mat dien Nevada.
-84. Bong den khong lo: Ben pha Seattle.
-85. Bong den khong lo: Canh dong lua mi Kansas.
-86. Bong den khong lo: Thung lung Appalachian Virginia.
-87. Bong den khong lo: Ho Superior Michigan.
-88. Bong den khong lo: Thi tran ven song Hudson New York.
-89. Bong den khong lo: Cot da do Arizona.
-90. Bong den khong lo: Bao giong dong bang Oklahoma.
-91. Bong den khong lo: Thi tran dem cuc Alaska.
-92. Bong den khong lo: Nui lua Hawaii.
-93. Bong den khong lo: Trang trai khoai tay Idaho.
-94. Bong den khong lo: Thi tran thep Pennsylvania.
-95. Bong den khong lo: Trang trai dien mat troi Mojave California.
-96. Bong den khong lo: Doi cat Cape Cod Massachusetts.
-97. Bong den khong lo: Mo dau Texas.
-98. Bong den khong lo: Trang trai ngua Kentucky.
-99. Bong den khong lo: Vuon dao Georgia.
-100. Bong den khong lo: Khu pho bo hoang Detroit Michigan.
-101. Nguoi ngoai hanh tinh: Cong dich chuyen can cu sa mac Nevada (hoc tu video mau downreel).
+DANH SÁCH:
+102. Nguoi ngoai hanh tinh: Tram can xe tai trong suong (ban test).
+103. Nguoi ngoai hanh tinh: Pho chinh thi tran so tan (mau theo quy tac moi).
+104. Nguoi ngoai hanh tinh: Nha chua may bay Khu vuc 51 (mo dau loat Khu vuc 51).
+105. Nguoi ngoai hanh tinh: Cua ham long ho kho Khu vuc 51 (am thanh kieu video mau).
+106. Nguoi ngoai hanh tinh: Cuoc tro chuyen Khu vuc 51 (linh, nha khoa hoc di cham va noi chuyen voi sinh vat).
 
 Thư mục "Ban cu - Viet Nam": 5 bản bối cảnh Việt Nam (viết trước, giữ lại để tham khảo).

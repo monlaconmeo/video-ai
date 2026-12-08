@@ -1,0 +1,61 @@
+LEAKED CLASSIFIED FILES — SECRETLY FILMED FROM FAR AWAY: THE EMPTY SCHOOL FIELD (10s, 9:16) — USA: a small town in Texas
+ONE PROMPT = ONE 10-SECOND VIDEO, ONE CONTINUOUS TAKE. Secretly filmed from far away, clearly blurry and shaky, NOT enhanced or sharpened.
+Exactly 4 figures (man in black coat + 2 soldiers + one creature) in a fixed left-to-right order to stop duplicates. Deserted place, panicking person filming. The creature looks into the camera, the man looks too, the person instantly whips the phone away in fear, video ends. Trembling, terrified voice.
+
+################ META AI VERSION (use this one on Meta AI) ################
+Copy and paste:
+
+Vertical 9:16 shaky phone video, one continuous shot, no cuts. EXTREME WIDE SHOT FROM VERY FAR AWAY, a few hundred meters: the four figures are tiny, smaller than a fingernail on the screen, less than one tenth of the frame height, surrounded by lots of empty space. Raw unedited phone footage: do not enhance, do not sharpen, do not stabilize, do not clean up the image. Very low quality 360p amateur footage, clearly blurry, out of focus, grainy, pixelated, heavy motion blur, washed-out colors, looks like a real leaked video, not a movie. It is secretly filmed at night from behind the top row of empty bleachers, looking down at an empty school football field with only one floodlight on. Location: a small town in Texas, United States — an ordinary real American place, American details everywhere. The camera never moves closer and never zooms in; the whole video stays an extreme wide shot. There are exactly four figures in the whole video and nobody else anywhere: one tall man in a long black coat with his back to the camera, two U.S. Army soldiers in dark green uniforms holding rifles, and one single tall thin creature with dull pale gray skin, only a little taller than the man. They stand close together in one short line in the middle of the field under the floodlight, in this exact order from left to right: a soldier, the creature, the man in the black coat, a soldier — all four tiny distant figures, small in the middle of a large empty frame. The rest of the place is completely empty. The person filming is panicking: hands shaking violently and uncontrollably, the whole image trembling and jerking nonstop, the phone keeps drifting the wrong way, onto the metal bench, then sideways to the dark empty seats, then searching back to find the four figures. The creature slowly turns its head and looks directly into the camera, seen from very far away, still a tiny figure, it does not move closer and the camera does not zoom in. Then the man in the black coat and the two soldiers beside it also slowly turn their heads toward the camera, their faces too dark and blurry to see. Instantly, in less than half a second, with no pause, the terrified person whips the phone away extremely fast in a violent smeared whip pan, gasping in fear, down behind the bleachers, the image smears with motion blur, the camera never lingers on them, and the video ends right there. Sound: heavy panicked breathing close to the microphone, a trembling, stuttering, terrified whisper, the voice shaking and breaking, teeth chattering: "O-oh my G-God… oh my God… w-what is that…", then "N-no, no, no — oh God —" and a sharp terrified gasp. Exactly four figures from start to end — one man, two soldiers, one creature — never duplicated, no extra people. Extreme wide shot from far away the entire time, the figures always tiny, never a close shot. Keep the whole video blurry, shaky and low quality from the first to the last second, exactly as described, never sharp or clear.
+
+#############################################################################
+
+IF IT GOES WRONG ON META AI:
+- Still duplicates → step 1: remove the soldiers (change "exactly four figures" to "exactly two figures", delete "two U.S. Army soldiers in dark green uniforms holding rifles, ", "a soldier," and "and the two soldiers"). Step 2 if it still duplicates: keep only the creature alone.
+- Close-up face → change "looks directly into the camera" to "looks toward the camera from far away", or cut that second out in CapCut.
+- Ending still too slow → in CapCut cut right after the creature looks and add a "Whip / Blur" transition.
+- Too sharp → do not use Edit/Remix/Restyle; generate 3–4 versions and keep the blurriest; blur it in CapCut (see SETTINGS).
+
+
+OTHER TOOLS (Veo, Sora, Kling, Hailuo):
+
+===================== PROMPT (copy from here) =====================
+
+Vertical phone video, one continuous take, no cuts. EXTREME WIDE SHOT FROM VERY FAR AWAY, a few hundred meters: the four figures are tiny, smaller than a fingernail on the screen, less than one tenth of the frame height, surrounded by lots of empty space. Raw unedited phone footage: do not enhance, do not sharpen, do not stabilize, do not clean up the image. Filmed in secret at night on an old smartphone, crouching behind the top row of empty metal bleachers, looking down at an empty school football field far below, only one floodlight on, long shadows. Blurry metal railings cross the bottom of the frame. Very low quality, like a 360p video uploaded many times: clearly blurry and out of focus, grainy, pixelated, heavy compression blocks, noise, washed-out colors. Location: a small town in Texas, United States — an ordinary real American place, American details everywhere. The camera never moves closer and never zooms in; the whole video stays an extreme wide shot.
+
+There are exactly four figures in the whole video and nobody else anywhere: one tall man in a long black coat with his back to the camera, two U.S. Army soldiers in dark green uniforms holding rifles, and one single tall thin creature with dull pale gray skin, only a little taller than the man. They stand close together in one short line in the middle of the field under the floodlight, in this exact order from left to right: a soldier, the creature, the man in the black coat, a soldier — all four tiny distant figures, small in the middle of a large empty frame. The rest of the place is completely empty.
+
+The person filming is panicking. Their hands shake violently and uncontrollably, the whole image trembles and jerks nonstop, the phone keeps drifting the wrong way: it slides onto the metal bench, then sideways to the dark empty seats, then jerks back searching and finds the two figures again, the autofocus pumping in and out.
+
+The creature slowly turns its head and looks directly into the camera, seen from very far away, still a tiny figure, it does not move closer and the camera does not zoom in. Then the man in the black coat and the two soldiers beside it also slowly turn their heads toward the camera, their faces too dark and blurry to see. Instantly, in less than half a second, with no pause, the terrified person whips the phone away extremely fast in a violent smeared whip pan, gasping in fear, down behind the bleachers, the image smears with motion blur, the camera never lingers on them, and the video ends right there.
+
+The person filming whispers in a trembling, stuttering, breathless voice, shaking so much the words break apart, teeth chattering, almost crying: "O-oh my G-God… oh my God… w-what is that…" Then, the moment the creature looks at the camera: "N-no, no, no — oh God —" and a sharp gasp.
+
+Sound: heavy fast panicked breathing close to the microphone, the metal bleachers creaking, the floodlight buzzing, crickets, then the sharp gasp and fumbling as the phone whips away.
+
+Exactly four figures from start to end — one man, two soldiers, one creature — never duplicated, no extra people. Extreme wide shot from far away the entire time, the figures always tiny, never a close shot. Keep the whole video blurry, shaky and low quality from the first to the last second, exactly as described, never sharp or clear.
+
+===================== (copy until here) =====================
+
+
+NEGATIVE PROMPT (if the tool has a separate field):
+close shot, medium shot, near the camera, large figures, extra people, background people, crowd, third soldier, more than two soldiers, workers, second man, second creature, two creatures, clones, duplicate figures, twins, enhanced, upscaled, sharpened, stabilized, denoised, clean, clear, sharp, in focus, high detail, high resolution, 4k, HDR, close-up, zoom in, face filling the frame, creature coming closer, lingering shot, bright colors, teal skin, blue skin, glowing eyes, detailed alien skin, calm voice, narrator voice, acting voice, music, cuts, montage, multiple shots, cinematic, film look, dramatic lighting, color grading, tripod, smooth camera, gimbal, slow motion, CGI, 3d render, video game, cartoon, detailed faces, text, subtitles, logo, watermark, morphing, extra limbs, recognizable celebrities
+
+
+=====================================================================
+PANIC VOICE — HOW TO MAKE IT SOUND REAL (CapCut)
+=====================================================================
+AI voices sound like acting. Most realistic: mute the video and record your own voice on your phone.
+- Jog in place for 30 seconds first so the breathing is real, hold the phone close to your mouth, watch the video while recording and react to it.
+  0–3s:   fast breathing only
+  3–6s:   "O-oh my G-God… oh my God… w-what is that…"
+  6–8s:   (breath held) as the creature, the man and the soldiers turn and look
+  8–9s:   "N-no, no, no — oh God —" + sharp gasp — at that same instant whip the phone away fast
+  9–10s:  rustling / thump, silence
+- Make the voice tremble for real: tense your stomach, let your jaw and chin shake, stutter the first letters, let the voice crack and go higher on the last words, breathe in sharply between words.
+- Mumble, stop mid-word, swallow. Imperfect = real. Record 5–6 takes, keep the best. No noise reduction.
+
+SETTINGS + TIPS:
+- 9:16, text-to-video, 10 seconds. Turn OFF any "enhance / upscale / HD / prompt optimizer" option.
+- If the result is still too sharp: CapCut → Adjust → Sharpen −30, "Blur" effect 10–20%, "Camera Shake" effect, a little "Noise/Grain", export 480p.
+- On-screen text (top): 0s "Footage they never wanted you to see…", 9.5s "Part 2?".
+- Add "AI-generated video" to the post caption.

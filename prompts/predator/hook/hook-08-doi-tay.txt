@@ -1,7 +1,14 @@
-﻿HOOK 08: Đôi tay run ôm búp bê, siết lại thì hết run
+﻿HOOK 08: Đôi tay run, ôm chặt búp bê thì hết run
 Lưu clip: predator/hooks/doi-tay.mp4
 Caption bài đăng: These hands held a brother once.
-Đính kèm: anh-goc/khung-noi.png
+Đính kèm: 3-  ảnh tham chiếu/hook/8.png
 ============================================================
 
-Create a realistic cinematic video, vertical 9:16. Use the same old man, crochet doll and room as in my photo. Night, one warm lamp. Extreme close-up of the old man's wrinkled hands trembling as they hold the doll. He holds it tighter and the trembling stops. The camera slowly pulls back to show him. At the end he sits in his armchair, holding the doll to his chest and looking at the framed photo of his old squad. The doll is a toy and never moves by itself. Slow, quiet and emotional. Nobody speaks. No text on screen.
+Animate my photo into a vertical 9:16 video. The photo is the first frame. Use exactly the same man, doll and room. All the action happens in the first 5 seconds. After that nothing new happens and the camera holds still.
+
+0-3s: Close-up. The old man's wrinkled hands tremble badly on the doll. He holds it tighter and the trembling stops.
+3-5s: Cut to him in the armchair, the lamp and the framed photo behind him: he hugs the doll to his chest with both arms, rests his forehead against its head and closes his eyes. He stays like this.
+
+Keep these the same from start to finish. The old man: about 75, thick swept-back white hair, short white beard, no glasses, plain olive-green army field jacket over a dark green T-shirt. The doll: a small crochet toy with a cream and brown striped knitted face, orange-red eyes, black yarn dreadlocks with copper beads, brown crochet armor and a small skull on its belt. Its hands are empty and it never holds a sign. It is a toy and never moves by itself. The room: brown leather armchair, wooden desk, warm table lamp, a green plant, one small candle, and one framed black-and-white photo of young soldiers.
+
+Realistic, slow, quiet and emotional. Full-frame vertical 9:16, no borders. Nobody speaks. No music. No text, letters or signs anywhere.

@@ -1,19 +1,15 @@
-﻿THÂN 08: truc-thang
-Lưu clip: predator/bodies/truc-thang-a.mp4, truc-thang-b.mp4, truc-thang-c.mp4
+﻿THÂN 08: Người bạn nhường anh lính trẻ lên trực thăng trước
+Lưu clip: predator/bodies/truc-thang.mp4
 Giọng đọc (không bắt buộc): He made sure I got on first.
+Đính kèm: 3-  ảnh tham chiếu/thân/2.1.png
 ============================================================
 
-[A] Người bạn đưa mũ rồi đẩy anh lính trẻ lên trực thăng
-Đính kèm: anh-goc/tieu-doi.png
+Create a new 10-second vertical 9:16 video. Use my photo only for the faces and uniforms of the soldiers. Do not start from the photo. Start directly with the scene below.
 
-Create a realistic video that looks like an old 1960s film, vertical 9:16. Use the same young soldiers as in my photo. A jungle clearing, a helicopter on the ground, dust and grass blowing in the wind. The dark-haired soldier gives his bush hat to his friend with light-brown hair and guides him toward the open door. The camera follows behind them. Natural, slow movement. Nobody speaks. No text on screen.
+0-4s: A jungle clearing, a plain green helicopter on the ground, grass blowing in the wind. The friend puts his own bush hat on the young soldier's head and guides him to the open door.
+4-8s: Cut to the view from the open door as the helicopter slowly rises. Below, the friend stands alone in the blowing grass and raises one hand.
+8-10s: Close-up of the friend. He looks at the young soldier with a calm, warm smile. The whole picture slowly fades to soft warm white.
 
-[B] Nhìn từ trực thăng, người bạn giơ tay, nhỏ dần
-Đính kèm: anh-goc/tieu-doi.png
+Keep these the same from start to finish. The friend: a young soldier, about 20, short curly black hair, warm smile. The young soldier: about 20, short light-brown hair, freckles. All soldiers wear plain olive-green 1960s jungle uniforms with no name tags and no patches. No weapons, no fighting, no blood.
 
-Create a realistic video that looks like an old 1960s film, vertical 9:16. Use the same young soldiers as in my photo. View from the open door of a helicopter slowly rising above a jungle clearing. Below, the dark-haired soldier stands alone in the blowing grass. He raises one hand and gets smaller and smaller. Natural, slow movement. Nobody speaks. No text on screen.
-
-[C] Ông vẫn giữ chiếc mũ của bạn
-Đính kèm: anh-goc/khung-noi.png
-
-Create a realistic cinematic video, vertical 9:16. Use the same old man, crochet doll and room as in my photo. Night, one warm lamp. The old man holds an old, faded green bush hat and slowly strokes its brim with his thumb. He lowers it out of view and looks up. At the end he sits in his armchair, holding the doll to his chest and looking at the framed photo of his old squad. The doll is a toy and never moves by itself. Slow, quiet and emotional. Nobody speaks. No text on screen.
+Looks like real faded 1960s color film with soft grain. Natural, slow movement. Full-frame vertical 9:16, no borders. Nobody speaks. No music. No text or letters anywhere.

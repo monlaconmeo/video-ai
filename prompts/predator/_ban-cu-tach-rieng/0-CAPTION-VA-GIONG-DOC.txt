@@ -1,0 +1,37 @@
+﻿Caption bài đăng (hook, kết) và giọng đọc (thân). Không dán vào prompt.
+
+HOOK
+  hook-01-om-bup-be: Some brothers you never stop missing.
+  hook-02-qua-tang: She didn't know what it would bring back.
+  hook-03-tieng-mua: Every time it rains, he's back there.
+  hook-04-tam-anh: Not all of us came home.
+  hook-05-the-bai: He still carries them.
+  hook-06-ghe-trong: One chair always stays empty.
+  hook-07-dem-thuc: Fifty years later, the nights are still long.
+  hook-08-doi-tay: These hands held a brother once.
+  hook-09-dai-radio: One song, and he's back there.
+  hook-10-guong-toi: He sees them every time the lights go out.
+
+THAN
+  than-01-lua-trai: “He told me… you can feel scared, and still be brave.”
+  than-02-la-thu-nha: “He said, keep it till we get home.”
+  than-03-hop-dao: “He always gave me the last bite.”
+  than-04-cong-ban: “He didn't let go. Not once.”
+  than-05-anh-nguoi-yeu: “He was going to marry her that summer.”
+  than-06-ken-harmonica: “He taught me one song. I still play it.”
+  than-07-khac-cay: “We promised to come back for it.”
+  than-08-truc-thang: “He made sure I got on first.”
+  than-09-tieng-cuoi: “He made us laugh when nothing was funny.”
+  than-10-chup-anh: “This was the last time we were all together.”
+
+KET
+  ket-01-sang-mai: Another morning. Still carrying them home.
+  ket-02-tat-den: Goodnight, brothers.
+  ket-03-the-bai: Some heroes never leave. They just stay a little closer.
+  ket-04-ngu-quen: Some nights, he still keeps watch.
+  ket-05-chao: For the ones who didn't come home.
+  ket-06-hien-nha: He doesn't sit alone anymore.
+  ket-07-trao-chau: Now she knows their names.
+  ket-08-khan-len: Rest easy. I've got the watch.
+  ket-09-anh-nen: As long as he remembers, they're still here.
+  ket-10-cua-mo: Come on, brothers. Let's go home.

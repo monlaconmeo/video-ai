@@ -1,7 +1,15 @@
 ﻿KẾT 10: Sáng hôm sau, ông ôm búp bê bước ra nắng
 Lưu clip: predator/endings/cua-mo.mp4
 Caption bài đăng: Come on, brothers. Let's go home.
-Đính kèm: anh-goc/khung-noi.png
+Đính kèm: 3-  ảnh tham chiếu/hook/1.png
 ============================================================
 
-Create a realistic cinematic video, vertical 9:16. Use the same old man, crochet doll and room as in my photo. The next morning, seen from behind inside a dark hallway. The old man stands at his open front door with the doll in his arm. He slowly steps out into bright golden sunlight. The camera stays still. The doll is a toy and never moves by itself. Slow, quiet and emotional. Nobody speaks. No text on screen.
+Animate my photo into a vertical 9:16 video. The photo is the first frame. Use exactly the same man, doll and room. All the action happens in the first 5 seconds. After that nothing new happens and the camera holds still.
+
+0-1s: The old man, hugging the doll in the armchair, opens his wet eyes, as if waking from a memory.
+1-4s: Cut to the next morning, seen from behind at the open front door. The old man, with the doll in his arm, steps out into bright golden sunlight.
+4-5s: He stands in the sunlight with the doll. The camera holds still.
+
+Keep these the same from start to finish. The old man: about 75, thick swept-back white hair, short white beard, no glasses, plain olive-green army field jacket over a dark green T-shirt. The doll: a small crochet toy with a cream and brown striped knitted face, orange-red eyes, black yarn dreadlocks with copper beads, brown crochet armor and a small skull on its belt. Its hands are empty and it never holds a sign. It is a toy and never moves by itself. The room: brown leather armchair, wooden desk, warm table lamp, a green plant, one small candle, and one framed black-and-white photo of young soldiers.
+
+Realistic, slow, quiet and emotional. Full-frame vertical 9:16, no borders. Nobody speaks. No music. No text, letters or signs anywhere.

@@ -1,19 +1,15 @@
-﻿THÂN 02: la-thu-nha
-Lưu clip: predator/bodies/la-thu-nha-a.mp4, la-thu-nha-b.mp4, la-thu-nha-c.mp4
+﻿THÂN 02: Người bạn khoe thư nhà, rồi nhờ giữ hộ lá thư
+Lưu clip: predator/bodies/la-thu-nha.mp4
 Giọng đọc (không bắt buộc): He said, keep it till we get home.
+Đính kèm: 3-  ảnh tham chiếu/thân/2.1.png
 ============================================================
 
-[A] Người bạn khoe lá thư nhà, cả nhóm cười
-Đính kèm: anh-goc/tieu-doi.png
+Animate my photo into a 10-second vertical 9:16 video. The photo is the first frame. Use exactly the same soldiers.
 
-Create a realistic video that looks like an old 1960s film, vertical 9:16. Use the same young soldiers as in my photo. Daytime at a muddy jungle camp. The dark-haired soldier happily waves a letter from home and presses it to his heart. The other soldiers sitting around him laugh. The camera stays still. Natural, slow movement. Nobody speaks. No text on screen.
+0-4s: Daytime at a jungle camp. The friend reads a letter from home and happily presses it to his heart. The soldiers around him laugh. The paper looks blank.
+4-8s: Cut to sunset. The friend tucks the folded letter into the young soldier's shirt pocket and pats the pocket twice.
+8-10s: Close-up of the friend. He looks at the young soldier with a calm, warm smile. The whole picture slowly fades to soft warm white.
 
-[B] Người bạn nhét lá thư vào túi áo anh lính trẻ
-Đính kèm: anh-goc/tieu-doi.png
+Keep these the same from start to finish. The friend: a young soldier, about 20, short curly black hair, warm smile. The young soldier: about 20, short light-brown hair, freckles. All soldiers wear plain olive-green 1960s jungle uniforms with no name tags and no patches. No weapons, no fighting, no blood.
 
-Create a realistic video that looks like an old 1960s film, vertical 9:16. Use the same young soldiers as in my photo. Sunset at a jungle camp. Close-up of two soldiers. The dark-haired one tucks a folded letter into the shirt pocket of his friend with light-brown hair, pats the pocket twice and walks away. His friend puts a hand over the pocket. Natural, slow movement. Nobody speaks. No text on screen.
-
-[C] Ông áp lá thư cũ lên ngực
-Đính kèm: anh-goc/khung-noi.png
-
-Create a realistic cinematic video, vertical 9:16. Use the same old man, crochet doll and room as in my photo. Night, one warm lamp. The old man presses an old, yellowed, folded letter against his chest pocket and pats it twice. He lowers it out of view and looks up. At the end he sits in his armchair, holding the doll to his chest and looking at the framed photo of his old squad. The doll is a toy and never moves by itself. Slow, quiet and emotional. Nobody speaks. No text on screen.
+Looks like real faded 1960s color film with soft grain. Natural, slow movement. Full-frame vertical 9:16, no borders. Nobody speaks. No music. No text or letters anywhere.

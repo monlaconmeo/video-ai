@@ -1,19 +1,15 @@
-﻿THÂN 06: ken-harmonica
-Lưu clip: predator/bodies/ken-harmonica-a.mp4, ken-harmonica-b.mp4, ken-harmonica-c.mp4
-Giọng đọc (không bắt buộc): He taught me one song. I still play it.
+﻿THÂN 06: Người bạn thổi harmonica, rồi trao lại cây kèn
+Lưu clip: predator/bodies/ken-harmonica.mp4
+Giọng đọc (không bắt buộc): He taught me one song. I never forgot it.
+Đính kèm: 3-  ảnh tham chiếu/thân/1.1.png
 ============================================================
 
-[A] Người bạn thổi harmonica cho cả nhóm
-Đính kèm: anh-goc/tieu-doi.png
+Create a new 10-second vertical 9:16 video. Use my photo only for the faces and uniforms of the soldiers. Do not start from the photo. Start directly with the scene below.
 
-Create a realistic video that looks like an old 1960s film, vertical 9:16. Use the same young soldiers as in my photo. Evening at a jungle camp, one hanging lantern. The dark-haired soldier plays a harmonica with his eyes closed. The other young soldiers sit around him and gently sway. The camera slowly moves closer. Sound of a soft harmonica. Natural, slow movement. Nobody speaks. No text on screen.
+0-4s: Evening at a jungle camp, one hanging lantern. The friend plays a soft tune on a harmonica with his eyes closed. The other soldiers around him gently sway.
+4-8s: Cut to early morning mist. The friend places the harmonica in the young soldier's palm and gently closes his fingers over it.
+8-10s: Close-up of the friend. He looks at the young soldier with a calm, warm smile. The whole picture slowly fades to soft warm white.
 
-[B] Người bạn trao harmonica cho anh lính trẻ
-Đính kèm: anh-goc/tieu-doi.png
+Keep these the same from start to finish. The friend: a young soldier, about 20, short curly black hair, warm smile. The young soldier: about 20, short light-brown hair, freckles. All soldiers wear plain olive-green 1960s jungle uniforms with no name tags and no patches. No weapons, no fighting, no blood.
 
-Create a realistic video that looks like an old 1960s film, vertical 9:16. Use the same young soldiers as in my photo. A windy jungle clearing, grass blowing, a helicopter waiting far behind. Close-up of hands. The dark-haired soldier places his harmonica in the palm of his friend with light-brown hair and closes his fingers over it. The camera stays on their hands. Natural, slow movement. Nobody speaks. No text on screen.
-
-[C] Ông thổi vài nốt trên chiếc harmonica cũ
-Đính kèm: anh-goc/khung-noi.png
-
-Create a realistic cinematic video, vertical 9:16. Use the same old man, crochet doll and room as in my photo. Night, one warm lamp. The old man plays a few soft, shaky notes on an old harmonica with his eyes closed. He lowers it out of view and opens his eyes. Sound of a soft harmonica. At the end he sits in his armchair, holding the doll to his chest and looking at the framed photo of his old squad. The doll is a toy and never moves by itself. Slow, quiet and emotional. Nobody speaks. No text on screen.
+Looks like real faded 1960s color film with soft grain. Natural, slow movement. Full-frame vertical 9:16, no borders. Nobody speaks. No music. No text or letters anywhere.
