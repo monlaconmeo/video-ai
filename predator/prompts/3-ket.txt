@@ -1,0 +1,112 @@
+PHẦN 3: KẾT (14–20s): VỀ LẠI HIỆN TẠI, BÚP BÊ LÀ "NGƯỜI BẠN" MỚI
+=====================================================================
+Cách dùng với Meta AI:
+  1. Tải lên ẢNH THẬT của búp bê (ảnh KHÔNG cầm bảng: prompts/predator/anh-goc/bup-be.jpg) + ảnh ông lão ở Phần 1.
+  2. Dán [IMAGE] -> chọn ảnh đẹp nhất -> Animate -> dán [ANIMATE].
+Lưu ý quan trọng:
+  - Video không có chữ: ảnh nào AI tự vẽ thêm chữ hoặc tấm bảng thì bỏ, tạo lại.
+  - Cảnh cận sản phẩm cuối cùng: an toàn nhất là Animate thẳng từ ẢNH THẬT (prompt 10).
+Mô tả nhân vật (giữ nguyên như Phần 1):
+  elderly American war veteran, around 75, white beard, deep wrinkles, age spots,
+  faded olive-green army field jacket with no lettering
+
+
+---------------------------------------------------------------------
+01. Đặt búp bê cạnh ảnh đồng đội (bản gốc)
+---------------------------------------------------------------------
+[IMAGE]
+Vertical 9:16 cinematic photo. The same elderly veteran from the reference image (white beard, faded olive-green army field jacket with no lettering) sits in a worn leather armchair at dusk, a tear on his cheek but a soft peaceful smile. He gently places the handmade crochet doll from the reference image on the side table, seated next to an old black-and-white photo of five young soldiers and metal dog tags, as if the doll is joining his old squad. Warm amber lamp light, shallow depth of field, photorealistic. Keep the doll exactly as in the reference image, not holding any sign. No text, no captions, no subtitles.
+
+[ANIMATE]
+Slow pan from his face down to the side table. He sets the doll beside the photo, adjusts it gently with his fingertips, exhales and smiles. Dust floats in warm light. Slow, heartwarming. The doll stays unchanged. No text, no captions, no subtitles.
+
+
+---------------------------------------------------------------------
+02. Chào kiểu nhà binh
+---------------------------------------------------------------------
+[IMAGE]
+Vertical 9:16 cinematic photo. The elderly veteran (white beard, faded olive-green army field jacket with no lettering) stands up straight in his warm-lit living room, giving a proud military salute toward a shelf where the handmade crochet doll from the reference image sits next to framed photos of his old squad and a folded American flag. His eyes are wet but proud. Warm golden light, emotional, dignified, photorealistic. Keep the doll exactly as in the reference image, not holding any sign. No text, no captions, no subtitles.
+
+[ANIMATE]
+Slow push-in past his shoulder toward the shelf. He holds the salute firmly, then slowly lowers his hand and gives a small nod and smile. Slow, respectful, emotional. The doll stays unchanged. No text, no captions, no subtitles.
+
+
+---------------------------------------------------------------------
+03. Trao búp bê cho cháu nhỏ
+---------------------------------------------------------------------
+[IMAGE]
+Vertical 9:16 cinematic photo. Cozy living room in warm evening light. The elderly veteran (white beard, faded olive-green army field jacket with no lettering) kneels down and gently hands the handmade crochet doll from the reference image to his little grandson, about 6 years old, who looks up at him with wide curious eyes. The old man smiles warmly. Heartwarming, family, emotional, photorealistic. Keep the doll exactly as in the reference image, not holding any sign. No text, no captions, no subtitles.
+
+[ANIMATE]
+Slow push-in. The grandfather places the doll into the boy's small hands, the boy hugs it tightly, the grandfather ruffles his hair and smiles with teary eyes. Slow, warm, heartwarming. The doll stays unchanged. No text, no captions, no subtitles.
+
+
+---------------------------------------------------------------------
+04. Treo thẻ bài lên búp bê
+---------------------------------------------------------------------
+[IMAGE]
+Vertical 9:16 cinematic close-up photo. The elderly veteran's wrinkled hands gently hang a pair of old metal dog tags around the neck of the handmade crochet doll from the reference image, which sits on a wooden table under warm lamp light. In the soft-focus background, his smiling face and an old squad photo. Intimate, symbolic, emotional, photorealistic. Keep the doll exactly as in the reference image, not holding any sign. No text, no captions, no subtitles.
+
+[ANIMATE]
+Slow macro push-in. His fingers carefully place the dog tag chain around the doll, the tags settle and catch the light. Rack focus from the doll to his smiling face. Slow, tender. The doll stays unchanged. No text, no captions, no subtitles.
+
+
+---------------------------------------------------------------------
+05. Ngủ yên bình ôm búp bê
+---------------------------------------------------------------------
+[IMAGE]
+Vertical 9:16 cinematic photo. Night, the elderly veteran (white beard) sleeps peacefully in his armchair under a knitted blanket, the handmade crochet doll from the reference image resting on his chest, held by one relaxed hand. A faint smile on his face. Warm low lamp light, old squad photo on the side table, calm, comforting, photorealistic. Keep the doll exactly as in the reference image, not holding any sign. No text, no captions, no subtitles.
+
+[ANIMATE]
+Very slow push-in. His chest rises and falls gently with calm breathing, the lamp light softly dims. Peaceful, quiet, comforting. The doll stays unchanged. No text, no captions, no subtitles.
+
+
+---------------------------------------------------------------------
+06. Nhìn ra cửa sổ, nắng sớm
+---------------------------------------------------------------------
+[IMAGE]
+Vertical 9:16 cinematic photo. Early morning, soft golden sunlight streams through a window. The elderly veteran (white beard, faded olive-green army field jacket with no lettering) stands by the window holding the handmade crochet doll from the reference image in one arm, looking outside with a calm, hopeful smile, the doll's face toward the camera. Hopeful new day, warm, photorealistic. Keep the doll exactly as in the reference image, not holding any sign. No text, no captions, no subtitles.
+
+[ANIMATE]
+Slow pull-back from the window. Sunlight grows brighter, curtains move gently. He takes a deep breath and smiles. Slow, hopeful, uplifting. The doll stays unchanged. No text, no captions, no subtitles.
+
+
+---------------------------------------------------------------------
+07. Bức tường tưởng niệm
+---------------------------------------------------------------------
+[IMAGE]
+Vertical 9:16 cinematic photo. Overcast afternoon at a dark granite veterans memorial wall of polished stone, its engravings too soft and distant to read. The elderly veteran (white beard, faded olive-green army field jacket with no lettering, plain olive cap) gently places the handmade crochet doll from the reference image at the base of the wall next to a small American flag and flowers, his other hand touching the stone. His reflection appears in the polished stone. Solemn, emotional, photorealistic. Keep the doll exactly as in the reference image, not holding any sign. No text, no captions, no subtitles.
+
+[ANIMATE]
+Slow push-in. His fingertips slide slowly across the stone, then he steps back and nods, a faint smile through tears. A soft breeze moves the small flag. Slow, solemn. The doll stays unchanged. No text, no captions, no subtitles.
+
+
+---------------------------------------------------------------------
+08. Ghế bập bênh trên hiên, hai "người bạn"
+---------------------------------------------------------------------
+[IMAGE]
+Vertical 9:16 cinematic photo. Golden hour on a farmhouse porch. The elderly veteran (white beard, faded olive-green army field jacket with no lettering) sits in a rocking chair, and in the small chair next to him sits the handmade crochet doll from the reference image, like an old friend keeping him company. He looks at the doll and chuckles. Warm sunset light, peaceful, heartwarming, photorealistic. Keep the doll exactly as in the reference image, not holding any sign. No text, no captions, no subtitles.
+
+[ANIMATE]
+Slow push-in. The rocking chair rocks gently, he reaches over and pats the doll's head affectionately, then looks back at the sunset with a content smile. Slow, warm. The doll stays unchanged. No text, no captions, no subtitles.
+
+
+---------------------------------------------------------------------
+09. Ánh nến, búp bê giữa các kỷ vật
+---------------------------------------------------------------------
+[IMAGE]
+Vertical 9:16 cinematic photo. A small memory shelf lit by candles: old black-and-white squad photos, medals, dog tags, a folded American flag, and in the center the handmade crochet doll from the reference image. The elderly veteran's hand lights the last candle in the foreground. Warm flickering light, soft bokeh, emotional, photorealistic. Keep the doll exactly as in the reference image, not holding any sign. No text, no captions, no subtitles.
+
+[ANIMATE]
+Slow push-in toward the doll as the last candle flame catches and grows. Candlelight flickers across the photos and medals. His hand withdraws out of frame. Slow, reverent. The doll stays unchanged. No text, no captions, no subtitles.
+
+
+---------------------------------------------------------------------
+10. Cận sản phẩm từ ẢNH THẬT (an toàn nhất)
+---------------------------------------------------------------------
+[IMAGE]
+Không cần tạo ảnh. Dùng thẳng ảnh thật của sản phẩm (ảnh KHÔNG cầm bảng: prompts/predator/anh-goc/bup-be.jpg),
+bấm Animate và dán prompt bên dưới.
+
+[ANIMATE]
+Very slow cinematic push-in toward the crochet doll's face. Warm candle light flickering softly in the background, gentle bokeh, tiny dust particles floating. The doll stays completely still and unchanged. Calm, cozy, heartwarming ending shot. No text, no captions, no subtitles.

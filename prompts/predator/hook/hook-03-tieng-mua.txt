@@ -1,19 +1,7 @@
-﻿HOOK 03: tieng-mua  (6 giây, 1 clip, file: hooks/tieng-mua.mp4)
+﻿HOOK 03: Sấm nổ, ông giật mình ôm chặt búp bê
+Lưu clip: predator/hooks/tieng-mua.mp4
+Caption bài đăng: Every time it rains, he's back there.
+Đính kèm: 3-  ảnh tham chiếu/3.png
 ============================================================
-Chữ trên video (dán vào config.ts): Every time it rains,\nhe's back there.
 
-Cách dùng: tạo ảnh đầu vào từ ảnh thật của búp bê (Nano Banana / GPT Image), rồi dán phần NHẬN DIỆN + PROMPT vào công cụ image-to-video (Kling, Veo, Runway). Dán NEGATIVE vào ô negative nếu công cụ có.
-
---- NHẬN DIỆN (dán vào đầu mỗi prompt) ---
-[Veteran: elderly man in his 80s, white hair and full white beard, deep wrinkles, age-spotted hands, olive US Army shirt]
-[Doll: handmade crochet Predator doll, tan knitted face, small red stitched eyes, black yarn dreadlocks with copper beads]
-[Squad: young soldiers in their early 20s, sweat-stained olive fatigues, helmets and boonie hats, dog tags on chains, 1960s jungle gear]
-
---- ẢNH ĐẦU VÀO ---
-Cửa sổ ban đêm có mưa, cựu binh ngồi ghế, búp bê trên tay vịn.
-
---- PROMPT ---
-Preserve the Veteran and the Doll exactly. Night. Heavy rain begins to hammer the window behind the Veteran's armchair. A thunderclap: he flinches, his jaw locks and his eyes snap to the dark glass. Without looking, his hand gropes along the armrest, finds the Doll and grips it hard. Medium close-up, 50mm, slow push-in that starts on the thunderclap. Cold blue window light against a warm lamp. Sound: rising rain, thunder, his sharp inhale. Ends on his white-knuckled grip on the Doll. 9:16, 6 seconds.
-
---- NEGATIVE ---
-blurry, distorted hands, extra fingers, melted face, deformed doll, subtitles, watermark, logo, jitter
+Animate this photo. Rain runs down the window. Thunder cracks and a flash of light fills the window. The old man flinches, grabs the crochet doll from the armrest and pulls it tight to his chest. Then he slowly calms down. The camera stays still. Sound of rain and thunder. The doll is a toy and never moves by itself. Slow, quiet and emotional. Nobody speaks. No text on screen.

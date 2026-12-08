@@ -1,19 +1,7 @@
-﻿HOOK 07: dem-thuc  (6 giây, 1 clip, file: hooks/dem-thuc.mp4)
+﻿HOOK 07: Không ngủ được, ông bật đèn
+Lưu clip: predator/hooks/dem-thuc.mp4
+Caption bài đăng: Fifty years later, the nights are still long.
+Đính kèm: anh-goc/khung-noi.png
 ============================================================
-Chữ trên video (dán vào config.ts): Fifty years later,\nthe nights are still long.
 
-Cách dùng: tạo ảnh đầu vào từ ảnh thật của búp bê (Nano Banana / GPT Image), rồi dán phần NHẬN DIỆN + PROMPT vào công cụ image-to-video (Kling, Veo, Runway). Dán NEGATIVE vào ô negative nếu công cụ có.
-
---- NHẬN DIỆN (dán vào đầu mỗi prompt) ---
-[Veteran: elderly man in his 80s, white hair and full white beard, deep wrinkles, age-spotted hands, olive US Army shirt]
-[Doll: handmade crochet Predator doll, tan knitted face, small red stitched eyes, black yarn dreadlocks with copper beads]
-[Squad: young soldiers in their early 20s, sweat-stained olive fatigues, helmets and boonie hats, dog tags on chains, 1960s jungle gear]
-
---- ẢNH ĐẦU VÀO ---
-3 giờ sáng, ông ngồi mép giường, búp bê trong lòng, đồng hồ dạ quang.
-
---- PROMPT ---
-Preserve the Veteran and the Doll exactly. 3 a.m. A dark bedroom, only the green glow of a bedside clock showing 3:12. The Veteran sits on the edge of the bed, the Doll in his lap, staring at the black window. His thumb rubs the Doll's yarn in slow, repeating circles; his eyes never blink. Medium shot from the doorway, 35mm, very slow push-in. Sound: the clock's faint hum, a distant dog barking. Ends on his unblinking stare at the window. 9:16, 6 seconds.
-
---- NEGATIVE ---
-blurry, distorted hands, extra fingers, melted face, deformed doll, subtitles, watermark, logo, jitter
+Create a realistic cinematic video, vertical 9:16. Use the same old man, crochet doll and room as in my photo. Deep night, a dark room with faint blue moonlight. The old man sits awake in his armchair with the doll in his arm. He reaches out and turns on the lamp, and warm light fills the room. The camera stays still. At the end he sits in his armchair, holding the doll to his chest and looking at the framed photo of his old squad. The doll is a toy and never moves by itself. Slow, quiet and emotional. Nobody speaks. No text on screen.

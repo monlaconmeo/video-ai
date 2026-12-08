@@ -1,0 +1,16 @@
+﻿CÁCH GHÉP: 1 HOOK bất kỳ + 1 THÂN bất kỳ + 1 KẾT bất kỳ
+============================================================
+
+Cốt truyện chung: một đêm, ông cựu binh nhớ người bạn cùng tiểu đội, sống lại một kỷ niệm với bạn, rồi tìm được bình yên bên búp bê.
+
+  HOOK = vì sao đêm nay ông nhớ       -> dừng ở KHUNG NỐI
+  THÂN = kỷ niệm nào với người bạn    -> clip C quay về KHUNG NỐI
+  KẾT  = ông tìm được bình yên thế nào (cùng đêm đó hoặc sáng hôm sau)
+
+KHUNG NỐI: ông ngồi ghế bành, tay trái ôm búp bê, mắt nhìn tấm ảnh tiểu đội.
+
+Quy tắc khi viết thêm đoạn mới:
+  1. Hook và clip C luôn ở cùng căn phòng, ban đêm, cùng áo, và dừng ở khung nối.
+  2. Kỷ vật (thư, thìa, harmonica...) chỉ xuất hiện trong phần thân, clip C hạ nó ra khỏi khung hình.
+  3. Kết không nhắc tới kỷ vật nào, chỉ có ông, búp bê, tấm ảnh và thẻ bài.
+  4. Không có chữ trong video.

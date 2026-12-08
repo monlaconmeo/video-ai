@@ -1,31 +1,19 @@
-﻿THÂN 03: hop-dao  (13 giây, 3 clip; câu trích hiện ở clip B, có thể dùng làm giọng đọc)
+﻿THÂN 03: hop-dao
+Lưu clip: predator/bodies/hop-dao-a.mp4, hop-dao-b.mp4, hop-dao-c.mp4
+Giọng đọc (không bắt buộc): He always gave me the last bite.
 ============================================================
-Chữ trên video (dán vào config.ts): “He always gave me\nthe last bite.”
 
-Cách dùng: tạo ảnh đầu vào từ ảnh thật của búp bê (Nano Banana / GPT Image), rồi dán phần NHẬN DIỆN + PROMPT vào công cụ image-to-video (Kling, Veo, Runway). Dán NEGATIVE vào ô negative nếu công cụ có.
+[A] Tiểu đội chuyền nhau một hộp đào
+Đính kèm: anh-goc/tieu-doi.png
 
---- NHẬN DIỆN (dán vào đầu mỗi prompt) ---
-[Veteran: elderly man in his 80s, white hair and full white beard, deep wrinkles, age-spotted hands, olive US Army shirt]
-[Doll: handmade crochet Predator doll, tan knitted face, small red stitched eyes, black yarn dreadlocks with copper beads]
-[Squad: young soldiers in their early 20s, sweat-stained olive fatigues, helmets and boonie hats, dog tags on chains, 1960s jungle gear]
+Create a realistic video that looks like an old 1960s film, vertical 9:16. Use the same young soldiers as in my photo. A rainy afternoon in the jungle. Five young soldiers in wet helmets sit close together in the mud, sharing one can of peaches with one spoon. They pass it along and smile. The camera stays still. Natural, slow movement. Nobody speaks. No text on screen.
 
-### CLIP A · hồi ức · 5 giây  (file: bodies/hop-dao-a.mp4)
-Ảnh đầu vào: Tiểu đội chia nhau một hộp đào bằng một cái thìa trong hố.
+[B] Người bạn nhường miếng đào cuối
+Đính kèm: anh-goc/tieu-doi.png
 
-PROMPT:
-Preserve the Squad exactly. Afternoon in a muddy foxhole, light rain. The Squad passes a single dented can of peaches and one spoon from hand to hand, each taking one bite and grinning with syrup on their chins. Medium close-up, 50mm, locked static frame. Sound: rain on helmets, spoon scraping tin, low laughter. Ends on the can moving to the next pair of hands. 9:16, 5 seconds.
+Create a realistic video that looks like an old 1960s film, vertical 9:16. Use the same young soldiers as in my photo. A rainy afternoon in the jungle. Close-up of two soldiers sitting side by side. The dark-haired one holds out a spoon with the last piece of peach to his friend with light-brown hair and nods. His friend smiles and takes the spoon. Natural, slow movement. Nobody speaks. No text on screen.
 
-### CLIP B · hồi ức · 4 giây  (file: bodies/hop-dao-b.mp4)
-Ảnh đầu vào: Người bạn đưa miếng đào cuối cùng cho anh lính trẻ.
+[C] Ông cầm chiếc thìa cũ
+Đính kèm: anh-goc/khung-noi.png
 
-PROMPT:
-Preserve the Squad exactly. The same foxhole. The last soldier looks into the can, sees one peach slice left, and holds the spoon out to the young soldier beside him with a small nod. The young soldier hesitates, then takes it. Close-up two-shot, 85mm, slow push-in on the spoon between them. Sound: rain, a quiet chuckle. Ends on the spoon passing between their hands. 9:16, 4 seconds.
-
-### CLIP C · quay về hiện tại · 4 giây  (file: bodies/hop-dao-c.mp4)
-Ảnh đầu vào: Hiện tại: ông đặt một hộp đào lên bàn cạnh ảnh và búp bê.
-
-PROMPT:
-Preserve the Veteran, the Doll and the squad photo exactly. Present day, warm lamplight. The Veteran sets an unopened can of peaches on the desk beside the squad photo and the Doll, turns it so the label faces the photo, and lets his hand rest on the lid. Medium close-up, 50mm, locked static frame. Sound: the soft knock of tin on wood, clock ticking. Ends on the can beside the photo. 9:16, 4 seconds.
-
---- NEGATIVE ---
-blurry, distorted hands, extra fingers, melted face, deformed doll, subtitles, watermark, logo, jitter
+Create a realistic cinematic video, vertical 9:16. Use the same old man, crochet doll and room as in my photo. Night, one warm lamp. The old man holds an old dented spoon in the light, looks at it and smiles sadly. He lowers it out of view and looks up. At the end he sits in his armchair, holding the doll to his chest and looking at the framed photo of his old squad. The doll is a toy and never moves by itself. Slow, quiet and emotional. Nobody speaks. No text on screen.

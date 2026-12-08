@@ -1,0 +1,13 @@
+﻿KHUNG NỐI: làm ảnh này TRƯỚC, chỉ làm 1 lần
+============================================================
+Xong thì lưu thành prompts/predator/anh-goc/khung-noi.png
+
+### CÁCH 1 (dễ nhất): sửa từ ảnh có sẵn
+Đính kèm: CHỈ 1 ảnh ong-cuu-binh.png
+
+Edit this photo. Remove the white sign the crochet doll is holding and show its crochet chest armor and hands there instead. Remove the lettering from the man's jacket so the patch is blank. Make the dog tags on the table plain and smooth. Keep everything else exactly the same: the man's face, his pose, the doll's face, the armchair, the lamp, the framed photo and the lighting. Vertical 9:16.
+
+### CÁCH 2 (nếu cách 1 không được): tạo mới
+Đính kèm: ong-cuu-binh.png + bup-be.jpg + tieu-doi.png
+
+Use the attached references: the old man is the man in the attached veteran image (same face, white hair, full white beard, age-spotted hands); the doll is the attached crochet doll, about 10 inches tall, identical in every detail (tan knitted face, glossy orange-red eyes, black yarn dreadlocks with copper beads, crochet armor), not holding any sign; the five men in the framed photo are the men in the attached squad image. Night, a small quiet living room. The old man sits in a worn brown leather armchair, wearing a plain olive-green army field jacket with blank patches and no lettering. He holds the doll against his chest in his left arm, its face visible, and looks at a framed black-and-white photo standing on a wooden desk at the right side of the frame. The photo shows five young soldiers in steel helmets in front of a sandbag wall, three standing and two kneeling. Beside the frame lie a pair of old dog tags worn smooth. An amber desk lamp is the only light; behind the desk is a window with dark curtains, half open on black night. On the desk there is only the lamp, the photo and the dog tags. His expression is quiet and tender. Medium close-up, 50mm. Photorealistic cinematic film still, vertical 9:16, natural skin texture, shallow depth of field, correct hands with five fingers. No readable text, letters or numbers anywhere, no captions, no watermark.

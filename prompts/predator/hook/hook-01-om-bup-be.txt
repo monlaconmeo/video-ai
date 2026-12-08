@@ -1,19 +1,7 @@
-﻿HOOK 01: om-bup-be  (6 giây, 1 clip, file: hooks/om-bup-be.mp4)
+﻿HOOK 01: Ông gục đầu vào búp bê rồi nhìn lên tấm ảnh
+Lưu clip: predator/hooks/om-bup-be.mp4
+Caption bài đăng: Some brothers you never stop missing.
+Đính kèm: 3-  ảnh tham chiếu/1.png
 ============================================================
-Chữ trên video (dán vào config.ts): Some brothers\nyou never stop missing.
 
-Cách dùng: tạo ảnh đầu vào từ ảnh thật của búp bê (Nano Banana / GPT Image), rồi dán phần NHẬN DIỆN + PROMPT vào công cụ image-to-video (Kling, Veo, Runway). Dán NEGATIVE vào ô negative nếu công cụ có.
-
---- NHẬN DIỆN (dán vào đầu mỗi prompt) ---
-[Veteran: elderly man in his 80s, white hair and full white beard, deep wrinkles, age-spotted hands, olive US Army shirt]
-[Doll: handmade crochet Predator doll, tan knitted face, small red stitched eyes, black yarn dreadlocks with copper beads]
-[Squad: young soldiers in their early 20s, sweat-stained olive fatigues, helmets and boonie hats, dog tags on chains, 1960s jungle gear]
-
---- ẢNH ĐẦU VÀO ---
-Cựu binh ngồi ghế da, ôm búp bê sát ngực, đèn bàn vàng, ảnh tiểu đội trên bàn.
-
---- PROMPT ---
-Preserve the Veteran and the Doll exactly. Night, a small room lit only by an amber desk lamp; an old framed squad photo glows on the desk behind him. The Veteran pulls the Doll tight against his chest, closes his eyes and presses his forehead to its knitted head; his shoulders shake once, then go still. Slow push-in toward his face, 50mm, shallow focus. Keep the lower third calm and dark for text. Sound: a clock ticking, one shaky breath. Ends on his closed eyes against the Doll. 9:16, 6 seconds.
-
---- NEGATIVE ---
-blurry, distorted hands, extra fingers, melted face, deformed doll, subtitles, watermark, logo, jitter
+Animate this photo. The old man hugs the crochet doll tighter and takes one shaky breath. He slowly opens his wet eyes and looks toward the framed photo on the desk. The candle flickers. The camera moves in very slowly. The doll is a toy and never moves by itself. Slow, quiet and emotional. Nobody speaks. No text on screen.

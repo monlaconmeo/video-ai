@@ -1,31 +1,19 @@
-﻿THÂN 09: tieng-cuoi  (13 giây, 3 clip; câu trích hiện ở clip B, có thể dùng làm giọng đọc)
+﻿THÂN 09: tieng-cuoi
+Lưu clip: predator/bodies/tieng-cuoi-a.mp4, tieng-cuoi-b.mp4, tieng-cuoi-c.mp4
+Giọng đọc (không bắt buộc): He made us laugh when nothing was funny.
 ============================================================
-Chữ trên video (dán vào config.ts): “He made us laugh\nwhen nothing was funny.”
 
-Cách dùng: tạo ảnh đầu vào từ ảnh thật của búp bê (Nano Banana / GPT Image), rồi dán phần NHẬN DIỆN + PROMPT vào công cụ image-to-video (Kling, Veo, Runway). Dán NEGATIVE vào ô negative nếu công cụ có.
+[A] Người bạn bôi bọt cạo râu lên mũi, cả nhóm cười
+Đính kèm: anh-goc/tieu-doi.png
 
---- NHẬN DIỆN (dán vào đầu mỗi prompt) ---
-[Veteran: elderly man in his 80s, white hair and full white beard, deep wrinkles, age-spotted hands, olive US Army shirt]
-[Doll: handmade crochet Predator doll, tan knitted face, small red stitched eyes, black yarn dreadlocks with copper beads]
-[Squad: young soldiers in their early 20s, sweat-stained olive fatigues, helmets and boonie hats, dog tags on chains, 1960s jungle gear]
+Create a realistic video that looks like an old 1960s film, vertical 9:16. Use the same young soldiers as in my photo. A misty morning at a jungle camp. The dark-haired soldier has shaving foam on his face. He puts a dot of foam on his own nose and makes a silly face. The other young soldiers burst out laughing. The camera stays still. Natural, slow movement. Nobody speaks. No text on screen.
 
-### CLIP A · hồi ức · 5 giây  (file: bodies/tieng-cuoi-a.mp4)
-Ảnh đầu vào: Một lính cạo râu dùng mũ sắt làm chậu, làm trò cho cả nhóm.
+[B] Đêm căng thẳng, người bạn chạm mũi anh lính trẻ
+Đính kèm: anh-goc/tieu-doi.png
 
-PROMPT:
-Preserve the Squad exactly. Morning mist at a jungle camp. A soldier shaves using his upturned helmet as a basin, then sticks shaving foam on his nose and pulls a ridiculous face; the others double over laughing. Medium shot, 35mm, locked static frame. Sound: laughter, water splashing, birds. Ends on the foam-nosed grin. 9:16, 5 seconds.
+Create a realistic video that looks like an old 1960s film, vertical 9:16. Use the same young soldiers as in my photo. A dark night in the jungle, soft moonlight. Two young soldiers sit side by side. The one with light-brown hair looks scared. His dark-haired friend gently taps him on the nose with one finger, and he starts to smile. The camera slowly moves closer. Natural, slow movement. Nobody speaks. No text on screen.
 
-### CLIP B · hồi ức · 4 giây  (file: bodies/tieng-cuoi-b.mp4)
-Ảnh đầu vào: Đêm căng thẳng, anh ta vẽ mặt cười lên áo mũ bạn.
+[C] Ông chạm mũi búp bê, cười trong nước mắt
+Đính kèm: anh-goc/khung-noi.png
 
-PROMPT:
-Preserve the Squad exactly. Night, tense silence in a foxhole, a flare fading in the sky. The same soldier quietly draws a smiley face on his scared friend's helmet cover with a grease pencil; the friend cracks a small smile. Close-up, 85mm, slow push-in on the smile. Sound: distant rumble, a stifled laugh. Ends on the small smile under the helmet. 9:16, 4 seconds.
-
-### CLIP C · quay về hiện tại · 4 giây  (file: bodies/tieng-cuoi-c.mp4)
-Ảnh đầu vào: Hiện tại: ông mỉm cười qua nước mắt, chạm vào mặt búp bê.
-
-PROMPT:
-Preserve the Veteran and the Doll exactly. Present day, warm lamplight. The Veteran looks down at the Doll's fierce knitted face and a small smile breaks through his tears; he taps its nose gently with one finger. Close-up, 85mm, locked static frame. Sound: a soft, broken laugh, clock ticking. Ends on his smile with wet eyes. 9:16, 4 seconds.
-
---- NEGATIVE ---
-blurry, distorted hands, extra fingers, melted face, deformed doll, subtitles, watermark, logo, jitter
+Create a realistic cinematic video, vertical 9:16. Use the same old man, crochet doll and room as in my photo. Night, one warm lamp. The old man looks at the doll in his arm and gently taps its nose with one finger. He smiles through his tears, then looks up. At the end he sits in his armchair, holding the doll to his chest and looking at the framed photo of his old squad. The doll is a toy and never moves by itself. Slow, quiet and emotional. Nobody speaks. No text on screen.

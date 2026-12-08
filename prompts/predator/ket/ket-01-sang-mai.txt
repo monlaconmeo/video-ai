@@ -1,19 +1,7 @@
-﻿KẾT 01: sang-mai  (3 giây, 1 clip, file: endings/sang-mai.mp4)
+﻿KẾT 01: Sáng hôm sau, nắng chiếu lên búp bê cạnh tấm ảnh
+Lưu clip: predator/endings/sang-mai.mp4
+Caption bài đăng: Another morning. Still carrying them home.
+Đính kèm: anh-goc/khung-noi.png
 ============================================================
-Chữ trên video (dán vào config.ts): Another morning.\nStill carrying them home.
 
-Cách dùng: tạo ảnh đầu vào từ ảnh thật của búp bê (Nano Banana / GPT Image), rồi dán phần NHẬN DIỆN + PROMPT vào công cụ image-to-video (Kling, Veo, Runway). Dán NEGATIVE vào ô negative nếu công cụ có.
-
---- NHẬN DIỆN (dán vào đầu mỗi prompt) ---
-[Veteran: elderly man in his 80s, white hair and full white beard, deep wrinkles, age-spotted hands, olive US Army shirt]
-[Doll: handmade crochet Predator doll, tan knitted face, small red stitched eyes, black yarn dreadlocks with copper beads]
-[Squad: young soldiers in their early 20s, sweat-stained olive fatigues, helmets and boonie hats, dog tags on chains, 1960s jungle gear]
-
---- ẢNH ĐẦU VÀO ---
-Buổi sáng: ông kéo rèm, nắng chiếu vào ảnh tiểu đội và búp bê trên bậu cửa sổ.
-
---- PROMPT ---
-Preserve the Veteran, the Doll, the squad photo and the dog tags exactly. Early morning. The Veteran pulls open the curtains; soft golden sunlight spills across the windowsill where the Doll sits beside the squad photo and the dog tags. He rests his hand on the Doll's head for a moment, then lets go. Wide shot from inside the room, 35mm, very slow pull-back as the light fills the room. Keep the lower third calm for text. Sound: curtain rings sliding, birdsong, a quiet exhale. Ends on the Doll and the photo glowing in morning light. 9:16, 3 seconds.
-
---- NEGATIVE ---
-blurry, distorted hands, extra fingers, melted face, deformed doll, subtitles, watermark, logo, jitter
+Create a realistic cinematic video, vertical 9:16. Use the same old man, crochet doll and room as in my photo. The next morning. The doll sits on the desk beside the framed photo of the old squad. The old man opens the curtains and golden sunlight falls on them. The camera slowly moves closer to the doll. The doll is a toy and never moves by itself. Slow, quiet and emotional. Nobody speaks. No text on screen.

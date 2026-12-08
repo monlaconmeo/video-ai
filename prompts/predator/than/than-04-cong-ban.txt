@@ -1,31 +1,19 @@
-﻿THÂN 04: cong-ban  (13 giây, 3 clip; câu trích hiện ở clip B, có thể dùng làm giọng đọc)
+﻿THÂN 04: cong-ban
+Lưu clip: predator/bodies/cong-ban-a.mp4, cong-ban-b.mp4, cong-ban-c.mp4
+Giọng đọc (không bắt buộc): He didn't let go. Not once.
 ============================================================
-Chữ trên video (dán vào config.ts): “I didn't let go.\nNot once.”
 
-Cách dùng: tạo ảnh đầu vào từ ảnh thật của búp bê (Nano Banana / GPT Image), rồi dán phần NHẬN DIỆN + PROMPT vào công cụ image-to-video (Kling, Veo, Runway). Dán NEGATIVE vào ô negative nếu công cụ có.
+[A] Người bạn cõng anh lính trẻ qua suối
+Đính kèm: anh-goc/tieu-doi.png
 
---- NHẬN DIỆN (dán vào đầu mỗi prompt) ---
-[Veteran: elderly man in his 80s, white hair and full white beard, deep wrinkles, age-spotted hands, olive US Army shirt]
-[Doll: handmade crochet Predator doll, tan knitted face, small red stitched eyes, black yarn dreadlocks with copper beads]
-[Squad: young soldiers in their early 20s, sweat-stained olive fatigues, helmets and boonie hats, dog tags on chains, 1960s jungle gear]
+Create a realistic video that looks like an old 1960s film, vertical 9:16. Use the same young soldiers as in my photo. A grey morning in the jungle. The dark-haired soldier carries his tired friend with light-brown hair on his back across a wide brown river. The water is up to his chest. He keeps walking forward. The camera moves slowly beside them. Natural, slow movement. Nobody speaks. No text on screen.
 
-### CLIP A · hồi ức · 5 giây  (file: bodies/cong-ban-a.mp4)
-Ảnh đầu vào: Một lính cõng đồng đội bị thương lội qua suối ngập ngực.
+[B] Hai bàn tay nắm chặt nhau
+Đính kèm: anh-goc/tieu-doi.png
 
-PROMPT:
-Preserve the Squad exactly. Grey morning, a fast brown jungle river. A soldier wades chest-deep against the current, a wounded squadmate on his back; he slips, catches himself, keeps pushing forward. Wide shot from the bank, 35mm, slow tracking alongside them. Sound: rushing water, ragged breathing, distant gunfire. Ends on them reaching the far bank. 9:16, 5 seconds.
+Create a realistic video that looks like an old 1960s film, vertical 9:16. Use the same young soldiers as in my photo. A muddy riverbank in the jungle. Close-up of two wet, muddy hands of two young soldiers. One hand reaches out, and the other takes it and holds it tight. Water drips from their sleeves. The camera stays still. Natural, slow movement. Nobody speaks. No text on screen.
 
-### CLIP B · hồi ức · 4 giây  (file: bodies/cong-ban-b.mp4)
-Ảnh đầu vào: Cận bàn tay người bị thương nắm chặt cổ áo bạn.
+[C] Ông nắm chặt tay búp bê y như vậy
+Đính kèm: anh-goc/khung-noi.png
 
-PROMPT:
-Preserve the Squad exactly. The far riverbank, mud and roots. Extreme close-up of the wounded soldier's bloodied hand gripping his rescuer's collar so tight the knuckles turn white; the rescuer's hand closes over it. Macro, 100mm, locked static frame. Sound: water dripping, heavy breathing, a heartbeat thump. Ends on the two hands locked together. 9:16, 4 seconds.
-
-### CLIP C · quay về hiện tại · 4 giây  (file: bodies/cong-ban-c.mp4)
-Ảnh đầu vào: Hiện tại: tay ông siết chặt búp bê y như vậy.
-
-PROMPT:
-Preserve the Veteran's hands and the Doll exactly. Present day, warm lamplight. The Veteran's age-spotted hand closes around the Doll's arm with the same white-knuckled grip, then slowly softens. Macro close-up, 100mm, locked static frame. Sound: clock ticking, a long exhale. Ends on his loosened hand still holding the Doll. 9:16, 4 seconds.
-
---- NEGATIVE ---
-blurry, distorted hands, extra fingers, melted face, deformed doll, subtitles, watermark, logo, jitter
+Create a realistic cinematic video, vertical 9:16. Use the same old man, crochet doll and room as in my photo. Night, one warm lamp. Close-up of the old man's wrinkled hand holding the doll's small crochet hand very tight, then slowly relaxing. The camera slowly pulls back to show him. At the end he sits in his armchair, holding the doll to his chest and looking at the framed photo of his old squad. The doll is a toy and never moves by itself. Slow, quiet and emotional. Nobody speaks. No text on screen.

@@ -178,7 +178,7 @@ export const PredatorReel: React.FC<PredatorProps> = ({ videoId, clipDurations, 
         </Sequence>
       ))}
 
-      <EndingShade start={ending.start} />
+      {ending.part.captions?.length ? <EndingShade start={ending.start} /> : null}
 
       {video.parts.map((p) => (p.part.captions ?? []).map((c, i) => <FadeText key={`${p.kind}-${i}`} c={c} offset={p.start} />))}
 

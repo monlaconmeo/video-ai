@@ -1,0 +1,111 @@
+PHẦN 2: THÂN (6–14s): HỒI ỨC VỀ ĐỒNG ĐỘI
+=====================================================================
+Cách dùng với Meta AI:
+  - Phần này KHÔNG có búp bê -> có thể tạo thẳng từ chữ (không cần ảnh tham chiếu).
+  - Dán [IMAGE] để tạo ảnh -> Animate -> dán [ANIMATE].
+  - Muốn chàng lính trẻ giống ông lão: tải ảnh ông lão lên và thêm câu
+    "The young soldier is a younger version of the old man in the reference image, around 22 years old."
+Phong cách chung: phim cũ thập niên 70, hạt nhiễu, màu phai -> đúng chất "hồi ức".
+Nếu Meta AI từ chối vì cảnh chiến tranh/súng: bỏ chữ "rifle", giữ "No combat, no explosions".
+Mô tả chàng lính trẻ (giữ nguyên để nhân vật nhất quán):
+  skinny young soldier, early 20s, short light-brown hair, gentle eyes
+
+
+---------------------------------------------------------------------
+01. Quanh đống lửa (bản gốc)
+---------------------------------------------------------------------
+[IMAGE]
+Vertical 9:16 vintage 1970s film photo, warm faded colors, heavy film grain, slight vignette. Five young American soldiers in worn olive-green jungle uniforms and boonie hats sit around a small campfire at night in a dense tropical jungle, laughing, arms around each other's shoulders, sharing a canteen. In the center, a skinny young soldier, early 20s, short light-brown hair, gentle eyes, smiles shyly. Firelight on their faces, brotherhood, photorealistic. No text, no captions, no subtitles.
+
+[ANIMATE]
+Slow camera drift around the campfire. The soldiers laugh and nudge each other, one raises a canteen in a toast, sparks float upward. Dreamy slow motion like a fading memory, film grain flicker. No text, no captions, no subtitles.
+
+
+---------------------------------------------------------------------
+02. Đêm mưa, bàn tay trên vai (bản gốc)
+---------------------------------------------------------------------
+[IMAGE]
+Vertical 9:16 vintage 1970s film photo, desaturated cold blue-green tones, heavy film grain. Night in a tropical jungle during heavy rain. The skinny young soldier (early 20s, short light-brown hair) in a soaked uniform and helmet crouches behind a large tree trunk, scared and breathing hard. An older broad-shouldered fellow soldier kneels beside him and places a firm, reassuring hand on his shoulder with a calm, kind look. Rain streaks, mist, cinematic, photorealistic. No text, no captions, no subtitles.
+
+[ANIMATE]
+Handheld camera with subtle shake, slow push-in. Heavy rain. The young soldier trembles, turns to his comrade; the comrade squeezes his shoulder and nods. The young soldier breathes deeply, his fear softens. Slow motion. No combat, no explosions. No text, no captions, no subtitles.
+
+
+---------------------------------------------------------------------
+03. Chụp ảnh kỷ niệm cả đội
+---------------------------------------------------------------------
+[IMAGE]
+Vertical 9:16 vintage 1970s film photo, warm sun-faded colors, film grain, light leaks. Daytime at a jungle base camp, six young American soldiers in olive-green uniforms pose together for a group photo in front of sandbags and a canvas tent, grinning, some shirtless, one making bunny ears behind another's head. The skinny young soldier with short light-brown hair stands in the middle, laughing. Bright tropical sunlight, joyful, nostalgic, photorealistic. No text, no captions, no subtitles.
+
+[ANIMATE]
+The soldiers jostle and laugh while posing, then freeze into a still pose as a camera flash goes off, the frame briefly flashes white and turns into an old black-and-white photograph. Slow, nostalgic. No text, no captions, no subtitles.
+
+
+---------------------------------------------------------------------
+04. Đọc thư nhà dưới ánh đèn pin
+---------------------------------------------------------------------
+[IMAGE]
+Vertical 9:16 vintage 1970s film photo, dark warm tones, heavy grain. Night inside a small military tent, the skinny young soldier (short light-brown hair) and two comrades huddle together reading a handwritten letter from home under a flashlight. One comrade reads aloud, the others smile softly, one wipes his eye. Intimate, warm, emotional, photorealistic. No text, no captions, no subtitles.
+
+[ANIMATE]
+Slow push-in on their faces lit by the flashlight. The reader smiles as he reads, the others lean in closer and laugh quietly. The flashlight beam flickers slightly. Gentle, slow, nostalgic. No text, no captions, no subtitles.
+
+
+---------------------------------------------------------------------
+05. Chia nhau khẩu phần ăn
+---------------------------------------------------------------------
+[IMAGE]
+Vertical 9:16 vintage 1970s film photo, faded earthy colors, film grain. Midday rest in a jungle clearing, four young American soldiers sit on fallen logs sharing ration cans and a chocolate bar. A comrade breaks his chocolate bar in half and hands one half to the skinny young soldier with short light-brown hair, who smiles gratefully. Dappled sunlight through the trees, warm, brotherhood, photorealistic. No text, no captions, no subtitles.
+
+[ANIMATE]
+Slow handheld camera. The comrade breaks the chocolate bar and hands it over, the young soldier takes it and both laugh. Sunbeams shift through the leaves. Slow, warm, nostalgic. No text, no captions, no subtitles.
+
+
+---------------------------------------------------------------------
+06. Dìu đồng đội bị thương
+---------------------------------------------------------------------
+[IMAGE]
+Vertical 9:16 vintage 1970s film photo, muted green-brown tones, heavy film grain. A misty jungle trail at dawn, the skinny young soldier (short light-brown hair) carries an injured comrade's arm over his shoulder, helping him walk. The injured comrade has a bandaged leg and gives a tired but grateful smile. Other soldiers walk ahead in the fog. No blood, no gore. Determined, loyal, emotional, photorealistic. No text, no captions, no subtitles.
+
+[ANIMATE]
+Slow tracking shot walking beside them. They limp forward together, the injured comrade pats the young soldier's chest in thanks. Fog drifts across the trail. Slow motion. No combat, no explosions. No text, no captions, no subtitles.
+
+
+---------------------------------------------------------------------
+07. Trao thẻ bài cho nhau
+---------------------------------------------------------------------
+[IMAGE]
+Vertical 9:16 vintage 1970s film photo, warm sunset tones, film grain. Two young American soldiers sit on sandbags at dusk. An older comrade presses his metal dog tags into the palm of the skinny young soldier (short light-brown hair) and closes his hand around them, looking at him seriously. Golden backlight, silhouettes of palm trees, intimate, emotional, photorealistic. No text, no captions, no subtitles.
+
+[ANIMATE]
+Slow close-up push-in on their hands as the dog tags are placed and the fingers close around them, then tilt up to the comrade's calm nod. Sunset light flickers. Slow, solemn, emotional. No text, no captions, no subtitles.
+
+
+---------------------------------------------------------------------
+08. Chơi bài trong lều
+---------------------------------------------------------------------
+[IMAGE]
+Vertical 9:16 vintage 1970s film photo, warm lantern light, film grain. Inside a canvas tent at night, five young American soldiers sit on cots playing cards on an upturned ammo crate, a kerosene lantern in the middle. One slams down a winning hand while the others groan and laugh. The skinny young soldier with short light-brown hair laughs the hardest. Cheerful, brotherhood, nostalgic, photorealistic. No text, no captions, no subtitles.
+
+[ANIMATE]
+Slow drift around the card game. A soldier throws down his cards in victory, the others toss their cards and laugh, one ruffles the young soldier's hair. Lantern light flickers. Dreamy slow motion. No text, no captions, no subtitles.
+
+
+---------------------------------------------------------------------
+09. Canh gác lúc bình minh
+---------------------------------------------------------------------
+[IMAGE]
+Vertical 9:16 vintage 1970s film photo, soft pink-orange dawn colors, film grain. The skinny young soldier (short light-brown hair) and an older comrade sit side by side on a hilltop at sunrise, wrapped in a shared poncho, watching the sun rise over misty jungle valleys. The comrade points at the horizon and says something; the young soldier smiles. Peaceful, hopeful, emotional, photorealistic. No text, no captions, no subtitles.
+
+[ANIMATE]
+Slow push-in from behind them toward the sunrise. Mist moves through the valley, sunlight grows brighter. The comrade puts his arm around the young soldier's shoulders. Slow, calm, hopeful. No text, no captions, no subtitles.
+
+
+---------------------------------------------------------------------
+10. Chia tay ở bãi trực thăng
+---------------------------------------------------------------------
+[IMAGE]
+Vertical 9:16 vintage 1970s film photo, washed-out colors, heavy grain, dust in the air. A landing zone in a jungle clearing, wind blowing dust and grass. The skinny young soldier (short light-brown hair) and a comrade hug tightly, gripping each other's shoulders, as other soldiers board a military helicopter in the background. Bittersweet farewell, emotional, photorealistic. No text, no captions, no subtitles.
+
+[ANIMATE]
+Slow motion, wind from the rotor blows grass and dust around them. They pull apart, the comrade gives a small salute and a smile, then turns and runs toward the helicopter. The young soldier watches him go. Slow, emotional. No combat. No text, no captions, no subtitles.

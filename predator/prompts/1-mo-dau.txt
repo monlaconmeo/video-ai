@@ -1,0 +1,111 @@
+PHẦN 1: MỞ ĐẦU (0–6s): NGƯỜI LÍNH GIÀ ÔM BÚP BÊ, NHỚ ĐỒNG ĐỘI
+=====================================================================
+Cách dùng với Meta AI:
+  1. Tải lên ẢNH THẬT của búp bê (ảnh KHÔNG cầm bảng: prompts/predator/anh-goc/bup-be.jpg) + ảnh ông lão (nếu đã có).
+  2. Dán phần [IMAGE] để tạo ảnh khung đầu.
+  3. Chọn ảnh đẹp nhất -> bấm Animate -> dán phần [ANIMATE].
+Mẹo: nếu búp bê bị vẽ lại khác đi, thêm câu:
+  "The doll must look identical to the reference photo, do not redesign it."
+Mô tả nhân vật (giữ nguyên ở mọi prompt để nhân vật giống nhau):
+  elderly American war veteran, around 75, white beard, deep wrinkles, age spots,
+  faded olive-green army field jacket with no lettering
+
+
+---------------------------------------------------------------------
+01. Ghế bành lúc chạng vạng (bản gốc)
+---------------------------------------------------------------------
+[IMAGE]
+Vertical 9:16 cinematic photo. An elderly American war veteran, around 75, white beard, deep wrinkles, age spots, faded olive-green army field jacket with no lettering, sits in a worn leather armchair in a dim old living room at dusk. He hugs the handmade crochet doll from the reference image tightly against his chest, chin resting on its head, eyes closed, sad and nostalgic. On the side table: an old black-and-white photo of five young soldiers and metal dog tags. Warm amber light from one table lamp, dust in the air, shallow depth of field, 35mm film look, photorealistic. Keep the doll exactly as in the reference image. No text, no captions, no subtitles.
+
+[ANIMATE]
+Slow cinematic push-in toward his face. He tightens his hug around the doll, opens his eyes and looks at the old photo, lips trembling, eyes glistening. Subtle breathing, dust floating in lamp light. Slow, calm, emotional. The doll stays unchanged. No text, no captions, no subtitles.
+
+
+---------------------------------------------------------------------
+02. Bên cửa sổ ngày mưa
+---------------------------------------------------------------------
+[IMAGE]
+Vertical 9:16 cinematic photo. The same elderly veteran (white beard, wrinkles, faded olive-green army field jacket with no lettering) sits by a large rain-streaked window on a gray afternoon, holding the handmade crochet doll from the reference image in his lap with both hands. Raindrops run down the glass, soft cold daylight on one side of his face, warm lamp glow from behind. He stares out the window, lost in memory. Melancholic, quiet, photorealistic, shallow depth of field. Keep the doll exactly as in the reference image. No text, no captions, no subtitles.
+
+[ANIMATE]
+Slow sideways dolly along the window. Rain trickles down the glass. He slowly lifts the doll and presses it to his chest, closing his eyes. Reflection of rain on his face. Very slow, gentle, emotional. No text, no captions, no subtitles.
+
+
+---------------------------------------------------------------------
+03. Hiên nhà gỗ lúc hoàng hôn
+---------------------------------------------------------------------
+[IMAGE]
+Vertical 9:16 cinematic photo. The elderly veteran (white beard, faded olive-green army field jacket with no lettering) sits in a wooden rocking chair on the porch of an old farmhouse at golden hour, a small American flag hanging by the door. He holds the handmade crochet doll from the reference image against his chest, looking toward the sunset over empty fields. Golden backlight, lens flare, warm and wistful, photorealistic. Keep the doll exactly as in the reference image. No text, no captions, no subtitles.
+
+[ANIMATE]
+Slow push-in from the porch steps. The rocking chair rocks gently, wind moves his white hair, sunlight flickers through the porch railing. He hugs the doll a little tighter and sighs. Peaceful, nostalgic, slow. No text, no captions, no subtitles.
+
+
+---------------------------------------------------------------------
+04. Mở hộp kỷ vật cũ
+---------------------------------------------------------------------
+[IMAGE]
+Vertical 9:16 cinematic photo. The elderly veteran (white beard, faded olive-green army field jacket with no lettering) sits at a kitchen table at night, an open wooden footlocker in front of him filled with old letters, medals, a folded flag and faded photos of young soldiers. He holds the handmade crochet doll from the reference image in one arm like a child, while his other hand touches an old photo. Single overhead pendant lamp, dark surroundings, emotional, photorealistic. Keep the doll exactly as in the reference image. No text, no captions, no subtitles.
+
+[ANIMATE]
+Slow top-down tilt to eye level. His trembling fingers trace the faces in the old photo, then he pulls the doll closer to his chest. Lamp light sways slightly. Slow, intimate, emotional. No text, no captions, no subtitles.
+
+
+---------------------------------------------------------------------
+05. Giường ngủ lúc nửa đêm
+---------------------------------------------------------------------
+[IMAGE]
+Vertical 9:16 cinematic photo. Late at night, the elderly veteran (white beard, wearing an old gray army T-shirt with no lettering) sits on the edge of his bed, unable to sleep. He holds the handmade crochet doll from the reference image against his chest. Cool blue moonlight from the window, a small bedside lamp, a framed photo of young soldiers on the nightstand. Lonely, quiet, emotional, photorealistic. Keep the doll exactly as in the reference image. No text, no captions, no subtitles.
+
+[ANIMATE]
+Very slow push-in. He breathes heavily, as if waking from a bad dream, then slowly calms down while hugging the doll. Curtains move softly in the night breeze. Slow, gentle. No text, no captions, no subtitles.
+
+
+---------------------------------------------------------------------
+06. Gara cũ, bàn làm việc
+---------------------------------------------------------------------
+[IMAGE]
+Vertical 9:16 cinematic photo. The elderly veteran (white beard, faded olive-green army field jacket with no lettering) sits on a stool in an old garage workshop, tools hanging on the wall, an old military helmet on the shelf. He holds the handmade crochet doll from the reference image in both hands, looking at it closely with a faint, sad smile. Warm work-lamp light, dust particles, rustic, photorealistic. Keep the doll exactly as in the reference image. No text, no captions, no subtitles.
+
+[ANIMATE]
+Slow orbit around him. He gently brushes dust off the doll's head with his thumb, then hugs it to his chest and looks up at the old helmet on the shelf. Slow, nostalgic. No text, no captions, no subtitles.
+
+
+---------------------------------------------------------------------
+07. Đêm Giáng sinh một mình
+---------------------------------------------------------------------
+[IMAGE]
+Vertical 9:16 cinematic photo. Christmas Eve, the elderly veteran (white beard, faded olive-green army field jacket with no lettering) sits alone by a small decorated Christmas tree with soft twinkling lights. He hugs the handmade crochet doll from the reference image. On the table, an old photo of young soldiers wearing Santa hats in a military camp. Warm bokeh lights, cozy yet lonely, emotional, photorealistic. Keep the doll exactly as in the reference image. No text, no captions, no subtitles.
+
+[ANIMATE]
+Slow push-in through the Christmas lights bokeh. Tree lights twinkle softly. He looks at the old photo, smiles through tears and hugs the doll tighter. Slow, warm, bittersweet. No text, no captions, no subtitles.
+
+
+---------------------------------------------------------------------
+08. Ghế đá công viên mùa thu
+---------------------------------------------------------------------
+[IMAGE]
+Vertical 9:16 cinematic photo. Autumn afternoon in a quiet park, the elderly veteran (white beard, faded olive-green army field jacket with no lettering, plain olive baseball cap) sits alone on a wooden bench. Golden and red leaves fall around him. He holds the handmade crochet doll from the reference image on his lap with both hands, looking far away. Soft warm sunlight, shallow depth of field, nostalgic, photorealistic. Keep the doll exactly as in the reference image. No text, no captions, no subtitles.
+
+[ANIMATE]
+Slow push-in. Autumn leaves drift down in slow motion. A gentle breeze. He lifts the doll and holds it against his chest, closing his eyes. Slow, peaceful, melancholic. No text, no captions, no subtitles.
+
+
+---------------------------------------------------------------------
+09. Lật album ảnh cũ
+---------------------------------------------------------------------
+[IMAGE]
+Vertical 9:16 cinematic photo, close-medium shot. The elderly veteran (white beard, faded olive-green army field jacket with no lettering) sits in an armchair with an old leather photo album open on his knees, showing black-and-white photos of young soldiers smiling together. The handmade crochet doll from the reference image is tucked under his arm, held close. Warm lamp light, soft shadows, emotional, photorealistic. Keep the doll exactly as in the reference image. No text, no captions, no subtitles.
+
+[ANIMATE]
+Slow tilt down from his face to the album. His wrinkled hand turns a page slowly, then rests on one photo. He pulls the doll closer with his other arm. A tear drops onto the album page. Slow, emotional. No text, no captions, no subtitles.
+
+
+---------------------------------------------------------------------
+10. Cận cảnh đôi tay và thẻ bài
+---------------------------------------------------------------------
+[IMAGE]
+Vertical 9:16 cinematic macro photo. Extreme close-up of an old man's wrinkled, age-spotted hands holding the handmade crochet doll from the reference image against the chest of a faded olive-green army field jacket with no lettering. A pair of worn metal dog tags hangs from his fingers, resting on the doll. Warm amber light, very shallow depth of field, rich textures of yarn and old fabric, emotional, photorealistic. Keep the doll exactly as in the reference image. No text, no captions, no subtitles.
+
+[ANIMATE]
+Slow pull-back from the hands to reveal the old man's face, eyes closed, lips pressed together holding back tears. The dog tags sway gently. Slow, quiet, emotional. No text, no captions, no subtitles.

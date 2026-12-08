@@ -1,31 +1,19 @@
-﻿THÂN 02: la-thu-nha  (13 giây, 3 clip; câu trích hiện ở clip B, có thể dùng làm giọng đọc)
+﻿THÂN 02: la-thu-nha
+Lưu clip: predator/bodies/la-thu-nha-a.mp4, la-thu-nha-b.mp4, la-thu-nha-c.mp4
+Giọng đọc (không bắt buộc): He said, keep it till we get home.
 ============================================================
-Chữ trên video (dán vào config.ts): “He said, keep it\ntill we get home.”
 
-Cách dùng: tạo ảnh đầu vào từ ảnh thật của búp bê (Nano Banana / GPT Image), rồi dán phần NHẬN DIỆN + PROMPT vào công cụ image-to-video (Kling, Veo, Runway). Dán NEGATIVE vào ô negative nếu công cụ có.
+[A] Người bạn khoe lá thư nhà, cả nhóm cười
+Đính kèm: anh-goc/tieu-doi.png
 
---- NHẬN DIỆN (dán vào đầu mỗi prompt) ---
-[Veteran: elderly man in his 80s, white hair and full white beard, deep wrinkles, age-spotted hands, olive US Army shirt]
-[Doll: handmade crochet Predator doll, tan knitted face, small red stitched eyes, black yarn dreadlocks with copper beads]
-[Squad: young soldiers in their early 20s, sweat-stained olive fatigues, helmets and boonie hats, dog tags on chains, 1960s jungle gear]
+Create a realistic video that looks like an old 1960s film, vertical 9:16. Use the same young soldiers as in my photo. Daytime at a muddy jungle camp. The dark-haired soldier happily waves a letter from home and presses it to his heart. The other soldiers sitting around him laugh. The camera stays still. Natural, slow movement. Nobody speaks. No text on screen.
 
-### CLIP A · hồi ức · 5 giây  (file: bodies/la-thu-nha-a.mp4)
-Ảnh đầu vào: Một lính đọc to lá thư nhà, cả nhóm cười trêu.
+[B] Người bạn nhét lá thư vào túi áo anh lính trẻ
+Đính kèm: anh-goc/tieu-doi.png
 
-PROMPT:
-Preserve the Squad exactly. Daytime at a muddy jungle camp, green light through the canopy. One soldier stands on an ammo crate reading a letter from home out loud, grinning; the others whistle and throw a helmet liner at him. Medium shot, 35mm, handheld with a slight sway. Sound: laughter, whistles, birds in the canopy. Ends on him clutching the letter to his chest, laughing. 9:16, 5 seconds.
+Create a realistic video that looks like an old 1960s film, vertical 9:16. Use the same young soldiers as in my photo. Sunset at a jungle camp. Close-up of two soldiers. The dark-haired one tucks a folded letter into the shirt pocket of his friend with light-brown hair, pats the pocket twice and walks away. His friend puts a hand over the pocket. Natural, slow movement. Nobody speaks. No text on screen.
 
-### CLIP B · hồi ức · 4 giây  (file: bodies/la-thu-nha-b.mp4)
-Ảnh đầu vào: Người lính nhét lá thư vào túi áo bạn mình trước khi đi tuần.
+[C] Ông áp lá thư cũ lên ngực
+Đính kèm: anh-goc/khung-noi.png
 
-PROMPT:
-Preserve the Squad exactly. Dusk, gear being strapped on before a patrol. The soldier folds the letter and tucks it into his friend's breast pocket, then pats the pocket twice and walks off into the trees without looking back. Close-up on the pocket and hands, 85mm, rack focus to the friend's face. Sound: buckles clicking, footsteps fading into leaves. Ends on the friend's hand pressed over the pocket. 9:16, 4 seconds.
-
-### CLIP C · quay về hiện tại · 4 giây  (file: bodies/la-thu-nha-c.mp4)
-Ảnh đầu vào: Hiện tại: ông mở lá thư ố vàng, búp bê trên bàn.
-
-PROMPT:
-Preserve the Veteran and the Doll exactly. Present day, warm lamplight. The Veteran unfolds the same yellowed letter along its worn creases, his fingers careful as if it might crumble. The Doll sits on the desk beside him. Close-up on the letter, 85mm, slow tilt up to his wet eyes. Sound: paper rustle, clock ticking. Ends on his eyes above the letter. 9:16, 4 seconds.
-
---- NEGATIVE ---
-blurry, distorted hands, extra fingers, melted face, deformed doll, subtitles, watermark, logo, jitter
+Create a realistic cinematic video, vertical 9:16. Use the same old man, crochet doll and room as in my photo. Night, one warm lamp. The old man presses an old, yellowed, folded letter against his chest pocket and pats it twice. He lowers it out of view and looks up. At the end he sits in his armchair, holding the doll to his chest and looking at the framed photo of his old squad. The doll is a toy and never moves by itself. Slow, quiet and emotional. Nobody speaks. No text on screen.

@@ -1,19 +1,7 @@
-﻿HOOK 04: tam-anh  (6 giây, 1 clip, file: hooks/tam-anh.mp4)
+﻿HOOK 04: Ngón tay lau bụi trên tấm ảnh tiểu đội
+Lưu clip: predator/hooks/tam-anh.mp4
+Caption bài đăng: Not all of us came home.
+Đính kèm: 3-  ảnh tham chiếu/4.png
 ============================================================
-Chữ trên video (dán vào config.ts): Seven of us went in.\nTwo came home.
 
-Cách dùng: tạo ảnh đầu vào từ ảnh thật của búp bê (Nano Banana / GPT Image), rồi dán phần NHẬN DIỆN + PROMPT vào công cụ image-to-video (Kling, Veo, Runway). Dán NEGATIVE vào ô negative nếu công cụ có.
-
---- NHẬN DIỆN (dán vào đầu mỗi prompt) ---
-[Veteran: elderly man in his 80s, white hair and full white beard, deep wrinkles, age-spotted hands, olive US Army shirt]
-[Doll: handmade crochet Predator doll, tan knitted face, small red stitched eyes, black yarn dreadlocks with copper beads]
-[Squad: young soldiers in their early 20s, sweat-stained olive fatigues, helmets and boonie hats, dog tags on chains, 1960s jungle gear]
-
---- ẢNH ĐẦU VÀO ---
-Cận tay ông cầm khung ảnh tiểu đội phủ bụi, búp bê đứng cạnh.
-
---- PROMPT ---
-Preserve the Veteran's hands, the Doll and the squad photo exactly. Warm lamplight on a wooden desk, dust floating in the beam. The Veteran's age-spotted thumb slowly wipes the dust off the glass of the old squad photo, one young face at a time, and stops on the last one. The Doll sits beside the frame. Macro close-up on the photo, 100mm, slow lateral slide following his thumb. Sound: the soft squeak of skin on glass, a clock ticking. Ends on his thumb resting over one face. 9:16, 6 seconds.
-
---- NEGATIVE ---
-blurry, distorted hands, extra fingers, melted face, deformed doll, subtitles, watermark, logo, jitter
+Animate this photo. The old man's finger slowly wipes the dust off the glass, over one young face after another, and stops on the last one. His other hand holds the crochet doll close. Dust floats in the lamp light. The camera moves in very slowly. The doll is a toy and never moves by itself. Slow, quiet and emotional. Nobody speaks. No text on screen.

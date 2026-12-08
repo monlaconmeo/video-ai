@@ -1,19 +1,7 @@
-﻿HOOK 06: ghe-trong  (6 giây, 1 clip, file: hooks/ghe-trong.mp4)
+﻿HOOK 06: Ông nhìn chiếc ghế trống đối diện
+Lưu clip: predator/hooks/ghe-trong.mp4
+Caption bài đăng: One chair always stays empty.
+Đính kèm: 3-  ảnh tham chiếu/6.png
 ============================================================
-Chữ trên video (dán vào config.ts): Same time every year.
 
-Cách dùng: tạo ảnh đầu vào từ ảnh thật của búp bê (Nano Banana / GPT Image), rồi dán phần NHẬN DIỆN + PROMPT vào công cụ image-to-video (Kling, Veo, Runway). Dán NEGATIVE vào ô negative nếu công cụ có.
-
---- NHẬN DIỆN (dán vào đầu mỗi prompt) ---
-[Veteran: elderly man in his 80s, white hair and full white beard, deep wrinkles, age-spotted hands, olive US Army shirt]
-[Doll: handmade crochet Predator doll, tan knitted face, small red stitched eyes, black yarn dreadlocks with copper beads]
-[Squad: young soldiers in their early 20s, sweat-stained olive fatigues, helmets and boonie hats, dog tags on chains, 1960s jungle gear]
-
---- ẢNH ĐẦU VÀO ---
-Bàn nhỏ, hai ly cà phê, ghế đối diện trống có búp bê ngồi.
-
---- PROMPT ---
-Preserve the Veteran and the Doll exactly. Early morning, pale light through the kitchen window, steam rising from two coffee mugs on a small table. The Veteran sits on one side; the Doll sits alone in the empty chair across from him. He slides the second mug toward the Doll, then lifts his own mug in a small toast and holds it there. Wide two-shot, eye level, 35mm, locked static frame. Sound: a spoon clinking, birds outside, quiet. Ends on the raised mug facing the empty chair. 9:16, 6 seconds.
-
---- NEGATIVE ---
-blurry, distorted hands, extra fingers, melted face, deformed doll, subtitles, watermark, logo, jitter
+Animate this photo. Rain runs down the window. The old man looks at the empty wooden chair and gives it a small nod, as if a friend were sitting there. Then he slowly turns his head toward the framed photo on the desk and hugs the crochet doll closer. The camera moves in very slowly. The doll is a toy and never moves by itself. Slow, quiet and emotional. Nobody speaks. No text on screen.

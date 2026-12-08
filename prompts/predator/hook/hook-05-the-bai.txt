@@ -1,19 +1,7 @@
-﻿HOOK 05: the-bai  (6 giây, 1 clip, file: hooks/the-bai.mp4)
+﻿HOOK 05: Ông siết tấm thẻ bài cũ trong tay
+Lưu clip: predator/hooks/the-bai.mp4
+Caption bài đăng: He still carries them.
+Đính kèm: 3-  ảnh tham chiếu/5.png
 ============================================================
-Chữ trên video (dán vào config.ts): He still carries\ntheir names.
 
-Cách dùng: tạo ảnh đầu vào từ ảnh thật của búp bê (Nano Banana / GPT Image), rồi dán phần NHẬN DIỆN + PROMPT vào công cụ image-to-video (Kling, Veo, Runway). Dán NEGATIVE vào ô negative nếu công cụ có.
-
---- NHẬN DIỆN (dán vào đầu mỗi prompt) ---
-[Veteran: elderly man in his 80s, white hair and full white beard, deep wrinkles, age-spotted hands, olive US Army shirt]
-[Doll: handmade crochet Predator doll, tan knitted face, small red stitched eyes, black yarn dreadlocks with copper beads]
-[Squad: young soldiers in their early 20s, sweat-stained olive fatigues, helmets and boonie hats, dog tags on chains, 1960s jungle gear]
-
---- ẢNH ĐẦU VÀO ---
-Lòng bàn tay ông đầy thẻ bài cũ, búp bê mờ phía sau.
-
---- PROMPT ---
-Preserve the Veteran's hands and the Doll exactly. Warm lamplight. The Veteran opens his trembling palm: five old dog tags on tangled chains. With one finger he turns them over one by one, lips moving silently as if reading each name. The Doll sits soft and out of focus behind his hand. Close-up on the palm, 85mm, locked static frame with a gentle rack focus from the tags to his face. Sound: the thin clink of metal tags. Ends on his fist slowly closing around the tags. 9:16, 6 seconds.
-
---- NEGATIVE ---
-blurry, distorted hands, extra fingers, melted face, deformed doll, subtitles, watermark, logo, jitter
+Animate this photo. The old man's hand trembles a little, then his fingers slowly close around the dog tags and hold them tight. The focus moves from his hand to the crochet doll behind it. The camera stays still. The doll is a toy and never moves by itself. Slow, quiet and emotional. Nobody speaks. No text on screen.

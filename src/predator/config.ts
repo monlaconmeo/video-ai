@@ -30,7 +30,6 @@ export type Part = {
 export const HOOKS: Record<string, Part> = {
   "phong-trong": {
     clips: [{ file: "clips/1.mp4", dur: 6 }],
-    captions: [{ text: "Some brothers\nyou never stop missing.", start: 0.6, end: 4.6, style: "opening" }],
   },
 };
 
@@ -42,7 +41,6 @@ export const BODIES: Record<string, Part> = {
       { file: "clips/3.mp4", dur: 4, flashback: true },
       { file: "clips/4.mp4", dur: 4, fadeIn: 1 },
     ],
-    captions: [{ text: "“They told me… you can feel scared,\nand still be brave.”", start: 5.3, end: 8.8, style: "quote" }],
     voice: { file: "voice.mp3", start: 5.3 },
   },
 };
@@ -51,25 +49,38 @@ export const BODIES: Record<string, Part> = {
 export const ENDINGS: Record<string, Part> = {
   "bup-be": {
     clips: [{ file: "clips/5.mp4", dur: 3 }],
-    captions: [{ text: "Some heroes never leave.\nThey just stay a little closer.", start: 0.4, end: 4, style: "ending" }],
   },
   // Các đoạn kết dưới đây đã có prompt. Làm xong clip thì đặt vào predator/endings/
   // rồi bỏ // ở đầu các dòng của đoạn đó.
   // "tat-den": {
   //   clips: [{ file: "endings/tat-den.mp4", dur: 3 }],
-  //   captions: [{ text: "Goodnight, brothers.", start: 0.4, end: 4, style: "ending" }],
   // },
   // "the-bai": {
   //   clips: [{ file: "endings/the-bai.mp4", dur: 3 }],
-  //   captions: [{ text: "Some heroes never leave.\nThey just stay a little closer.", start: 0.4, end: 4, style: "ending" }],
   // },
   // "ngu-quen": {
   //   clips: [{ file: "endings/ngu-quen.mp4", dur: 3 }],
-  //   captions: [{ text: "Some nights,\nhe still keeps watch.", start: 0.4, end: 4, style: "ending" }],
   // },
   // "chao": {
   //   clips: [{ file: "endings/chao.mp4", dur: 3 }],
-  //   captions: [{ text: "For the ones\nwho didn't come home.", start: 0.4, end: 4, style: "ending" }],
+  // },
+  // "sang-mai": {
+  //   clips: [{ file: "endings/sang-mai.mp4", dur: 3 }],
+  // },
+  // "hien-nha": {
+  //   clips: [{ file: "endings/hien-nha.mp4", dur: 3 }],
+  // },
+  // "trao-chau": {
+  //   clips: [{ file: "endings/trao-chau.mp4", dur: 3 }],
+  // },
+  // "khan-len": {
+  //   clips: [{ file: "endings/khan-len.mp4", dur: 3 }],
+  // },
+  // "anh-nen": {
+  //   clips: [{ file: "endings/anh-nen.mp4", dur: 3 }],
+  // },
+  // "cua-mo": {
+  //   clips: [{ file: "endings/cua-mo.mp4", dur: 3 }],
   // },
 };
 

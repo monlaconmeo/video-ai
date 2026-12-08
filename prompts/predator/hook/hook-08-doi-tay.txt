@@ -1,19 +1,7 @@
-﻿HOOK 08: doi-tay  (6 giây, 1 clip, file: hooks/doi-tay.mp4)
+﻿HOOK 08: Đôi tay run ôm búp bê, siết lại thì hết run
+Lưu clip: predator/hooks/doi-tay.mp4
+Caption bài đăng: These hands held a brother once.
+Đính kèm: anh-goc/khung-noi.png
 ============================================================
-Chữ trên video (dán vào config.ts): These hands\nheld a brother once.
 
-Cách dùng: tạo ảnh đầu vào từ ảnh thật của búp bê (Nano Banana / GPT Image), rồi dán phần NHẬN DIỆN + PROMPT vào công cụ image-to-video (Kling, Veo, Runway). Dán NEGATIVE vào ô negative nếu công cụ có.
-
---- NHẬN DIỆN (dán vào đầu mỗi prompt) ---
-[Veteran: elderly man in his 80s, white hair and full white beard, deep wrinkles, age-spotted hands, olive US Army shirt]
-[Doll: handmade crochet Predator doll, tan knitted face, small red stitched eyes, black yarn dreadlocks with copper beads]
-[Squad: young soldiers in their early 20s, sweat-stained olive fatigues, helmets and boonie hats, dog tags on chains, 1960s jungle gear]
-
---- ẢNH ĐẦU VÀO ---
-Cực cận đôi tay run run nâng búp bê, nền tối.
-
---- PROMPT ---
-Preserve the Veteran's hands and the Doll exactly. Near darkness, a single warm lamp from the side. Extreme close-up of the Veteran's age-spotted hands trembling as they cradle the Doll. Slowly his fingers tighten around it and the trembling stops completely. Macro, 100mm, locked static frame, shallow depth of field, skin texture and knitted yarn sharp. Sound: a slow heartbeat-like clock tick, his breath steadying. Ends on his still, firm grip. 9:16, 6 seconds.
-
---- NEGATIVE ---
-blurry, distorted hands, extra fingers, melted face, deformed doll, subtitles, watermark, logo, jitter
+Create a realistic cinematic video, vertical 9:16. Use the same old man, crochet doll and room as in my photo. Night, one warm lamp. Extreme close-up of the old man's wrinkled hands trembling as they hold the doll. He holds it tighter and the trembling stops. The camera slowly pulls back to show him. At the end he sits in his armchair, holding the doll to his chest and looking at the framed photo of his old squad. The doll is a toy and never moves by itself. Slow, quiet and emotional. Nobody speaks. No text on screen.

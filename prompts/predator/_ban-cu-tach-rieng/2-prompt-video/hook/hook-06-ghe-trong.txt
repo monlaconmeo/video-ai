@@ -1,0 +1,13 @@
+﻿HOOK 06: ghe-trong  (6 giây, 1 clip, file: hooks/ghe-trong.mp4)
+============================================================
+Gợi ý caption bài đăng (KHÔNG hiện trong video): One chair always stays empty.
+
+Cảnh: Ông nhìn chiếc ghế trống đối diện, rồi quay về tấm ảnh.
+Ảnh cuối (end frame, nếu công cụ có): khung-noi.png
+
+[Veteran: elderly man in his 80s, white hair and full white beard, deep wrinkles, age-spotted hands, plain olive-green army field jacket with no lettering]
+[Doll: handmade crochet Predator doll, tan knitted face, glossy orange-red eyes, black yarn dreadlocks with copper beads, not holding any sign]
+Preserve the Veteran, the Doll and the squad photo exactly. Night, one amber lamp. The Veteran looks at the empty wooden chair across from him for a long moment, gives it a tiny nod as if someone sat there, then turns his eyes to the squad photo. Slow push-in past the empty chair toward him, 35mm. Sound: a clock ticking, the creak of old leather. Ends on the connecting shot: medium close-up, the Veteran seated in the armchair, the Doll held against his chest in his left arm, his eyes resting on the squad photo on the desk. No on-screen text, no subtitles, no captions. 9:16, 6 seconds.
+
+--- NEGATIVE (dán vào ô negative nếu có) ---
+blurry, distorted hands, extra fingers, melted face, deformed doll, text, letters, captions, subtitles, title card, watermark, logo, jitter

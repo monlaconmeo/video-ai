@@ -1,0 +1,20 @@
+﻿CÁCH LÀM VỚI META AI
+============================================================
+
+ẢNH ĐÍNH KÈM (đã có đủ, không phải tạo thêm)
+- 3-  ảnh tham chiếu/1.png đến 6.png: khung đầu của hook 1 đến 6.
+- anh-goc/khung-noi.png: ông + búp bê + căn phòng. Dùng cho hook 7-10, clip C và mọi đoạn kết.
+- anh-goc/tieu-doi.png: các anh lính. Dùng cho clip A và B.
+
+BƯỚC 1: tạo clip
+Mỗi clip: đính kèm đúng 1 ảnh ghi ở dòng "Đính kèm", dán 1 prompt, ra video.
+
+BƯỚC 2: ghép
+1 HOOK bất kỳ + 1 THÂN bất kỳ (đủ A, B, C) + 1 KẾT bất kỳ.
+Hook và clip C luôn ở cùng căn phòng, cùng đêm đó, ông ôm búp bê nhớ về tiểu đội. Nhờ vậy ghép kiểu nào cũng thành chuyện.
+
+NẾU BỊ LỖI
+- Meta AI ra ảnh thay vì video: bấm Animate trên ảnh đó, dán lại đúng prompt đó.
+- Clip cứ bắt đầu y hệt ảnh đính kèm, không sang cảnh mới: gõ "Create an image of the first moment of this scene" kèm prompt, rồi bấm Animate.
+- Búp bê bị vẽ khác: đính kèm thêm bup-be.jpg, thêm câu "The doll must look exactly like my photo."
+- Có chữ lạ trong hình: bỏ clip đó, tạo lại.
